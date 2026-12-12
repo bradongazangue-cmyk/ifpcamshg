@@ -7,7 +7,7 @@
 html,body{width:1920px;height:1080px;overflow:hidden;font-family:Poppins,sans-serif;color:#2d2a26}
 body{background:radial-gradient(circle at 30% 20%,#fff8ec 0,#f6e7cf 55%,#ecd5b0 100%)}
 .pattern{position:absolute;inset:0;opacity:.07;background-image:radial-gradient(#7a4b2a 2px,transparent 2px);background-size:36px 36px}
-.top{position:absolute;left:0;right:0;top:0;height:84px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;background:#2d2a26;color:#fff}
+.top{position:absolute;left:0;right:0;top:0;height:84px;display:flex;align-items:center;justify-content:space-between;padding:0 48px 0 190px;background:#2d2a26;color:#fff}
 .brand{font-weight:700;font-size:30px;letter-spacing:1px}.brand span{color:#ffd27a}
 .rtitle{font-size:26px;font-weight:600;color:#ffd27a}
 /* chef */
@@ -15,9 +15,9 @@ body{background:radial-gradient(circle at 30% 20%,#fff8ec 0,#f6e7cf 55%,#ecd5b0 
 .chef.talk{animation:none}
 .tag{position:absolute;background:#2d2a26;color:#fff;border-radius:30px;padding:8px 24px;font-weight:600;font-size:24px}
 .tag b{color:#ffd27a}
-.chef-tag{left:90px;bottom:40px}
+.chef-tag{left:24px;bottom:40px;font-size:22px}
 /* students */
-.stu{position:absolute;right:40px;width:300px;text-align:center;transition:none}
+.stu{position:absolute;right:20px;width:340px;text-align:center;transition:none}
 .stu .ph{width:240px;height:240px;border-radius:50%;object-fit:cover;border:8px solid #fff;box-shadow:0 10px 30px #0004;display:block;margin:0 auto}
 .stu .lab{margin-top:12px;display:inline-block}
 .stu .act{display:block;margin:10px auto 0;background:#e8553d;color:#fff;border-radius:20px;font-size:20px;font-weight:700;padding:4px 16px;width:max-content}
@@ -35,10 +35,10 @@ body{background:radial-gradient(circle at 30% 20%,#fff8ec 0,#f6e7cf 55%,#ecd5b0 
 .sub{position:absolute;left:560px;width:960px;top:910px;text-align:center;font-size:29px;font-weight:600;line-height:1.35;color:#2d2a26}
 .sub:not(:empty){background:#fffdf8e6;border-radius:18px;padding:10px 22px;box-shadow:0 6px 20px #7a4b2a22}
 .sub .who{color:#b5541c;font-weight:700}
-.dots{position:absolute;left:560px;width:960px;top:1040px;display:flex;justify-content:center;gap:14px}
+.dots{position:absolute;left:560px;width:960px;top:768px;z-index:2;display:flex;justify-content:center;gap:14px}
 .dot{width:18px;height:18px;border-radius:50%;background:#d9c3a0}.dot.on{background:#e8553d}.dot.done{background:#2d2a26}
 /* title */
-.titlecard{position:absolute;inset:0;display:flex;background:#2d2a26;color:#fff;opacity:0}
+.titlecard{position:absolute;inset:0;z-index:10;display:flex;background:#2d2a26;color:#fff;opacity:0}
 .titlecard .tl{width:900px;padding:110px 70px;display:flex;flex-direction:column;justify-content:center;gap:26px}
 .titlecard .tr{flex:1;position:relative;overflow:hidden}.titlecard .tr img{width:100%;height:100%;object-fit:cover}
 .kicker{font-size:30px;color:#ffd27a;font-weight:600;letter-spacing:2px;text-transform:uppercase}
@@ -84,3 +84,10 @@ body{background:radial-gradient(circle at 30% 20%,#fff8ec 0,#f6e7cf 55%,#ecd5b0 
 .glow{animation:glow 1.6s ease-in-out infinite alternate}@keyframes glow{from{fill:#5a2a10}to{fill:#c2551c}}
 .bake{animation:bake 8s linear both}@keyframes bake{from{fill:#f2d9a0}to{fill:#c7782a}}
 .mercury{animation:merc 3s .8s ease-out both}@keyframes merc{from{height:0;y:390px}to{height:200px;y:190px}}
+
+.logo{position:absolute;left:24px;top:8px;width:150px;height:150px;z-index:20;filter:drop-shadow(0 6px 14px #0006)}
+.fincard{position:absolute;inset:0;z-index:10;opacity:0;background:radial-gradient(circle at 30% 40%,#3a3530,#1f1c19);color:#fff;display:flex;align-items:center;gap:80px;padding:0 120px}
+.finlogo{width:560px;height:560px;filter:drop-shadow(0 20px 40px #0008)}
+.fr{display:flex;flex-direction:column;gap:22px}.big2{font-size:110px;font-weight:700;line-height:1;color:#ffd27a}
+.sch{font-family:Pacifico;font-size:48px}.fline{font-size:44px;font-weight:600}.fline b{color:#ffd27a;font-size:60px;letter-spacing:2px}
+.fr>*{animation:pop .7s cubic-bezier(.2,1.6,.4,1) both}.fr>*:nth-child(2){animation-delay:.3s}.fr>*:nth-child(3){animation-delay:.6s}.fr>*:nth-child(4){animation-delay:1s}.fr>*:nth-child(5){animation-delay:1.4s}

@@ -2,50 +2,240 @@
  "livre": "Tome 3",
  "numero": 1,
  "nom": "Galettes bretonnes",
- "infos": ["30 galettes de 6 cm", "Préparation 20 min", "Repos 1 h", "Cuisson 15–18 min"],
+ "infos": [
+  "30 galettes de 6 cm",
+  "Préparation 20 min",
+  "Repos 1 h",
+  "Cuisson 15–18 min"
+ ],
  "scenes": [
-  {"type": "titre", "image": "images/galettes.jpg", "titre": "Galettes bretonnes",
-   "voix": [{"qui": "chef", "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Aujourd'hui, avec mes étudiantes, on réalise les galettes bretonnes du Tome 3.",
-             "dit": "Bonjour, et bienvenue à l'I F P CAM ! Aujourd'hui, avec mes étudiantes, on réalise les galettes bretonnes du tome trois."}]},
-  {"type": "ingredients", "titre": "Mise en place : on pèse tout", "acteur": "etudiante1", "action": "pèse les ingrédients",
-   "ingredients": [["Farine T45 ou T55", "375 g"], ["Beurre pommade", "200 g"], ["Sucre semoule", "120 g"], ["Jaunes d'œufs", "3 (60 g)"],
-                   ["Lait en poudre", "20 g"], ["Sel fin", "2 g"], ["Arôme vanille ou citron", "5 g"], ["Dorure : 1 jaune + 1 c. à soupe de lait", "1 + lait"]],
-   "voix": [{"qui": "chef", "texte": "Règle d'or : on pèse tout au gramme près et on fait sa mise en place avant de commencer.",
-             "dit": "Règle d'or : on pèse tout, au gramme près, et on fait sa mise en place avant de commencer."},
-            {"qui": "etudiante1", "texte": "Chef, tout est pesé : 375 g de farine, 200 g de beurre, 120 g de sucre et 3 jaunes.",
-             "dit": "Chef, tout est pesé ! Trois cent soixante-quinze grammes de farine, deux cents grammes de beurre, cent vingt grammes de sucre, et trois jaunes."}]},
-  {"type": "bol_fouet", "etape": 1, "titre": "Crémer beurre pommade, sucre et sel", "acteur": "etudiante1", "action": "crème le beurre",
-   "couleur": "#f2c94c", "couleur_fin": "#fbeec1",
-   "voix": [{"qui": "chef", "texte": "Étape 1 : on crème le beurre pommade avec le sucre et le sel, jusqu'à une texture lisse et pâle.",
-             "dit": "Étape un : on crème le beurre pommade avec le sucre et le sel, jusqu'à obtenir une texture lisse, et pâle."},
-            {"qui": "etudiante1", "texte": "C'est bien lisse et pâle, Chef !", "dit": "C'est bien lisse, et pâle, Chef !"}]},
-  {"type": "ajout", "etape": 2, "titre": "Ajouter les jaunes un par un, puis l'arôme", "acteur": "etudiante2", "action": "ajoute les jaunes",
-   "nombre": 3, "arome": "Vanille",
-   "voix": [{"qui": "chef", "texte": "Étape 2 : on ajoute les jaunes un par un, puis l'arôme. On mélange, sans fouetter.",
-             "dit": "Étape deux : on ajoute les jaunes, un par un, puis l'arôme. On mélange… sans fouetter."}]},
-  {"type": "tamiser", "etape": 3, "titre": "Tamiser farine + lait en poudre, incorporer", "acteur": "etudiante2", "action": "incorpore à la maryse", "min": 7,
-   "voix": [{"qui": "chef", "texte": "Étape 3 : on tamise la farine avec le lait en poudre et on incorpore en une fois à la maryse, juste jusqu'à former une boule.",
-             "dit": "Étape trois : on tamise la farine avec le lait en poudre, et on incorpore en une seule fois, à la maryse, juste jusqu'à former une boule."},
-            {"qui": "etudiante2", "texte": "Chef, on peut la pétrir un peu ?", "dit": "Chef, on peut la pétrir un peu ?"},
-            {"qui": "chef", "texte": "Surtout pas ! Une pâte trop travaillée devient dure.", "dit": "Surtout pas ! Une pâte trop travaillée devient dure."}]},
-  {"type": "repos_froid", "etape": 4, "titre": "Filmer au contact, 1 h au réfrigérateur", "acteur": "etudiante1", "action": "filme la pâte", "duree": "1 h",
-   "voix": [{"qui": "chef", "texte": "Étape 4 : on filme au contact et on laisse reposer une heure au réfrigérateur.",
-             "dit": "Étape quatre : on filme au contact, et on laisse reposer une heure au réfrigérateur."}]},
-  {"type": "etaler", "etape": 5, "titre": "Étaler à 8 mm, détailler à Ø 6 cm", "acteur": "etudiante2", "action": "étale et détaille", "min": 8,
-   "epaisseur": "8 mm", "diametre": "Ø 6 cm",
-   "voix": [{"qui": "chef", "texte": "Étape 5 : on étale à 8 mm d'épaisseur entre deux feuilles de papier cuisson, puis on détaille à l'emporte-pièce de 6 cm.",
-             "dit": "Étape cinq : on étale à huit millimètres d'épaisseur, entre deux feuilles de papier cuisson. Puis on détaille, à l'emporte-pièce de six centimètres."}]},
-  {"type": "dorer", "etape": 6, "titre": "Dorer deux fois, rayer à la fourchette", "acteur": "etudiante1", "action": "dore et raye", "min": 8, "badge": "Dorer 2 fois",
-   "voix": [{"qui": "chef", "texte": "Étape 6 : on dore deux fois, puis on raye en croisillons à la fourchette.",
-             "dit": "Étape six : on dore deux fois. Puis on raye en croisillons, à la fourchette."},
-            {"qui": "etudiante1", "texte": "Deux couches de dorure, c'est fait !", "dit": "Deux couches de dorure : c'est fait !"}]},
-  {"type": "four", "etape": 7, "titre": "Cuire à 170 °C, 15 à 18 min", "acteur": "etudiante2", "action": "enfourne", "temperature": 170, "minutes": 18, "count_dur": 6, "min": 9,
-   "voix": [{"qui": "chef", "texte": "Étape 7 : cuisson à 170 °C, 15 à 18 minutes, jusqu'à une coloration dorée uniforme. Cuites dans des cercles beurrés, elles restent bien rondes et épaisses.",
-             "dit": "Étape sept : cuisson à cent soixante-dix degrés, quinze à dix-huit minutes, jusqu'à une coloration dorée, uniforme. Cuites dans des cercles beurrés, elles restent bien rondes, et épaisses."}]},
-  {"type": "conseils", "titre": "Points critiques et conservation", "image": "images/galettes.jpg",
-   "points": [["⚠️", "Ne pas trop travailler la pâte : elle deviendrait dure."], ["⭕", "Cuire en cercle pour une galette ronde et épaisse."], ["📦", "Conservation : 10 jours en boîte hermétique."]],
-   "voix": [{"qui": "chef", "texte": "Et voilà nos galettes bretonnes ! Elles se gardent dix jours en boîte hermétique. À vous de jouer !",
-             "dit": "Et voilà nos galettes bretonnes ! Elles se gardent dix jours, en boîte hermétique. À vous de jouer !"},
-            {"qui": "etudiante2", "texte": "À bientôt pour la prochaine recette !", "dit": "À bientôt, pour la prochaine recette !"}]}
+  {
+   "type": "titre",
+   "image": "images/galettes.jpg",
+   "titre": "Galettes bretonnes",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise les galettes bretonnes du Tome 3.",
+     "dit": "Bonjour, et bienvenue à l'I F P CAM ! Je suis le chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise les galettes bretonnes du tome trois."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Farine T45 ou T55",
+     "375 g"
+    ],
+    [
+     "Beurre pommade",
+     "200 g"
+    ],
+    [
+     "Sucre semoule",
+     "120 g"
+    ],
+    [
+     "Jaunes d'œufs",
+     "3 (60 g)"
+    ],
+    [
+     "Lait en poudre",
+     "20 g"
+    ],
+    [
+     "Sel fin",
+     "2 g"
+    ],
+    [
+     "Arôme vanille ou citron",
+     "5 g"
+    ],
+    [
+     "Dorure : 1 jaune + 1 c. à soupe de lait",
+     "1 + lait"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Règle d'or : on pèse tout au gramme près et on fait sa mise en place. Shelsea, tout est pesé ?",
+     "dit": "Règle d'or : on pèse tout, au gramme près, et on fait sa mise en place. Shelsea, tout est pesé ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef : 375 g de farine, 200 g de beurre, 120 g de sucre et 3 jaunes.",
+     "dit": "Oui Chef ! Trois cent soixante-quinze grammes de farine, deux cents grammes de beurre, cent vingt grammes de sucre, et trois jaunes."
+    }
+   ]
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 1,
+   "titre": "Crémer beurre pommade, sucre et sel",
+   "acteur": "etudiante1",
+   "action": "crème le beurre",
+   "couleur": "#f2c94c",
+   "couleur_fin": "#fbeec1",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on crème le beurre pommade avec le sucre et le sel, jusqu'à une texture lisse et pâle.",
+     "dit": "Étape un : on crème le beurre pommade avec le sucre et le sel, jusqu'à obtenir une texture lisse, et pâle."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "C'est bien lisse et pâle, Chef !",
+     "dit": "C'est bien lisse, et pâle, Chef !"
+    }
+   ]
+  },
+  {
+   "type": "ajout",
+   "etape": 2,
+   "titre": "Ajouter les jaunes un par un, puis l'arôme",
+   "acteur": "etudiante2",
+   "action": "ajoute les jaunes",
+   "nombre": 3,
+   "arome": "Vanille",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : Reine, ajoute les jaunes un par un, puis l'arôme. On mélange, sans fouetter.",
+     "dit": "Étape deux : Reine, ajoute les jaunes, un par un, puis l'arôme. On mélange… sans fouetter."
+    }
+   ]
+  },
+  {
+   "type": "tamiser",
+   "etape": 3,
+   "titre": "Tamiser farine + lait en poudre, incorporer",
+   "acteur": "etudiante2",
+   "action": "incorpore à la maryse",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on tamise la farine avec le lait en poudre et on incorpore en une fois à la maryse, juste jusqu'à former une boule.",
+     "dit": "Étape trois : on tamise la farine avec le lait en poudre, et on incorpore en une seule fois, à la maryse, juste jusqu'à former une boule."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Chef, on peut la pétrir un peu ?",
+     "dit": "Chef, on peut la pétrir un peu ?"
+    },
+    {
+     "qui": "chef",
+     "texte": "Surtout pas ! Une pâte trop travaillée devient dure.",
+     "dit": "Surtout pas ! Une pâte trop travaillée devient dure."
+    }
+   ]
+  },
+  {
+   "type": "repos_froid",
+   "etape": 4,
+   "titre": "Filmer au contact, 1 h au réfrigérateur",
+   "acteur": "etudiante1",
+   "action": "filme la pâte",
+   "duree": "1 h",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on filme au contact et on laisse reposer une heure au réfrigérateur.",
+     "dit": "Étape quatre : on filme au contact, et on laisse reposer une heure au réfrigérateur."
+    }
+   ]
+  },
+  {
+   "type": "etaler",
+   "etape": 5,
+   "titre": "Étaler à 8 mm, détailler à Ø 6 cm",
+   "acteur": "etudiante2",
+   "action": "étale et détaille",
+   "min": 8,
+   "epaisseur": "8 mm",
+   "diametre": "Ø 6 cm",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on étale à 8 mm d'épaisseur entre deux feuilles de papier cuisson, puis on détaille à l'emporte-pièce de 6 cm.",
+     "dit": "Étape cinq : on étale à huit millimètres d'épaisseur, entre deux feuilles de papier cuisson. Puis on détaille, à l'emporte-pièce de six centimètres."
+    }
+   ]
+  },
+  {
+   "type": "dorer",
+   "etape": 6,
+   "titre": "Dorer deux fois, rayer à la fourchette",
+   "acteur": "etudiante1",
+   "action": "dore et raye",
+   "min": 8,
+   "badge": "Dorer 2 fois",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on dore deux fois, puis on raye en croisillons à la fourchette.",
+     "dit": "Étape six : on dore deux fois. Puis on raye en croisillons, à la fourchette."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Deux couches de dorure, c'est fait !",
+     "dit": "Deux couches de dorure : c'est fait !"
+    }
+   ]
+  },
+  {
+   "type": "four",
+   "etape": 7,
+   "titre": "Cuire à 170 °C, 15 à 18 min",
+   "acteur": "etudiante2",
+   "action": "enfourne",
+   "temperature": 170,
+   "minutes": 18,
+   "count_dur": 6,
+   "min": 9,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 7 : cuisson à 170 °C, 15 à 18 minutes, jusqu'à une coloration dorée uniforme. Cuites dans des cercles beurrés, elles restent bien rondes et épaisses.",
+     "dit": "Étape sept : cuisson à cent soixante-dix degrés, quinze à dix-huit minutes, jusqu'à une coloration dorée, uniforme. Cuites dans des cercles beurrés, elles restent bien rondes, et épaisses."
+    }
+   ]
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/galettes.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Ne pas trop travailler la pâte : elle deviendrait dure."
+    ],
+    [
+     "⭕",
+     "Cuire en cercle pour une galette ronde et épaisse."
+    ],
+    [
+     "📦",
+     "Conservation : 10 jours en boîte hermétique."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Et voilà nos galettes bretonnes ! Elles se gardent dix jours en boîte hermétique. À vous de jouer !",
+     "dit": "Et voilà nos galettes bretonnes ! Elles se gardent dix jours, en boîte hermétique. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !",
+     "dit": "À bientôt, pour la prochaine recette !"
+    }
+   ]
+  }
  ]
 }

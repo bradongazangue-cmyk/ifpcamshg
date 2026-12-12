@@ -3,7 +3,7 @@
 # Prérequis : la voix off locale (branche voixoff de ce dépôt, bash install.sh), ffmpeg, uv, un Chromium.
 set -e
 SRC="$(cd "$(dirname "$0")" && pwd)"; D=/opt/tuto
-mkdir -p $D/fonts && cp "$SRC"/tuto.py "$SRC"/illus.py "$SRC"/style.css $D/
+mkdir -p $D/fonts && cp "$SRC"/tuto.py "$SRC"/illus.py "$SRC"/style.css $D/; [ -f "$SRC"/logo.png ] && cp "$SRC"/logo.png $D/
 [ -d $D/.venv ] || uv venv -q --python 3.12 $D/.venv
 VIRTUAL_ENV=$D/.venv uv pip install -q playwright kokoro-onnx soundfile numpy pillow
 G=https://raw.githubusercontent.com/google/fonts/main/ofl

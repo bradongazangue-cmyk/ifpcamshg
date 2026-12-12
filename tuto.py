@@ -14,7 +14,13 @@ import illus
 E = html.escape
 SR = 24000
 VOIX = {"chef": ("im_nicola", 1.0), "etudiante1": ("ff_siwis", 1.0), "etudiante2": ("ff_siwis", 1.08)}
-NOMS = {"chef": "Le Chef", "etudiante1": "Étudiante", "etudiante2": "Étudiante"}
+NOMS = {"chef": "Chef Bradong", "etudiante1": "Shelsea", "etudiante2": "Reine"}
+TAGS = {"chef": "Chef Bradong AZANGUE NDONFACK", "etudiante1": "Shelsea", "etudiante2": "Reine"}
+FIN = {"type": "fin", "titre": "Formation complète en pâtisserie", "tel": "698 836 905",
+       "lieu": "Douala, Ndogbong, 50 mètres après Baba Hôtel",
+       "voix": [{"qui": "chef", "texte": "Pour une formation complète en pâtisserie, rejoignez l'IFPCAM-SHG, l'École des Maîtres ! Appelez le 698 836 905. Nous sommes à Douala, Ndogbong, 50 mètres après Baba Hôtel.",
+                 "dit": "Pour une formation complète en pâtisserie, rejoignez l'I F P CAM, l'École des Maîtres ! Appelez le six cent quatre-vingt-dix-huit, huit cent trente-six, neuf cent cinq. Nous sommes à Douala, quartier Ndogbong, cinquante mètres après Baba Hôtel."}],
+       "apres": 2.5}
 CHROME = os.environ.get("TUTO_CHROME", "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome")
 
 
@@ -57,15 +63,17 @@ def build(recette, base):
 
 def page(recette, scenes, total):
     r = recette
+    noms = {**NOMS, **r.get("noms", {})}; tags = {**TAGS, **r.get("tags", {})}
     steps = [s for s in scenes if s.get("etape")]
     nsteps = len(steps)
     stage = []
     for i, s in enumerate(scenes):
-        if s["type"] == "titre":
+        if s["type"] in ("titre", "fin"):
             continue
         fn = illus.LIB[s["type"]]
         stage.append(f'<div class="scene" id="sc{i}">{fn(s)}</div>')
     title = scenes[0]
+    fin = next((x for x in scenes if x["type"] == "fin"), {})
     chips = "".join(f'<div class="chip">{E(c)}</div>' for c in r["infos"])
     data = [{"start": s["start"], "end": s["end"], "type": s["type"], "etape": s.get("etape"), "titre": s.get("titre", ""),
              "acteur": s.get("acteur"), "action": s.get("action", ""), "lines": s["lines"]} for s in scenes]
@@ -73,22 +81,27 @@ def page(recette, scenes, total):
 <div class="pattern"></div>
 <div class="top"><div class="brand">IFPCAM-SHG <span>·</span> L'École des Maîtres</div><div class="rtitle">{E(r['livre'])} · Recette n°{r['numero']} — {E(r['nom'])}</div></div>
 <img class="chef" id="chef" src="people/chef.png"/>
-<div class="tag chef-tag">Le Chef <b>· formateur</b></div>
-<div class="stu" id="stu1"><img class="ph" src="people/etudiante1_portrait.jpg"/><div class="tag lab" style="position:static">Étudiante</div><span class="act" id="act1"></span></div>
-<div class="stu" id="stu2"><img class="ph" src="people/etudiante2_portrait.jpg"/><div class="tag lab" style="position:static">Étudiante</div><span class="act" id="act2"></span></div>
+<div class="tag chef-tag">{E(tags["chef"])} <b>· formateur</b></div>
+<div class="stu" id="stu1"><img class="ph" src="people/etudiante1_portrait.jpg"/><div class="tag lab" style="position:static">{E(tags["etudiante1"])} <b>· étudiante</b></div><span class="act" id="act1"></span></div>
+<div class="stu" id="stu2"><img class="ph" src="people/etudiante2_portrait.jpg"/><div class="tag lab" style="position:static">{E(tags["etudiante2"])} <b>· étudiante</b></div><span class="act" id="act2"></span></div>
 <div class="stage">{''.join(stage)}</div>
 <div class="banner"><div class="num" id="num">★</div><div class="cap" id="cap"></div></div>
 <div class="sub" id="sub"></div>
 <div class="dots">{''.join(f'<div class="dot" id="d{j + 1}"></div>' for j in range(nsteps))}</div>
 <div class="titlecard" id="title"><div class="tl"><div class="kicker">{E(r['livre'])} · Recette n°{r['numero']}</div>
 <div class="big">{E(r['nom'])}</div><div class="chips">{chips}</div>
-<div class="byline"><img src="people/chef_portrait.jpg"/><div>Avec le Chef et ses étudiantes<br/><b style="color:#ffd27a">IFPCAM-SHG · Douala</b></div></div></div>
+<div class="byline"><img src="people/chef_portrait.jpg"/><div>Avec {E(tags['chef'])},<br/>{E(tags['etudiante1'])} et {E(tags['etudiante2'])}<br/><b style="color:#ffd27a">IFPCAM-SHG · Douala</b></div></div></div>
 <div class="tr"><img src="{E(title['image'])}" class="kenburns" id="titleimg"/></div></div>
+<div class="fincard" id="fin"><img src="logo.png" class="finlogo"/><div class="fr">
+<div class="kicker">Pour une formation complète en pâtisserie</div><div class="big2">IFPCAM-SHG</div><div class="sch">« L'École des Maîtres »</div>
+<div class="fline">📞 <b>{E(fin.get('tel',''))}</b></div><div class="fline">📍 {E(fin.get('lieu',''))}</div></div></div>
+<img class="logo" src="logo.png"/>
 <script>
-const S={json.dumps(data, ensure_ascii=False)}, N={nsteps};
+const S={json.dumps(data, ensure_ascii=False)}, N={nsteps}, NOMS={json.dumps(noms, ensure_ascii=False)};
 const anims=new Map();
 document.querySelectorAll('.scene').forEach(el=>anims.set(el.id, el.getAnimations({{subtree:true}})));
 const tAnims=document.getElementById('title').getAnimations({{subtree:true}});
+const fAnims=document.getElementById('fin').getAnimations({{subtree:true}});
 function ease(x){{return x<0?0:x>1?1:x*x*(3-2*x)}}
 window.seek=function(t){{
   let cur=0; S.forEach((s,i)=>{{ if(t>=s.start) cur=i; }});
@@ -96,6 +109,7 @@ window.seek=function(t){{
   // titre
   const tc=document.getElementById('title');
   if(s.type==='titre'){{ tc.style.opacity=1-ease((t-(s.end-0.5))/0.5); tAnims.forEach(a=>{{a.currentTime=(t-s.start)*1000}}); }} else tc.style.opacity=0;
+  const fc=document.getElementById('fin'); if(s.type==='fin'){{ fc.style.opacity=ease((t-s.start)/0.6); fAnims.forEach(a=>{{a.currentTime=(t-s.start)*1000}}); }} else fc.style.opacity=0;
   // scènes
   S.forEach((x,i)=>{{ const el=document.getElementById('sc'+i); if(!el) return;
     const vis=(i===cur)?ease((t-x.start)/0.45):0; el.style.opacity=vis;
@@ -109,7 +123,7 @@ window.seek=function(t){{
   s.lines.forEach(l=>{{ if(t>=l.t0-0.1 && t<=l.t1+0.3){{ speaking=l.qui; txt=l.texte; }} }});
   if(!txt){{ const prev=s.lines.filter(l=>l.t1<t); if(prev.length && t-prev[prev.length-1].t1<0.6) txt=prev[prev.length-1].texte; }}
   const sub=document.getElementById('sub');
-  sub.innerHTML = txt? '<span class="who">'+(speaking==='chef'||!speaking?'Le Chef':'Étudiante')+' : </span>'+txt : '';
+  sub.innerHTML = txt? '<span class="who">'+NOMS[speaking||'chef']+' : </span>'+txt : '';
   // chef : respiration + léger balancement quand il parle
   const chef=document.getElementById('chef');
   const talk = speaking==='chef'? Math.sin(t*9)*0.006+Math.sin(t*3.1)*0.8 : 0;
@@ -176,7 +190,9 @@ def main():
     base = os.path.dirname(os.path.abspath(a.recette))
     work = tempfile.mkdtemp(prefix="tuto_")
     for d in ("fonts",): shutil.copytree(os.path.join(H, d), os.path.join(work, d))
-    shutil.copy(os.path.join(H, "style.css"), work)
+    shutil.copy(os.path.join(H, "style.css"), work); shutil.copy(os.path.join(H, "logo.png"), work)
+    if not any(x["type"] == "fin" for x in rec["scenes"]) and not rec.get("sans_fin"):
+        rec["scenes"].append(json.loads(json.dumps(FIN)))
     for d in ("people", "images"):
         if os.path.isdir(os.path.join(base, d)): shutil.copytree(os.path.join(base, d), os.path.join(work, d))
     scenes, total, pcm = build(rec, base)
