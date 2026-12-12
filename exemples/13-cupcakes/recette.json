@@ -1,0 +1,192 @@
+{
+ "livre": "Tome 3",
+ "numero": 13,
+ "nom": "Cupcakes « debout »",
+ "infos": [
+  "18 cupcakes",
+  "Préparation 15 min",
+  "Cuisson 18–20 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Cupcakes « debout »",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise les cupcakes qui tiennent debout du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Œufs",
+     "3 (150 g)"
+    ],
+    [
+     "Sucre",
+     "80 g"
+    ],
+    [
+     "Huile",
+     "80 g"
+    ],
+    [
+     "Eau",
+     "50 g"
+    ],
+    [
+     "Lait en poudre",
+     "10 g"
+    ],
+    [
+     "Farine",
+     "250 g"
+    ],
+    [
+     "Levure chimique",
+     "12 g"
+    ],
+    [
+     "Arôme",
+     "5 g"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 1,
+   "titre": "Fouetter œufs et sucre",
+   "acteur": "etudiante1",
+   "action": "fouette les œufs",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on fouette les œufs et le sucre."
+    }
+   ],
+   "couleur": "#f5b942",
+   "couleur_fin": "#fbe7a8"
+  },
+  {
+   "type": "ajout",
+   "etape": 2,
+   "titre": "Huile, eau et arôme",
+   "acteur": "etudiante2",
+   "action": "ajoute les liquides",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on ajoute l'huile, l'eau et l'arôme."
+    }
+   ],
+   "nombre": 2,
+   "couleur_ajout": "#f7d35c",
+   "arome": "Arôme"
+  },
+  {
+   "type": "tamiser",
+   "etape": 3,
+   "titre": "Farine, lait en poudre, levure",
+   "acteur": "etudiante1",
+   "action": "incorpore les poudres",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on incorpore la farine, le lait en poudre et la levure tamisés, sans trop mélanger."
+    }
+   ]
+  },
+  {
+   "type": "pocher",
+   "etape": 4,
+   "titre": "Remplir les caissettes aux ⅔",
+   "acteur": "etudiante2",
+   "action": "remplit les caissettes",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on remplit les caissettes aux deux tiers, à la poche."
+    }
+   ],
+   "forme": "caissette"
+  },
+  {
+   "type": "four",
+   "etape": 5,
+   "titre": "Cuire à 180 °C, 18 à 20 min",
+   "acteur": "etudiante1",
+   "action": "enfourne",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : cuisson à 180 °C, 18 à 20 minutes."
+    }
+   ],
+   "temperature": 180,
+   "minutes": 20
+  },
+  {
+   "type": "pocher",
+   "etape": 6,
+   "titre": "Refroidir sur grille, puis décorer",
+   "acteur": "etudiante2",
+   "action": "décore",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on laisse refroidir complètement sur grille avant de décorer : rosace de chantilly stabilisée ou de crème au beurre, douille cannelée."
+    }
+   ],
+   "forme": "rosace",
+   "couleur": "#ffffff"
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Pour un dessus bombé, la pâte doit être épaisse et le four bien chaud dès l'enfournement."
+    ],
+    [
+     "📦",
+     "Conservation : 3 jours sans décor, 24 h au froid une fois décorés."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Pour un dessus bombé, la pâte doit être épaisse et le four bien chaud dès l'enfournement. Conservation : 3 jours sans décor, 24 h au froid une fois décorés. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

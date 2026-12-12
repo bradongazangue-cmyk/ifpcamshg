@@ -1,0 +1,241 @@
+{
+ "livre": "Tome 3",
+ "numero": 19,
+ "nom": "Pâte à croissants",
+ "infos": [
+  "30 croissants de 60 g",
+  "Préparation 1 h 30",
+  "Repos 3 h",
+  "Pousse 1 h 30–2 h",
+  "Cuisson 15–18 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Pâte à croissants",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise la pâte à croissants, notre pâte levée feuilletée, du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Farine T45 de force",
+     "1 kg"
+    ],
+    [
+     "Eau ou lait froid",
+     "300 g"
+    ],
+    [
+     "Œufs",
+     "3 (150 g)"
+    ],
+    [
+     "Beurre (détrempe)",
+     "80 g"
+    ],
+    [
+     "Levure sèche",
+     "10 g"
+    ],
+    [
+     "Sucre",
+     "100 g"
+    ],
+    [
+     "Sel",
+     "20 g"
+    ],
+    [
+     "Beurre de tourage",
+     "500 g"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "petrir",
+   "etape": 1,
+   "titre": "Détrempe : pétrir 5 + 5 min",
+   "acteur": "etudiante1",
+   "action": "pétrit la détrempe",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : la détrempe. Farine, sucre et sel, la levure d'un côté, les œufs et le liquide froid. On pétrit 5 minutes en vitesse lente, puis avec le beurre 5 minutes en vitesse moyenne."
+    }
+   ],
+   "vitesse": "lente puis moyenne"
+  },
+  {
+   "type": "repos_froid",
+   "etape": 2,
+   "titre": "Rectangle filmé, 2 h au froid",
+   "acteur": "etudiante2",
+   "action": "filme la détrempe",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on aplatit en rectangle, on filme et on réserve 2 heures au réfrigérateur, ou une nuit."
+    }
+   ],
+   "duree": "2 h"
+  },
+  {
+   "type": "etaler",
+   "etape": 3,
+   "titre": "Beurre de tourage : carré de 20 cm",
+   "acteur": "etudiante1",
+   "action": "tape le beurre",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : le beurre de tourage : on tape le beurre froid entre deux feuilles de papier pour former un carré de 20 cm, souple mais froid."
+    }
+   ],
+   "detailler": false,
+   "epaisseur": "20 cm"
+  },
+  {
+   "type": "tourage",
+   "etape": 4,
+   "titre": "Enchâssage : beurre enfermé",
+   "acteur": "etudiante2",
+   "action": "enferme le beurre",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : l'enchâssage : on étale la détrempe deux fois plus longue que le beurre, on pose le beurre au centre, on referme et on soude les bords."
+    }
+   ],
+   "tour": "Enchâssage"
+  },
+  {
+   "type": "tourage",
+   "etape": 5,
+   "titre": "Tour double, 30 min au froid",
+   "acteur": "etudiante1",
+   "action": "donne le tour double",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : premier tour double : on étale en longueur et on plie en portefeuille. On filme, 30 minutes au froid."
+    }
+   ],
+   "tour": "Tour double"
+  },
+  {
+   "type": "tourage",
+   "etape": 6,
+   "titre": "Tour simple, 30 min au froid",
+   "acteur": "etudiante2",
+   "action": "donne le tour simple",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : tour simple : on étale à nouveau et on plie en trois. On filme, 30 minutes au froid."
+    }
+   ],
+   "tour": "Tour simple"
+  },
+  {
+   "type": "croissant",
+   "etape": 7,
+   "titre": "Triangles 10 × 25 cm, rouler",
+   "acteur": "etudiante1",
+   "action": "façonne les croissants",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 7 : façonnage : on étale à 4 mm, on taille des triangles de 10 cm de base sur 25 cm de haut, on incise la base et on roule sans serrer, pointe dessous."
+    }
+   ]
+  },
+  {
+   "type": "pousse",
+   "etape": 8,
+   "titre": "Pousse 1 h 30 à 2 h, 28 °C max",
+   "acteur": "etudiante2",
+   "action": "surveille la pousse",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 8 : la pousse : 1 h 30 à 2 heures, à 28 °C maximum. Les croissants doublent et tremblent quand on secoue la plaque."
+    }
+   ],
+   "duree": "1 h 30",
+   "couleur": "#e0b064"
+  },
+  {
+   "type": "four",
+   "etape": 9,
+   "titre": "Dorer, cuire à 180 °C, 15–18 min",
+   "acteur": "etudiante1",
+   "action": "dore et enfourne",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 9 : on dore délicatement et on cuit à 180 °C, 15 à 18 minutes."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Ça sent la boulangerie, Chef !"
+    }
+   ],
+   "temperature": 180,
+   "minutes": 18
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Au-delà de 28 °C pendant la pousse, le beurre fond et le feuilletage disparaît. Si le beurre ramollit pendant les tours, remettez aussitôt au froid."
+    ],
+    [
+     "📦",
+     "Conservation : pâte façonnée crue 1 mois au congélateur ; croissants cuits, le jour même."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Au-delà de 28 °C pendant la pousse, le beurre fond et le feuilletage disparaît. Si le beurre ramollit pendant les tours, remettez aussitôt au froid. Conservation : pâte façonnée crue 1 mois au congélateur ; croissants cuits, le jour même. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

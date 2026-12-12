@@ -11,3 +11,9 @@ les étudiantes mises en avant quand elles agissent ou parlent, sous-titres, poi
 - Types de scènes : voir `illus.py` (`titre`, `ingredients`, `bol_fouet`, `ajout`, `tamiser`, `repos_froid`, `etaler`, `dorer`, `four`, `photo`, `conseils`).
 
 Installation : `bash install.sh` (après la voix off de la branche `voixoff`).
+
+## Tome 3 complet
+- `exemples/NN-.../recette.json` : les 24 fiches (générées par `recettes/gen_tome3.py`, sauf la n°1 écrite à la main).
+- `--vertical` : format 9:16 pour les réseaux sociaux (1080×1920). `batch.sh vertical|paysage` rend tout, 3 vidéos en parallèle.
+- Une carte de fin (formation complète, 698 836 905, Douala Ndogbong, 50 m après Baba Hôtel) est ajoutée automatiquement ; le logo est affiché en permanence.
+- Le texte prononcé est déduit du sous-titre (`parle()` : nombres et unités en toutes lettres) ; un champ `dit` le remplace si besoin.

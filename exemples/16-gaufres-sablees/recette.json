@@ -1,0 +1,189 @@
+{
+ "livre": "Tome 3",
+ "numero": 16,
+ "nom": "Gaufres sablées",
+ "infos": [
+  "12 gaufres",
+  "Préparation 15 min",
+  "Repos 30 min",
+  "Cuisson 4–5 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Gaufres sablées",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise les gaufres sablées, bien croustillantes, du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Farine",
+     "250 g"
+    ],
+    [
+     "Levure chimique",
+     "7 g"
+    ],
+    [
+     "Sucre glace",
+     "40 g"
+    ],
+    [
+     "Sucre semoule",
+     "20 g"
+    ],
+    [
+     "Lait en poudre",
+     "35 g"
+    ],
+    [
+     "Œufs",
+     "2 (100 g)"
+    ],
+    [
+     "Lait",
+     "500 g"
+    ],
+    [
+     "Beurre fondu",
+     "125 g"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "tamiser",
+   "etape": 1,
+   "titre": "Tamiser les poudres + les deux sucres",
+   "acteur": "etudiante1",
+   "action": "tamise",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on tamise la farine, la levure, le lait en poudre et le sel, puis on ajoute les deux sucres."
+    }
+   ]
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 2,
+   "titre": "Puits : œufs + ½ lait, fouetter",
+   "acteur": "etudiante2",
+   "action": "fouette du centre",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on creuse un puits, on ajoute les œufs et la moitié du lait, et on fouette du centre vers l'extérieur jusqu'à une pâte lisse et épaisse."
+    }
+   ],
+   "couleur": "#f3e0b0",
+   "couleur_fin": "#f7e4a8"
+  },
+  {
+   "type": "ajout",
+   "etape": 3,
+   "titre": "Reste du lait, puis beurre fondu",
+   "acteur": "etudiante1",
+   "action": "détend la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on détend avec le reste du lait, puis on ajoute le beurre fondu tiède."
+    }
+   ],
+   "nombre": 2,
+   "couleur_ajout": "#ffffff"
+  },
+  {
+   "type": "pousse",
+   "etape": 4,
+   "titre": "Repos 30 min",
+   "acteur": "etudiante2",
+   "action": "couvre la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on laisse reposer 30 minutes."
+    }
+   ],
+   "duree": "30 min"
+  },
+  {
+   "type": "gaufrier",
+   "etape": 5,
+   "titre": "Gaufrier chaud et graissé, 4–5 min",
+   "acteur": "etudiante1",
+   "action": "cuit les gaufres",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on cuit dans le gaufrier bien chaud et graissé, 4 à 5 minutes, jusqu'à une coloration dorée."
+    }
+   ]
+  },
+  {
+   "type": "photo",
+   "etape": 6,
+   "titre": "Sur grille, jamais empilées",
+   "acteur": "etudiante2",
+   "action": "dresse les gaufres",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on pose les gaufres sur grille, jamais empilées, pour garder le croustillant. Service : sucre glace, chocolat fondu, confiture ou chantilly."
+    }
+   ],
+   "image": "images/photo.jpg"
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Une pâte sans grumeaux et un vrai temps de repos : c'est le secret des pâtes liquides."
+    ],
+    [
+     "📦",
+     "Conservation : à servir minute, sur grille."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Une pâte sans grumeaux et un vrai temps de repos : c'est le secret des pâtes liquides. Conservation : à servir minute, sur grille. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

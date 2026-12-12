@@ -1,0 +1,192 @@
+{
+ "livre": "Tome 3",
+ "numero": 12,
+ "nom": "Madeleines en barquettes",
+ "infos": [
+  "30 barquettes",
+  "Préparation 15 min",
+  "Repos 2 h",
+  "Cuisson 10–12 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Madeleines en barquettes",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise les madeleines en barquettes du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Œufs",
+     "4 (200 g)"
+    ],
+    [
+     "Sucre",
+     "90 g"
+    ],
+    [
+     "Lait",
+     "60 g"
+    ],
+    [
+     "Beurre fondu",
+     "90 g"
+    ],
+    [
+     "Farine",
+     "200 g"
+    ],
+    [
+     "Levure chimique",
+     "10 à 12 g"
+    ],
+    [
+     "Zeste ou vanille",
+     "au choix"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 1,
+   "titre": "Fouetter œufs et sucre",
+   "acteur": "etudiante1",
+   "action": "fouette les œufs",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on fouette les œufs et le sucre jusqu'à léger blanchiment."
+    }
+   ],
+   "couleur": "#f5b942",
+   "couleur_fin": "#fbe7a8"
+  },
+  {
+   "type": "tamiser",
+   "etape": 2,
+   "titre": "Lait, puis farine + levure",
+   "acteur": "etudiante2",
+   "action": "ajoute la farine",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on ajoute le lait, puis la farine et la levure tamisées."
+    }
+   ]
+  },
+  {
+   "type": "ajout",
+   "etape": 3,
+   "titre": "Beurre fondu tiède + arôme",
+   "acteur": "etudiante1",
+   "action": "ajoute le beurre",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on incorpore le beurre fondu tiède et l'arôme."
+    }
+   ],
+   "nombre": 2,
+   "couleur_ajout": "#f7d35c",
+   "arome": "Citron"
+  },
+  {
+   "type": "repos_froid",
+   "etape": 4,
+   "titre": "Filmer, 2 h au réfrigérateur",
+   "acteur": "etudiante2",
+   "action": "filme la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on filme et on réserve au moins 2 heures au réfrigérateur."
+    }
+   ],
+   "duree": "2 h"
+  },
+  {
+   "type": "pocher",
+   "etape": 5,
+   "titre": "Remplir les moules aux ⅔",
+   "acteur": "etudiante1",
+   "action": "remplit les moules",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on remplit les moules beurrés aux deux tiers, à la poche."
+    }
+   ],
+   "forme": "barquette"
+  },
+  {
+   "type": "four",
+   "etape": 6,
+   "titre": "220 °C 4 min, puis 180 °C 6–8 min",
+   "acteur": "etudiante2",
+   "action": "enfourne",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on enfourne à 210 ou 220 °C pendant 4 minutes, puis on baisse à 180 °C pour 6 à 8 minutes."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, la bosse apparaît !"
+    }
+   ],
+   "temperature": 220,
+   "minutes": 12
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "La bosse vient du choc thermique entre une pâte très froide et un four très chaud. Ne sautez pas le repos."
+    ],
+    [
+     "📦",
+     "Conservation : 4 jours en boîte hermétique."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : La bosse vient du choc thermique entre une pâte très froide et un four très chaud. Ne sautez pas le repos. Conservation : 4 jours en boîte hermétique. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

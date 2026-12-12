@@ -1,0 +1,195 @@
+{
+ "livre": "Tome 3",
+ "numero": 22,
+ "nom": "Crème glacée à l'anglaise",
+ "infos": [
+  "600 g, 10 boules",
+  "Préparation 20 min",
+  "Maturation 4 h",
+  "Turbinage 20–30 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Crème glacée à l'anglaise",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise la crème glacée à l'anglaise du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Jaunes d'œufs",
+     "2 (40 g)"
+    ],
+    [
+     "Lait",
+     "200 g"
+    ],
+    [
+     "Crème liquide 35 %",
+     "200 g"
+    ],
+    [
+     "Sucre",
+     "50 à 100 g"
+    ],
+    [
+     "Vanille",
+     "1 gousse"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "casserole",
+   "etape": 1,
+   "titre": "Chauffer lait, crème et vanille",
+   "acteur": "etudiante1",
+   "action": "chauffe le lait",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on chauffe le lait et la crème avec la vanille."
+    }
+   ],
+   "fouet": false
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 2,
+   "titre": "Blanchir les jaunes avec le sucre",
+   "acteur": "etudiante2",
+   "action": "blanchit les jaunes",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on blanchit les jaunes avec le sucre."
+    }
+   ],
+   "couleur": "#f5a623",
+   "couleur_fin": "#f9dc8a"
+  },
+  {
+   "type": "verser",
+   "etape": 3,
+   "titre": "Un peu de liquide chaud, reverser",
+   "acteur": "etudiante1",
+   "action": "verse le lait chaud",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on verse un peu de liquide chaud sur les jaunes, on mélange et on reverse dans la casserole."
+    }
+   ],
+   "couleur": "#fff3cf"
+  },
+  {
+   "type": "casserole",
+   "etape": 4,
+   "titre": "Cuire à la nappe, 83–85 °C",
+   "acteur": "etudiante2",
+   "action": "cuit à la nappe",
+   "min": 8,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on cuit à la nappe, sans bouillir, entre 83 et 85 °C, en remuant à la spatule. La crème nappe la spatule et le doigt y laisse une trace nette."
+    }
+   ],
+   "temperature": "85°C",
+   "couleur": "#fbeea8"
+  },
+  {
+   "type": "bain_glace",
+   "etape": 5,
+   "titre": "Filtrer, refroidir au bain glacé",
+   "acteur": "etudiante1",
+   "action": "refroidit la crème",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on filtre et on refroidit aussitôt dans un bain glacé."
+    }
+   ],
+   "temperature": "< 10°C",
+   "couleur": "#fbeea8"
+  },
+  {
+   "type": "repos_froid",
+   "etape": 6,
+   "titre": "Maturer 4 h",
+   "acteur": "etudiante2",
+   "action": "met à maturer",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on laisse maturer 4 heures au réfrigérateur."
+    }
+   ],
+   "duree": "4 h"
+  },
+  {
+   "type": "glace",
+   "etape": 7,
+   "titre": "Turbiner 20–30 min, stocker à –18 °C",
+   "acteur": "etudiante1",
+   "action": "turbine la glace",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 7 : on turbine en sorbetière 20 à 30 minutes, puis on stocke à moins 18 °C."
+    }
+   ],
+   "couleur": "#fbeea8"
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Au-delà de 85 °C, les jaunes coagulent et la crème tourne : gardez le thermomètre dans la casserole."
+    ],
+    [
+     "📦",
+     "Conservation : 1 semaine à moins 18 °C."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Au-delà de 85 °C, les jaunes coagulent et la crème tourne : gardez le thermomètre dans la casserole. Conservation : 1 semaine à moins 18 °C. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

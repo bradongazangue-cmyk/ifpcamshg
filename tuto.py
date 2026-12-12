@@ -24,15 +24,68 @@ FIN = {"type": "fin", "titre": "Formation complète en pâtisserie", "tel": "698
 CHROME = os.environ.get("TUTO_CHROME", "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome")
 
 
+import re
+U = ["zéro", "un", "deux", "trois", "quatre", "cinq", "six", "sept", "huit", "neuf", "dix", "onze", "douze", "treize", "quatorze", "quinze", "seize"]
+D = {20: "vingt", 30: "trente", 40: "quarante", 50: "cinquante", 60: "soixante"}
+
+
+def nb(n):
+    """Nombre entier en toutes lettres (français, < 1 000 000)."""
+    if n < 17: return U[n]
+    if n < 20: return "dix-" + U[n - 10]
+    if n < 70:
+        d, u = divmod(n, 10); d *= 10
+        return D[d] + ("" if u == 0 else " et un" if u == 1 else "-" + U[u])
+    if n < 80: return "soixante" + (" et onze" if n == 71 else "-" + nb(n - 60))
+    if n < 100: return "quatre-vingt" + ("s" if n == 80 else "-" + nb(n - 80))
+    if n < 1000:
+        c, r = divmod(n, 100)
+        h = "cent" if c == 1 else U[c] + " cent" + ("s" if r == 0 else "")
+        return h + ("" if r == 0 else " " + nb(r))
+    m, r = divmod(n, 1000)
+    return ("mille" if m == 1 else nb(m) + " mille") + ("" if r == 0 else " " + nb(r))
+
+
+def parle(t):
+    """Texte affiché -> texte prononcé (unités et nombres en toutes lettres)."""
+    t = t.replace("IFPCAM-SHG", "I F P CAM").replace("Chef Bradong", "chef Bradong").replace("c. à soupe", "cuillère à soupe").replace("c. à café", "cuillère à café")
+    t = t.replace("°C", " degrés").replace("Ø", "").replace("×", "fois").replace("n°", "numéro ").replace("%", " pour cent").replace("–", " à ").replace("⅓", "un tiers")
+    unit = {"kg": "kilo", "g": "gramme", "mm": "millimètre", "cm": "centimètre", "min": "minute", "h": "heure", "L": "litre", "cl": "centilitre", "s": "seconde"}
+    fem = {"min", "h", "s"}
+    def u(m):
+        ent, dec, un = m.group(1), m.group(2), m.group(3)
+        n = int(ent)
+        num = ("une" if n == 1 and un in fem and not dec else nb(n)) + (" virgule " + nb(int(dec)) if dec else "")
+        return num + " " + unit[un] + ("s" if n > 1 or dec else "")
+    t = re.sub(r"(\d+)(?:,(\d+))?\s?(kg|mm|cm|min|cl|g|h|L|s)\b", u, t)
+    t = re.sub(r"(\d+),(\d+)", lambda m: nb(int(m.group(1))) + " virgule " + nb(int(m.group(2))), t)
+    t = re.sub(r"\d+", lambda m: nb(int(m.group(0))), t)
+    return t
+
+
 def tts(lines, tmp):
     from kokoro_onnx import Kokoro
     K = Kokoro("/opt/voixoff/models/kokoro-v1.0.onnx", "/opt/voixoff/models/voices-v1.0.bin")
     out = []
     for i, (who, text) in enumerate(lines):
         v, sp = VOIX.get(who, VOIX["chef"])
-        a, sr = K.create(text.get("dit", text["texte"]) if isinstance(text, dict) else text, voice=v, speed=sp, lang="fr-fr")
+        a, sr = K.create(text.get("dit") or parle(text["texte"]), voice=v, speed=sp, lang="fr-fr")
         assert sr == SR
         out.append(a.astype(np.float32))
+    return out
+
+
+def decoupe(qui, texte, t0, t1, maxc=85):
+    """Coupe un long sous-titre en morceaux affichés l'un après l'autre (temps proportionnel)."""
+    parts, cur = [], ""
+    for w in re.split(r"(?<=[,:;.!?])\s+", texte):
+        if cur and len(cur) + len(w) > maxc: parts.append(cur); cur = w
+        else: cur = (cur + " " + w).strip()
+    if cur: parts.append(cur)
+    tot = sum(len(x) for x in parts); out, t = [], t0
+    for x in parts:
+        d = (t1 - t0) * len(x) / tot
+        out.append({"qui": qui, "texte": x, "t0": t, "t1": t + d}); t += d
     return out
 
 
@@ -49,7 +102,7 @@ def build(recette, base):
         for l in s["voix"]:
             a = audios[k]; k += 1
             d = len(a) / SR
-            s["lines"].append({"qui": l["qui"], "texte": l["texte"], "t0": t, "t1": t + d})
+            s["lines"] += decoupe(l["qui"], l["texte"], t, t + d)
             track.append((t, a))
             t += d + l.get("pause", 0.35)
         t = max(t + s.get("apres", 0.7), s["start"] + s.get("min", 0))
@@ -61,7 +114,7 @@ def build(recette, base):
     return scenes, total, pcm
 
 
-def page(recette, scenes, total):
+def page(recette, scenes, total, vertical=False):
     r = recette
     noms = {**NOMS, **r.get("noms", {})}; tags = {**TAGS, **r.get("tags", {})}
     steps = [s for s in scenes if s.get("etape")]
@@ -77,7 +130,7 @@ def page(recette, scenes, total):
     chips = "".join(f'<div class="chip">{E(c)}</div>' for c in r["infos"])
     data = [{"start": s["start"], "end": s["end"], "type": s["type"], "etape": s.get("etape"), "titre": s.get("titre", ""),
              "acteur": s.get("acteur"), "action": s.get("action", ""), "lines": s["lines"]} for s in scenes]
-    return f"""<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head><body>
+    return f"""<!doctype html><html class="{'v' if vertical else ''}"><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head><body>
 <div class="pattern"></div>
 <div class="top"><div class="brand">IFPCAM-SHG <span>·</span> L'École des Maîtres</div><div class="rtitle">{E(r['livre'])} · Recette n°{r['numero']} — {E(r['nom'])}</div></div>
 <img class="chef" id="chef" src="people/chef.png"/>
@@ -146,12 +199,12 @@ window.seek=function(t){{
 </script></body></html>"""
 
 
-def render(html_path, out_mp4, wav, total, fps, apercu):
+def render(html_path, out_mp4, wav, total, fps, apercu, vertical=False):
     from playwright.sync_api import sync_playwright
     n = int(total * fps)
     with sync_playwright() as p:
         b = p.chromium.launch(executable_path=CHROME, args=["--allow-file-access-from-files"])
-        pg = b.new_page(viewport={"width": 1920, "height": 1080})
+        pg = b.new_page(viewport={"width": 1080, "height": 1920} if vertical else {"width": 1920, "height": 1080})
         pg.goto("file://" + html_path); pg.wait_for_timeout(800)
         if apercu:
             for k, t in enumerate(apercu):
@@ -184,7 +237,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("recette"); ap.add_argument("-o", "--out", default="tuto.mp4")
     ap.add_argument("--fps", type=int, default=25); ap.add_argument("--apercu", help="temps séparés par des virgules")
-    ap.add_argument("--musique")
+    ap.add_argument("--musique"); ap.add_argument("--vertical", action="store_true", help="format 9:16 réseaux sociaux")
     a = ap.parse_args()
     rec = json.load(open(a.recette, encoding="utf-8"))
     base = os.path.dirname(os.path.abspath(a.recette))
@@ -197,10 +250,10 @@ def main():
         if os.path.isdir(os.path.join(base, d)): shutil.copytree(os.path.join(base, d), os.path.join(work, d))
     scenes, total, pcm = build(rec, base)
     wav = os.path.join(work, "voix.wav"); master_audio(pcm, wav, a.musique)
-    hp = os.path.join(work, "index.html"); open(hp, "w", encoding="utf-8").write(page(rec, scenes, total))
+    hp = os.path.join(work, "index.html"); open(hp, "w", encoding="utf-8").write(page(rec, scenes, total, a.vertical))
     print(f"Durée : {total:.1f} s, {len(scenes)} scènes")
     out = os.path.abspath(a.out)
-    render(hp, out, wav, total, a.fps, [float(x) for x in a.apercu.split(",")] if a.apercu else None)
+    render(hp, out, wav, total, a.fps, [float(x) for x in a.apercu.split(",")] if a.apercu else None, a.vertical)
     json.dump([{k: s[k] for k in ("type", "start", "end")} for s in scenes], open(out + ".minutage.json", "w"), indent=1)
     print(out)
 

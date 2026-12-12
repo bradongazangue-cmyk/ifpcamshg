@@ -1,0 +1,194 @@
+{
+ "livre": "Tome 3",
+ "numero": 2,
+ "nom": "Sablés classiques",
+ "infos": [
+  "25 sablés",
+  "Préparation 15 min",
+  "Repos 30 min",
+  "Cuisson 12–15 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Sablés classiques",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise les sablés classiques du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Farine",
+     "250 g"
+    ],
+    [
+     "Beurre froid en dés",
+     "100 g"
+    ],
+    [
+     "Sucre",
+     "70 g"
+    ],
+    [
+     "Jaunes d'œufs",
+     "2 (40 g)"
+    ],
+    [
+     "Levure chimique",
+     "10 g"
+    ],
+    [
+     "Sel",
+     "1 pincée"
+    ],
+    [
+     "Arôme au choix",
+     "5 g"
+    ],
+    [
+     "Lait, si besoin",
+     "20–30 g"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "tamiser",
+   "etape": 1,
+   "titre": "Tamiser farine, levure et sel",
+   "acteur": "etudiante1",
+   "action": "tamise",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on tamise la farine, la levure et le sel, puis on ajoute le beurre froid en dés."
+    }
+   ]
+  },
+  {
+   "type": "sabler",
+   "etape": 2,
+   "titre": "Sabler du bout des doigts",
+   "acteur": "etudiante2",
+   "action": "sable la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on sable du bout des doigts jusqu'à obtenir une texture de sable fin."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Chef, c'est comme du sable fin maintenant !"
+    }
+   ]
+  },
+  {
+   "type": "ajout",
+   "etape": 3,
+   "titre": "Sucre, puis jaunes battus avec l'arôme",
+   "acteur": "etudiante1",
+   "action": "ajoute les jaunes",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on ajoute le sucre, puis les jaunes battus avec l'arôme. On rassemble sans pétrir, avec un peu de lait si la pâte s'effrite."
+    }
+   ],
+   "nombre": 2,
+   "arome": "Arôme"
+  },
+  {
+   "type": "repos_froid",
+   "etape": 4,
+   "titre": "Filmer, 30 min au froid",
+   "acteur": "etudiante2",
+   "action": "filme la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on filme et on réserve 30 minutes au froid."
+    }
+   ],
+   "duree": "30 min"
+  },
+  {
+   "type": "etaler",
+   "etape": 5,
+   "titre": "Étaler à 5 mm, détailler, piquer",
+   "acteur": "etudiante1",
+   "action": "étale et détaille",
+   "min": 8,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on étale à 5 mm, on détaille, on pique et on dispose sur la plaque."
+    }
+   ],
+   "epaisseur": "5 mm",
+   "diametre": ""
+  },
+  {
+   "type": "four",
+   "etape": 6,
+   "titre": "Cuire à 175 °C, 12 à 15 min",
+   "acteur": "etudiante2",
+   "action": "enfourne",
+   "min": 8,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : cuisson à 175 °C, 12 à 15 minutes."
+    }
+   ],
+   "temperature": 175,
+   "minutes": 15
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Cette pâte contient peu de beurre : elle est sèche par nature. Ajoutez le lait cuillère par cuillère."
+    ],
+    [
+     "📦",
+     "Conservation : 2 semaines en boîte hermétique."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Cette pâte contient peu de beurre : elle est sèche par nature. Ajoutez le lait cuillère par cuillère. Conservation : 2 semaines en boîte hermétique. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

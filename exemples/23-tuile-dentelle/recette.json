@@ -1,0 +1,164 @@
+{
+ "livre": "Tome 3",
+ "numero": 23,
+ "nom": "Tuile dentelle de décoration",
+ "infos": [
+  "8 à 10 tuiles de 10 cm",
+  "Préparation 5 min",
+  "Cuisson 2–3 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Tuile dentelle de décoration",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise la tuile dentelle de décoration du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Eau",
+     "90 g"
+    ],
+    [
+     "Huile végétale",
+     "30 g"
+    ],
+    [
+     "Maïzena ou farine",
+     "10 g"
+    ],
+    [
+     "Colorant alimentaire",
+     "quelques gouttes"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 1,
+   "titre": "Fouetter tous les ingrédients",
+   "acteur": "etudiante1",
+   "action": "fouette le mélange",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on fouette tous les ingrédients jusqu'à une pâte très liquide et homogène."
+    }
+   ],
+   "couleur": "#f7c6d9",
+   "couleur_fin": "#f29cbf"
+  },
+  {
+   "type": "poele",
+   "etape": 2,
+   "titre": "Poêle antiadhésive, feu moyen, sans gras",
+   "acteur": "etudiante2",
+   "action": "chauffe la poêle",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on chauffe une petite poêle antiadhésive à feu moyen, sans matière grasse."
+    }
+   ],
+   "couleur": "#454b52"
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 3,
+   "titre": "Refouetter, une petite louche de 20 g",
+   "acteur": "etudiante1",
+   "action": "verse une louche",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on fouette le mélange juste avant chaque louche, car il se sépare, et on verse une petite louche d'environ 20 g."
+    }
+   ],
+   "couleur": "#f29cbf",
+   "couleur_fin": "#f29cbf"
+  },
+  {
+   "type": "poele",
+   "etape": 4,
+   "titre": "Cuire 2–3 min : la dentelle se forme",
+   "acteur": "etudiante2",
+   "action": "surveille la dentelle",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on laisse cuire 2 à 3 minutes : l'eau s'évapore et la dentelle se forme. On attend que les bulles cessent."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, regardez la dentelle !"
+    }
+   ],
+   "mode": "tuile",
+   "couleur": "#f29cbf"
+  },
+  {
+   "type": "photo",
+   "etape": 5,
+   "titre": "Retirer à la spatule, papier absorbant",
+   "acteur": "etudiante1",
+   "action": "retire la tuile",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on retire avec une spatule et on dépose sur papier absorbant. Parfait pour décorer coupes glacées et entremets."
+    }
+   ],
+   "image": "images/photo.jpg"
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Retirée trop tôt, la tuile reste molle. Poêle trop chaude : la dentelle brûle avant que l'eau s'évapore."
+    ],
+    [
+     "📦",
+     "Conservation : 2 jours en boîte hermétique, à l'abri de l'humidité."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Retirée trop tôt, la tuile reste molle. Poêle trop chaude : la dentelle brûle avant que l'eau s'évapore. Conservation : 2 jours en boîte hermétique, à l'abri de l'humidité. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

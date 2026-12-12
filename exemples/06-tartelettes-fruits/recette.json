@@ -1,0 +1,145 @@
+{
+ "livre": "Tome 3",
+ "numero": 6,
+ "nom": "Tartelettes crème pâtissière et fruits",
+ "infos": [
+  "12 tartelettes de 8 cm",
+  "Assemblage 20 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Tartelettes crème pâtissière et fruits",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise les tartelettes à la crème pâtissière et aux fruits du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Fonds cuits (fiche 3 ou 5)",
+     "12"
+    ],
+    [
+     "Crème pâtissière (fiche 7)",
+     "500 g"
+    ],
+    [
+     "Fruits frais",
+     "400 g"
+    ],
+    [
+     "Nappage ou confiture d'abricot",
+     "100 g"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, les fonds, la crème et les fruits sont prêts !"
+    }
+   ]
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 1,
+   "titre": "Lisser la crème pâtissière froide",
+   "acteur": "etudiante1",
+   "action": "lisse la crème",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on lisse la crème pâtissière froide au fouet."
+    }
+   ],
+   "couleur": "#f7e08a",
+   "couleur_fin": "#fbeaa8"
+  },
+  {
+   "type": "pocher",
+   "etape": 2,
+   "titre": "Pocher la crème jusqu'à 2 mm du bord",
+   "acteur": "etudiante2",
+   "action": "poche la crème",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on poche la crème dans les fonds jusqu'à 2 mm du bord."
+    }
+   ],
+   "forme": "fond"
+  },
+  {
+   "type": "tartelettes",
+   "etape": 3,
+   "titre": "Disposer les fruits taillés",
+   "acteur": "etudiante1",
+   "action": "dispose les fruits",
+   "min": 8,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on dispose les fruits taillés régulièrement : dés, éventails ou lamelles."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "La mangue en rose, ça rend très bien, Chef !"
+    }
+   ]
+  },
+  {
+   "type": "dorer",
+   "etape": 4,
+   "titre": "Napper au pinceau",
+   "acteur": "etudiante2",
+   "action": "nappe les fruits",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on nappe au pinceau pour faire briller et protéger les fruits."
+    }
+   ],
+   "badge": "Napper"
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Garnir au dernier moment pour que le fond reste croustillant. Un voile de chocolat blanc fondu au pinceau l'imperméabilise."
+    ],
+    [
+     "📦",
+     "Conservation : 24 h au réfrigérateur."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Garnir au dernier moment pour que le fond reste croustillant. Un voile de chocolat blanc fondu au pinceau l'imperméabilise. Conservation : 24 h au réfrigérateur. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

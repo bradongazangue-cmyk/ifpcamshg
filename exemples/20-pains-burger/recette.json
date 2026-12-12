@@ -1,0 +1,227 @@
+{
+ "livre": "Tome 3",
+ "numero": 20,
+ "nom": "Pâte à pains burger",
+ "infos": [
+  "30 buns de 90 g",
+  "Préparation 30 min",
+  "Pointage 1 h",
+  "Apprêt 45 min–1 h",
+  "Cuisson 15–18 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Pâte à pains burger",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise la pâte à pains burger, les buns, du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Farine",
+     "1,5 kg"
+    ],
+    [
+     "Œufs",
+     "5 (250 g)"
+    ],
+    [
+     "Lait",
+     "500 g"
+    ],
+    [
+     "Lait en poudre",
+     "100 g"
+    ],
+    [
+     "Eau",
+     "100 g"
+    ],
+    [
+     "Levure boulangère",
+     "25 g"
+    ],
+    [
+     "Sucre",
+     "100 g"
+    ],
+    [
+     "Beurre pommade",
+     "150 g"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "tamiser",
+   "etape": 1,
+   "titre": "Farine, lait en poudre, sucre, sel",
+   "acteur": "etudiante1",
+   "action": "mélange les poudres",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on mélange la farine, le lait en poudre, le sucre et le sel, et on ajoute la levure séparément."
+    }
+   ]
+  },
+  {
+   "type": "petrir",
+   "etape": 2,
+   "titre": "Œufs, lait, eau : 5 min lente, 8 min moyenne",
+   "acteur": "etudiante2",
+   "action": "pétrit la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on ajoute les œufs, le lait et l'eau. On pétrit 5 minutes en vitesse lente, puis 8 minutes en vitesse moyenne."
+    }
+   ],
+   "vitesse": "5 min lente + 8 min moyenne"
+  },
+  {
+   "type": "petrir",
+   "etape": 3,
+   "titre": "Incorporer le beurre : voile fin",
+   "acteur": "etudiante1",
+   "action": "ajoute le beurre",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on incorpore le beurre pommade et on pétrit jusqu'à ce que la pâte se décolle et forme un voile fin quand on l'étire."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Regardez Chef, la pâte fait un voile !"
+    }
+   ],
+   "vitesse": "voile fin"
+  },
+  {
+   "type": "pousse",
+   "etape": 4,
+   "titre": "Pointage : 1 h, la pâte double",
+   "acteur": "etudiante2",
+   "action": "couvre la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : le pointage : on couvre et on laisse lever une heure, jusqu'à doubler."
+    }
+   ],
+   "duree": "1 h"
+  },
+  {
+   "type": "bouler",
+   "etape": 5,
+   "titre": "Dégazer, diviser en 90 g, bouler",
+   "acteur": "etudiante1",
+   "action": "boule les pâtons",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on dégaze, on divise en pâtons de 90 g et on boule serré."
+    }
+   ],
+   "poids": "90 g",
+   "nombre": 12,
+   "taille": 38
+  },
+  {
+   "type": "bouler",
+   "etape": 6,
+   "titre": "Plaque en quinconce, aplatir",
+   "acteur": "etudiante2",
+   "action": "aplatit les buns",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on dispose sur plaque en quinconce et on aplatit légèrement."
+    }
+   ],
+   "nombre": 8,
+   "taille": 42
+  },
+  {
+   "type": "pousse",
+   "etape": 7,
+   "titre": "Apprêt : 45 min à 1 h sous un linge",
+   "acteur": "etudiante1",
+   "action": "couvre les buns",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 7 : l'apprêt : on laisse pousser 45 minutes à une heure sous un linge."
+    }
+   ],
+   "duree": "45 min"
+  },
+  {
+   "type": "four",
+   "etape": 8,
+   "titre": "Dorer, sésame, 180 °C 15–18 min",
+   "acteur": "etudiante2",
+   "action": "dore et enfourne",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 8 : on dore, on parsème de sésame, et on cuit à 180 °C, 15 à 18 minutes."
+    }
+   ],
+   "temperature": 180,
+   "minutes": 18
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Un boulage lâche donne des buns plats : faites tourner le pâton sous la paume en creux jusqu'à une surface tendue et lisse."
+    ],
+    [
+     "📦",
+     "Conservation : 2 jours en sac fermé, 1 mois au congélateur."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Un boulage lâche donne des buns plats : faites tourner le pâton sous la paume en creux jusqu'à une surface tendue et lisse. Conservation : 2 jours en sac fermé, 1 mois au congélateur. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

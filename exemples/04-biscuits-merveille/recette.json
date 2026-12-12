@@ -1,0 +1,170 @@
+{
+ "livre": "Tome 3",
+ "numero": 4,
+ "nom": "Biscuits merveille",
+ "infos": [
+  "40 biscuits",
+  "Préparation 20 min",
+  "Cuisson 12–14 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Biscuits merveille",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise les biscuits merveille, des sablés viennois à la poche, du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Beurre pommade",
+     "250 g"
+    ],
+    [
+     "Sucre glace",
+     "60 g"
+    ],
+    [
+     "Farine",
+     "225 g"
+    ],
+    [
+     "Maïzena",
+     "75 g"
+    ],
+    [
+     "Sel",
+     "1 pincée"
+    ],
+    [
+     "Vanille",
+     "5 g"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 1,
+   "titre": "Fouetter beurre, sucre glace, sel, vanille",
+   "acteur": "etudiante1",
+   "action": "fouette le beurre",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on fouette le beurre pommade avec le sucre glace, le sel et la vanille pendant 3 minutes, jusqu'à une texture mousseuse."
+    }
+   ],
+   "couleur": "#f2c94c",
+   "couleur_fin": "#fff6dc"
+  },
+  {
+   "type": "tamiser",
+   "etape": 2,
+   "titre": "Tamiser farine et maïzena, incorporer",
+   "acteur": "etudiante2",
+   "action": "incorpore à la maryse",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on tamise la farine et la maïzena, et on incorpore à la maryse sans trop mélanger."
+    }
+   ]
+  },
+  {
+   "type": "pocher",
+   "etape": 3,
+   "titre": "Pocher des rosaces de 4 cm",
+   "acteur": "etudiante1",
+   "action": "poche les rosaces",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on garnit une poche avec une douille cannelée numéro 8 ou 10, et on poche des rosaces, bâtonnets ou coquilles de 4 cm."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, elles gardent bien leur relief !"
+    }
+   ],
+   "forme": "rosace"
+  },
+  {
+   "type": "repos_froid",
+   "etape": 4,
+   "titre": "15 min au froid",
+   "acteur": "etudiante2",
+   "action": "met au froid",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on réserve 15 minutes au froid pour garder le relief."
+    }
+   ],
+   "duree": "15 min"
+  },
+  {
+   "type": "four",
+   "etape": 5,
+   "titre": "Cuire à 165 °C, 12 à 14 min",
+   "acteur": "etudiante1",
+   "action": "enfourne",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : cuisson à 165 °C, 12 à 14 minutes : les bords doivent à peine blondir."
+    }
+   ],
+   "temperature": 165,
+   "minutes": 14
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Un beurre trop mou fait couler les rosaces, trop dur il rend le pochage impossible. Visez 20 °C."
+    ],
+    [
+     "📦",
+     "Conservation : 2 semaines en boîte hermétique."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Un beurre trop mou fait couler les rosaces, trop dur il rend le pochage impossible. Visez 20 °C. Conservation : 2 semaines en boîte hermétique. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

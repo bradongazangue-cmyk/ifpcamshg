@@ -1,0 +1,166 @@
+{
+ "livre": "Tome 3",
+ "numero": 3,
+ "nom": "Pâte sablée sucrée",
+ "infos": [
+  "1 tarte de 26 cm ou 12 tartelettes",
+  "Préparation 15 min",
+  "Repos 2 h",
+  "Cuisson à blanc 15–20 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Pâte sablée sucrée",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise la pâte sablée sucrée, notre pâte à tarte, du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Farine",
+     "250 g"
+    ],
+    [
+     "Beurre froid",
+     "160 g"
+    ],
+    [
+     "Sucre glace",
+     "95 g"
+    ],
+    [
+     "Poudre d'amande",
+     "45 g"
+    ],
+    [
+     "Œuf entier",
+     "1 (50 g)"
+    ],
+    [
+     "Sel",
+     "1 pincée"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "sabler",
+   "etape": 1,
+   "titre": "Sabler farine, amande, sucre, sel et beurre",
+   "acteur": "etudiante1",
+   "action": "sable la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on sable la farine, la poudre d'amande, le sucre et le sel avec le beurre froid en dés."
+    }
+   ]
+  },
+  {
+   "type": "ajout",
+   "etape": 2,
+   "titre": "Ajouter l'œuf et fraser",
+   "acteur": "etudiante2",
+   "action": "frase la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on ajoute l'œuf battu et on frase : on écrase la pâte à la paume pour l'homogénéiser, deux fois maximum."
+    }
+   ],
+   "nombre": 1
+  },
+  {
+   "type": "repos_froid",
+   "etape": 3,
+   "titre": "Disque filmé, 2 h au froid",
+   "acteur": "etudiante1",
+   "action": "filme la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on aplatit en disque, on filme et on réserve 2 heures, idéalement une nuit."
+    }
+   ],
+   "duree": "2 h"
+  },
+  {
+   "type": "foncer",
+   "etape": 4,
+   "titre": "Étaler à 3 mm, foncer, piquer",
+   "acteur": "etudiante2",
+   "action": "fonce le cercle",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on étale à 3 mm, on fonce le cercle beurré, on pique le fond et on réserve 20 minutes au froid."
+    }
+   ],
+   "badge": "3 mm"
+  },
+  {
+   "type": "four",
+   "etape": 5,
+   "titre": "Cuire à blanc à 170 °C, 15–20 min",
+   "acteur": "etudiante1",
+   "action": "enfourne",
+   "min": 9,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : cuisson à blanc à 170 °C, 15 à 20 minutes, avec du papier et des billes de cuisson les 10 premières minutes."
+    }
+   ],
+   "temperature": 170,
+   "minutes": 20
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Une pâte tiède colle et se rétracte à la cuisson : travaillez toujours froid."
+    ],
+    [
+     "📦",
+     "Conservation : pâte crue 3 jours au froid, 2 mois au congélateur ; fond cuit 3 jours au sec."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Une pâte tiède colle et se rétracte à la cuisson : travaillez toujours froid. Conservation : pâte crue 3 jours au froid, 2 mois au congélateur ; fond cuit 3 jours au sec. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

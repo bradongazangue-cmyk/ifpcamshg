@@ -91,3 +91,56 @@ body{background:radial-gradient(circle at 30% 20%,#fff8ec 0,#f6e7cf 55%,#ecd5b0 
 .fr{display:flex;flex-direction:column;gap:22px}.big2{font-size:110px;font-weight:700;line-height:1;color:#ffd27a}
 .sch{font-family:Pacifico;font-size:48px}.fline{font-size:44px;font-weight:600}.fline b{color:#ffd27a;font-size:60px;letter-spacing:2px}
 .fr>*{animation:pop .7s cubic-bezier(.2,1.6,.4,1) both}.fr>*:nth-child(2){animation-delay:.3s}.fr>*:nth-child(3){animation-delay:.6s}.fr>*:nth-child(4){animation-delay:1s}.fr>*:nth-child(5){animation-delay:1.4s}
+/* ===== Format vertical 9:16 (réseaux sociaux) ===== */
+html.v,html.v body{width:1080px;height:1920px}
+.v .top{height:120px;padding:0 30px 0 200px;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px}
+.v .brand{font-size:30px}.v .rtitle{font-size:26px}
+.v .logo{left:20px;top:14px;width:165px;height:165px}
+.v .stage{left:40px;top:200px;width:1000px;height:667px}
+.v .dots{left:40px;width:1000px;top:885px}
+.v .banner{left:40px;top:915px;width:1000px;height:120px}
+.v .cap{font-size:38px}
+.v .sub{left:40px;width:1000px;top:1055px;font-size:34px}
+.v .chef{left:-10px;height:820px;bottom:0}
+.v .chef-tag{left:20px;bottom:30px}
+.v .stu{right:10px;width:360px}.v .stu .ph{width:250px;height:250px}
+.v #stu1{top:1180px}.v #stu2{top:1555px}
+.v .titlecard{flex-direction:column}.v .titlecard .tr{order:-1;flex:none;height:860px}
+.v .titlecard .tl{width:auto;padding:60px 60px;gap:30px}.v .big{font-size:120px}
+.v .fincard{flex-direction:column;justify-content:center;padding:0 70px;gap:60px;text-align:center}
+.v .fr{align-items:center}.v .finlogo{width:600px;height:600px}.v .big2{font-size:120px}.v .fline{font-size:44px}
+/* ===== animations bibliothèque étendue ===== */
+.crumb{animation:crumb .6s ease-in-out infinite alternate}@keyframes crumb{from{transform:translateY(0)}to{transform:translateY(-14px)}}
+.hands{animation:hands .5s ease-in-out infinite alternate}@keyframes hands{from{transform:translate(-10px,0)}to{transform:translate(10px,8px)}}
+.lay{animation:fadein 1.2s both}
+.fork2{animation:fork2 3s ease-in-out both}@keyframes fork2{0%{opacity:0;transform:translate(330px,300px)}10%{opacity:1}35%{transform:translate(375px,300px)}60%{transform:translate(420px,340px)}90%{opacity:1;transform:translate(465px,340px)}100%{opacity:0;transform:translate(465px,340px)}}
+.fill{animation:fillin .5s both;transform-box:fill-box;transform-origin:center}@keyframes fillin{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+.bag{animation:bag calc(var(--n) * .55s + .8s) linear both}@keyframes bag{0%{opacity:0;transform:translate(190px,240px)}6%{opacity:1;transform:translate(190px,240px)}
+ 50%{transform:translate(610px,240px)}52%{transform:translate(190px,370px)}96%{opacity:1;transform:translate(610px,370px)}100%{opacity:0;transform:translate(610px,370px)}}
+.flame{animation:flame .4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom}@keyframes flame{from{transform:scaleY(.7)}to{transform:scaleY(1.15)}}
+.steam{animation:steam 1.6s linear infinite;opacity:0}@keyframes steam{0%{opacity:0;transform:translateY(20px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-50px)}}
+.merc2{animation:merc2 3s .8s ease-out both}@keyframes merc2{from{height:0}to{height:var(--h);transform:translateY(calc(var(--h) * -1))}}
+.tilt{animation:tilt 1.4s ease-out both;transform-box:view-box;transform-origin:420px 140px}@keyframes tilt{from{transform:rotate(0)}to{transform:rotate(25deg)}}
+.stream{stroke-dasharray:240;animation:stream 1.2s 1s ease-out both}@keyframes stream{from{stroke-dashoffset:240;opacity:1}to{stroke-dashoffset:0;opacity:1}}
+.rise{animation:rise 3s 1.4s ease-out both}@keyframes rise{from{height:0}to{height:var(--h);transform:translateY(calc(var(--h) * -1))}}
+.fry{animation:fry 5s both;transform-box:fill-box;transform-origin:center}@keyframes fry{0%{opacity:0;fill:#f3e0b5;transform:scale(.5)}10%{opacity:1;transform:scale(1)}100%{opacity:1;fill:#c47a22;transform:scale(1.2)}}
+.bubble{animation:bubble 1.2s linear infinite}@keyframes bubble{from{transform:translateY(0);opacity:1}to{transform:translateY(-120px);opacity:0}}
+.coat{animation:coat .6s both}@keyframes coat{from{opacity:0}to{opacity:.85}}
+.lid{animation:lid 5s ease-in-out both;transform-box:view-box;transform-origin:590px 210px}@keyframes lid{0%{transform:rotate(-50deg)}15%,85%{transform:rotate(0)}100%{transform:rotate(-50deg)}}
+.bake2{animation:bake2 5s both}@keyframes bake2{from{fill:#f4d58a}to{fill:#d08a35}}
+.spread{animation:spread 1.5s ease-out both;transform-box:fill-box;transform-origin:center}@keyframes spread{from{transform:scale(.2)}to{transform:scale(1)}}
+.crepe{animation:flip 1s 3.5s ease-in-out both;transform-box:view-box;transform-origin:360px 300px}@keyframes flip{0%{transform:translateY(0) scaleY(1)}50%{transform:translateY(-140px) scaleY(-.2)}100%{transform:translateY(0) scaleY(1)}}
+.crepe circle:first-child{animation:spread 1.5s ease-out both,brown 6s 1s both}@keyframes brown{from{fill:#f4d58a}to{fill:#e0ad57}}
+.lace{animation:fadein 1s both}
+.knead{animation:knead .8s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}@keyframes knead{from{transform:scale(1,1) rotate(-6deg)}to{transform:scale(1.1,.9) rotate(6deg)}}
+.hook{animation:hook .8s linear infinite;transform-box:view-box;transform-origin:380px 250px}@keyframes hook{from{transform:rotate(-20deg)}to{transform:rotate(20deg)}}
+.grow{animation:grow 6s ease-out both;transform-box:fill-box;transform-origin:50% 100%}@keyframes grow{from{transform:scale(1,1)}to{transform:scale(1.08,2.1)}}
+.cloth{animation:cloth 6s ease-out both}@keyframes cloth{from{transform:translateY(0)}to{transform:translateY(-62px)}}
+.fold2{animation:fold2 1s 1s ease-in-out both;transform-box:view-box;transform-origin:307px 300px}@keyframes fold2{from{transform:rotateY(0)}to{transform:translateX(186px) scaleX(1)}}
+.fold3{animation:fold3 1s 2s ease-in-out both}@keyframes fold3{from{transform:translateY(0)}to{transform:translate(-186px,-12px)}}
+.tri{animation:tri 2s ease-in both;transform-box:fill-box;transform-origin:50% 0}@keyframes tri{from{transform:scaleY(1)}to{transform:scaleY(.15);opacity:.3}}
+.swirl{animation:fadein .3s both}
+.drop2{animation:drop2 .8s cubic-bezier(.5,0,1,1) both}@keyframes drop2{from{transform:translateY(0)}to{transform:translateY(330px)}}
+.fork3{animation:fork3 3s ease-in-out both}@keyframes fork3{0%{opacity:0;transform:translate(330px,320px)}10%{opacity:1;transform:translate(330px,320px)}50%{transform:translate(470px,300px)}90%{opacity:1;transform:translate(340px,310px)}100%{opacity:1;transform:translate(400px,320px)}}
+.knife{animation:knife 3s 1.4s linear both}@keyframes knife{0%{opacity:0;transform:translate(220px,300px)}5%{opacity:1}100%{opacity:1;transform:translate(580px,300px)}}
+.shine{animation:shine .6s both}@keyframes shine{0%{opacity:0}50%{opacity:.6}100%{opacity:.15}}

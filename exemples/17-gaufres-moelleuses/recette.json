@@ -1,0 +1,174 @@
+{
+ "livre": "Tome 3",
+ "numero": 17,
+ "nom": "Gaufres moelleuses",
+ "infos": [
+  "10 gaufres",
+  "Préparation 20 min",
+  "Pousse 1 h",
+  "Cuisson 5–6 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Gaufres moelleuses",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise les gaufres moelleuses à la levure boulangère du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Farine",
+     "250 g"
+    ],
+    [
+     "Beurre fondu",
+     "125 g"
+    ],
+    [
+     "Levure boulangère sèche",
+     "10 g"
+    ],
+    [
+     "Sucre",
+     "5 g"
+    ],
+    [
+     "Sel",
+     "5 g"
+    ],
+    [
+     "Lait tiède (30 °C)",
+     "450 g"
+    ],
+    [
+     "Œufs (blancs en neige)",
+     "2"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "ajout",
+   "etape": 1,
+   "titre": "Levure + sucre dans 100 g de lait tiède",
+   "acteur": "etudiante1",
+   "action": "délaie la levure",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on délaie la levure et le sucre dans 100 g de lait tiède, et on attend 10 minutes qu'une mousse apparaisse."
+    }
+   ],
+   "nombre": 2,
+   "couleur_ajout": "#e8d5a8",
+   "couleur": "#fff8e6",
+   "couleur_fin": "#f5ead0"
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 2,
+   "titre": "Farine + sel, puis liquides, jaunes, beurre",
+   "acteur": "etudiante2",
+   "action": "fouette la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on mélange la farine et le sel, puis on ajoute le lait levé, le reste du lait, les jaunes et le beurre fondu. On fouette jusqu'à une pâte lisse."
+    }
+   ],
+   "couleur": "#f3e0b0",
+   "couleur_fin": "#f5df9a"
+  },
+  {
+   "type": "pousse",
+   "etape": 3,
+   "titre": "Pousse 1 h : la pâte double",
+   "acteur": "etudiante1",
+   "action": "couvre la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on couvre et on laisse pousser une heure à température ambiante : la pâte doit doubler."
+    }
+   ],
+   "duree": "1 h"
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 4,
+   "titre": "Monter les blancs, incorporer",
+   "acteur": "etudiante2",
+   "action": "monte les blancs",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on monte les blancs en neige ferme et on les incorpore délicatement à la maryse."
+    }
+   ],
+   "couleur": "#ffffff",
+   "couleur_fin": "#f8f8f8"
+  },
+  {
+   "type": "gaufrier",
+   "etape": 5,
+   "titre": "Cuire aussitôt, 5 à 6 min",
+   "acteur": "etudiante1",
+   "action": "cuit les gaufres",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on cuit aussitôt dans le gaufrier chaud, 5 à 6 minutes."
+    }
+   ]
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Le sel ne doit jamais toucher directement la levure, il la tue : mélangez-le d'abord à la farine."
+    ],
+    [
+     "📦",
+     "Conservation : à servir minute."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Le sel ne doit jamais toucher directement la levure, il la tue : mélangez-le d'abord à la farine. Conservation : à servir minute. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

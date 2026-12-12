@@ -1,0 +1,184 @@
+{
+ "livre": "Tome 3",
+ "numero": 9,
+ "nom": "Cake classique",
+ "infos": [
+  "1 moule à cake de 24 cm",
+  "Préparation 15 min",
+  "Cuisson 40–45 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Cake classique",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise le cake classique du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Œufs",
+     "3 (150 g)"
+    ],
+    [
+     "Sucre",
+     "100 g"
+    ],
+    [
+     "Farine",
+     "100 g"
+    ],
+    [
+     "Beurre fondu ou margarine",
+     "100 g"
+    ],
+    [
+     "Levure chimique",
+     "10 g"
+    ],
+    [
+     "Arôme, zestes",
+     "au choix"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 1,
+   "titre": "Blanchir œufs et sucre",
+   "acteur": "etudiante1",
+   "action": "blanchit les œufs",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on blanchit les œufs et le sucre au fouet."
+    }
+   ],
+   "couleur": "#f5b942",
+   "couleur_fin": "#fbe7a8"
+  },
+  {
+   "type": "tamiser",
+   "etape": 2,
+   "titre": "Ajouter farine + levure tamisées",
+   "acteur": "etudiante2",
+   "action": "ajoute la farine",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on ajoute la farine tamisée avec la levure."
+    }
+   ]
+  },
+  {
+   "type": "ajout",
+   "etape": 3,
+   "titre": "Matière grasse fondue tiède + arôme",
+   "acteur": "etudiante1",
+   "action": "ajoute le beurre",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on incorpore la matière grasse fondue tiède et l'arôme."
+    }
+   ],
+   "nombre": 2,
+   "couleur_ajout": "#f7d35c",
+   "arome": "Zeste"
+  },
+  {
+   "type": "verser",
+   "etape": 4,
+   "titre": "Remplir le moule aux ¾",
+   "acteur": "etudiante2",
+   "action": "remplit le moule",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on verse dans le moule aux trois quarts."
+    }
+   ],
+   "moule": "cake"
+  },
+  {
+   "type": "four",
+   "etape": 5,
+   "titre": "Après 10 min, fendre le dessus",
+   "acteur": "etudiante1",
+   "action": "fend le cake",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : après 10 minutes de cuisson à 170 °C, on fend le dessus avec une lame beurrée."
+    }
+   ],
+   "temperature": 170,
+   "minutes": 10
+  },
+  {
+   "type": "four",
+   "etape": 6,
+   "titre": "Poursuivre 30 à 35 min",
+   "acteur": "etudiante2",
+   "action": "surveille la cuisson",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on poursuit la cuisson 30 à 35 minutes."
+    }
+   ],
+   "temperature": 170,
+   "minutes": 35
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Ne pas trop mélanger après l'ajout de farine, sinon la mie devient élastique."
+    ],
+    [
+     "📦",
+     "Conservation : 5 jours filmé."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Ne pas trop mélanger après l'ajout de farine, sinon la mie devient élastique. Conservation : 5 jours filmé. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

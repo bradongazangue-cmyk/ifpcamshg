@@ -1,0 +1,188 @@
+{
+ "livre": "Tome 3",
+ "numero": 18,
+ "nom": "Crêpes",
+ "infos": [
+  "15 crêpes de 24 cm",
+  "Préparation 10 min",
+  "Repos 1 h",
+  "Cuisson 1 min par face"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Crêpes",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise les crêpes du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Farine",
+     "250 g"
+    ],
+    [
+     "Lait ou eau",
+     "600 g"
+    ],
+    [
+     "Œufs",
+     "3 (150 g)"
+    ],
+    [
+     "Huile",
+     "20 à 40 g"
+    ],
+    [
+     "Sel",
+     "1 pincée"
+    ],
+    [
+     "Sucre + arôme (sucrées)",
+     "30 g + 5 g"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "tamiser",
+   "etape": 1,
+   "titre": "Tamiser farine + sel, creuser un puits",
+   "acteur": "etudiante1",
+   "action": "tamise",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on tamise la farine avec le sel, et le sucre pour des crêpes sucrées, puis on creuse un puits."
+    }
+   ]
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 2,
+   "titre": "Œufs + ⅓ du liquide, fouetter",
+   "acteur": "etudiante2",
+   "action": "fouette du centre",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on ajoute les œufs et un tiers du liquide, et on fouette du centre vers l'extérieur jusqu'à une pâte lisse et épaisse."
+    }
+   ],
+   "couleur": "#f3e0b0",
+   "couleur_fin": "#f7e4a8"
+  },
+  {
+   "type": "ajout",
+   "etape": 3,
+   "titre": "Reste du liquide, puis l'huile",
+   "acteur": "etudiante1",
+   "action": "verse le lait",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on verse le reste du liquide progressivement, puis l'huile."
+    }
+   ],
+   "nombre": 3,
+   "couleur_ajout": "#ffffff"
+  },
+  {
+   "type": "pousse",
+   "etape": 4,
+   "titre": "Filtrer si grumeaux, repos 1 h",
+   "acteur": "etudiante2",
+   "action": "filtre la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on filtre au chinois s'il reste des grumeaux, et on laisse reposer une heure."
+    }
+   ],
+   "duree": "1 h"
+  },
+  {
+   "type": "poele",
+   "etape": 5,
+   "titre": "Poêle chaude graissée, une louche",
+   "acteur": "etudiante1",
+   "action": "verse une louche",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on graisse légèrement une poêle chaude, on verse une louche et on répartit en tournant la poêle."
+    }
+   ]
+  },
+  {
+   "type": "poele",
+   "etape": 6,
+   "titre": "1 min, retourner, 30 s à 1 min",
+   "acteur": "etudiante2",
+   "action": "retourne la crêpe",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on cuit une minute, on retourne, et on cuit encore 30 secondes à une minute."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Chef, la retourner en l'air, c'est permis ?"
+    },
+    {
+     "qui": "chef",
+     "texte": "Si tu es sûre de toi, oui !"
+    }
+   ]
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "À l'eau, la crêpe est plus fine et croustillante ; au lait, plus souple et dorée. C'est un choix de coût de revient."
+    ],
+    [
+     "📦",
+     "Conservation : 48 h filmées au réfrigérateur."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : À l'eau, la crêpe est plus fine et croustillante ; au lait, plus souple et dorée. C'est un choix de coût de revient. Conservation : 48 h filmées au réfrigérateur. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

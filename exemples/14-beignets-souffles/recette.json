@@ -1,0 +1,228 @@
+{
+ "livre": "Tome 3",
+ "numero": 14,
+ "nom": "Beignets soufflés",
+ "infos": [
+  "80 à 90 beignets de 35 g",
+  "Préparation 25 min",
+  "Repos 20 min",
+  "Friture 5–6 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Beignets soufflés",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise les beignets soufflés, notre produit phare, du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Farine",
+     "1 kg"
+    ],
+    [
+     "Œufs",
+     "10 (500 g)"
+    ],
+    [
+     "Beurre pommade",
+     "200 g"
+    ],
+    [
+     "Yaourt nature",
+     "200 g"
+    ],
+    [
+     "Sucre",
+     "200 g"
+    ],
+    [
+     "Levure chimique",
+     "25 g"
+    ],
+    [
+     "Sel",
+     "8 g"
+    ],
+    [
+     "Huile de friture",
+     "3 L"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "tamiser",
+   "etape": 1,
+   "titre": "Tamiser farine, levure, sel + sucre",
+   "acteur": "etudiante1",
+   "action": "tamise",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on tamise la farine, la levure et le sel dans un grand cul-de-poule, et on ajoute le sucre."
+    }
+   ]
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 2,
+   "titre": "Fouetter œufs, yaourt et arôme",
+   "acteur": "etudiante2",
+   "action": "fouette les œufs",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on fouette les œufs avec le yaourt et l'arôme."
+    }
+   ],
+   "couleur": "#f5b942",
+   "couleur_fin": "#fbecc0"
+  },
+  {
+   "type": "petrir",
+   "etape": 3,
+   "titre": "Mélanger, vitesse lente",
+   "acteur": "etudiante1",
+   "action": "lance le robot",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on verse le mélange liquide au centre de la farine, et on mélange à la main ou au robot, crochet, vitesse lente."
+    }
+   ],
+   "vitesse": "vitesse lente"
+  },
+  {
+   "type": "petrir",
+   "etape": 4,
+   "titre": "Ajouter le beurre, pétrir 3 à 4 min",
+   "acteur": "etudiante2",
+   "action": "pétrit",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on ajoute le beurre pommade et on pétrit 3 à 4 minutes, jusqu'à une pâte souple qui se détache des parois."
+    }
+   ],
+   "vitesse": "3 à 4 min"
+  },
+  {
+   "type": "pousse",
+   "etape": 5,
+   "titre": "Couvrir, 20 min de repos",
+   "acteur": "etudiante1",
+   "action": "couvre la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on couvre et on laisse reposer 20 minutes."
+    }
+   ],
+   "duree": "20 min"
+  },
+  {
+   "type": "bouler",
+   "etape": 6,
+   "titre": "Bouler des pièces de 35 g",
+   "acteur": "etudiante2",
+   "action": "boule les beignets",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on boule des pièces de 35 g, ou on prélève à la main mouillée pour la forme traditionnelle."
+    }
+   ],
+   "poids": "35 g"
+  },
+  {
+   "type": "friture",
+   "etape": 7,
+   "titre": "Frire à 170 °C, 5 à 6 min",
+   "acteur": "etudiante1",
+   "action": "surveille la friture",
+   "min": 8,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 7 : on frit à 170 °C, 5 à 6 minutes, en retournant pour une coloration uniforme."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, on en met combien par bain ?"
+    },
+    {
+     "qui": "chef",
+     "texte": "Six à huit maximum, et toujours avec le thermomètre !"
+    }
+   ],
+   "temperature": 170
+  },
+  {
+   "type": "bouler",
+   "etape": 8,
+   "titre": "Égoutter, rouler dans le sucre",
+   "acteur": "etudiante2",
+   "action": "roule dans le sucre",
+   "min": 7,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 8 : on égoutte et on roule dans le sucre, facultatif, encore tièdes."
+    }
+   ],
+   "sucre": true,
+   "couleur": "#c47a22"
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Huile trop chaude : extérieur coloré et cœur cru. Trop froide : le beignet boit l'huile. Testez et coupez toujours un premier beignet."
+    ],
+    [
+     "📦",
+     "Conservation : à consommer le jour même, 24 h maximum sous cloche."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Huile trop chaude : extérieur coloré et cœur cru. Trop froide : le beignet boit l'huile. Testez et coupez toujours un premier beignet. Conservation : à consommer le jour même, 24 h maximum sous cloche. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

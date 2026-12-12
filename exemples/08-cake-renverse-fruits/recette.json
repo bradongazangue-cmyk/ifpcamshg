@@ -1,0 +1,211 @@
+{
+ "livre": "Tome 3",
+ "numero": 8,
+ "nom": "Cake renversé aux fruits",
+ "infos": [
+  "1 moule de 22 cm, 8 parts",
+  "Préparation 20 min",
+  "Cuisson 35–40 min"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Cake renversé aux fruits",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise le cake renversé aux fruits du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Œufs",
+     "3 (150 g)"
+    ],
+    [
+     "Sucre semoule",
+     "100 g"
+    ],
+    [
+     "Huile végétale",
+     "100 g"
+    ],
+    [
+     "Farine",
+     "100 g"
+    ],
+    [
+     "Levure chimique",
+     "10 g"
+    ],
+    [
+     "Lait",
+     "50 g"
+    ],
+    [
+     "Fruits en tranches",
+     "300 g"
+    ],
+    [
+     "Caramel : sucre + eau",
+     "100 g + 30 g"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "casserole",
+   "etape": 1,
+   "titre": "Caramel au fond du moule",
+   "acteur": "etudiante1",
+   "action": "fait le caramel",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : le caramel : on cuit le sucre et l'eau jusqu'à une coloration ambrée, et on verse aussitôt au fond du moule."
+    }
+   ],
+   "couleur": "#f6e7c1",
+   "couleur_fin": "#b5651d",
+   "fouet": false
+  },
+  {
+   "type": "verser",
+   "etape": 2,
+   "titre": "Fruits en rosace sur le caramel",
+   "acteur": "etudiante2",
+   "action": "dispose les fruits",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on dispose les fruits en rosace serrée sur le caramel."
+    }
+   ],
+   "fruits": true,
+   "couleur": "#b5651d"
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 3,
+   "titre": "Fouetter œufs et sucre 3 min",
+   "acteur": "etudiante1",
+   "action": "fouette les œufs",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on fouette les œufs et le sucre 3 minutes, jusqu'à blanchiment."
+    }
+   ],
+   "couleur": "#f5b942",
+   "couleur_fin": "#fbe7a8"
+  },
+  {
+   "type": "ajout",
+   "etape": 4,
+   "titre": "Huile en filet, puis lait",
+   "acteur": "etudiante2",
+   "action": "verse l'huile",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on ajoute l'huile en filet, puis le lait."
+    }
+   ],
+   "nombre": 2,
+   "couleur_ajout": "#f7d35c"
+  },
+  {
+   "type": "tamiser",
+   "etape": 5,
+   "titre": "Farine + levure, à la maryse",
+   "acteur": "etudiante1",
+   "action": "incorpore à la maryse",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on incorpore la farine tamisée avec la levure, à la maryse."
+    }
+   ]
+  },
+  {
+   "type": "verser",
+   "etape": 6,
+   "titre": "Verser sur les fruits, 170 °C 35–40 min",
+   "acteur": "etudiante2",
+   "action": "verse la pâte",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on verse sur les fruits et on cuit à 170 °C, 35 à 40 minutes : la lame d'un couteau doit ressortir sèche."
+    }
+   ],
+   "fruits": true
+  },
+  {
+   "type": "photo",
+   "etape": 7,
+   "titre": "Attendre 5 min et retourner",
+   "acteur": "etudiante1",
+   "action": "démoule",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 7 : on attend 5 minutes, puis on retourne sur le plat de service."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Waouh, le caramel brille sur les fruits !"
+    }
+   ],
+   "image": "images/photo.jpg"
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Démouler tiède : froid, le caramel durcit et les fruits restent collés au moule."
+    ],
+    [
+     "📦",
+     "Conservation : 3 jours sous cloche."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Démouler tiède : froid, le caramel durcit et les fruits restent collés au moule. Conservation : 3 jours sous cloche. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

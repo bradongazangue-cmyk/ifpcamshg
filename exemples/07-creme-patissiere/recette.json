@@ -1,0 +1,211 @@
+{
+ "livre": "Tome 3",
+ "numero": 7,
+ "nom": "Crème pâtissière",
+ "infos": [
+  "700 g environ",
+  "Préparation 15 min",
+  "Refroidissement 1 h minimum"
+ ],
+ "scenes": [
+  {
+   "type": "titre",
+   "image": "images/photo.jpg",
+   "titre": "Crème pâtissière",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Bonjour et bienvenue à l'IFPCAM-SHG ! Je suis le Chef Bradong. Aujourd'hui, avec Shelsea et Reine, on réalise la crème pâtissière, la crème mère de l'atelier, du Tome 3."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "titre": "Mise en place : on pèse tout",
+   "acteur": "etudiante1",
+   "action": "pèse les ingrédients",
+   "ingredients": [
+    [
+     "Lait",
+     "500 g"
+    ],
+    [
+     "Jaunes d'œufs",
+     "2 (40 g)"
+    ],
+    [
+     "Sucre semoule",
+     "50 à 80 g"
+    ],
+    [
+     "Farine",
+     "50 g"
+    ],
+    [
+     "Maïzena",
+     "30 g"
+    ],
+    [
+     "Vanille",
+     "1 gousse"
+    ],
+    [
+     "Sel",
+     "1 pincée"
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Mise en place : on pèse tout au gramme près avant de commencer. Shelsea, c'est prêt ?"
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, tout est pesé !"
+    }
+   ]
+  },
+  {
+   "type": "casserole",
+   "etape": 1,
+   "titre": "Lait à frémissement + vanille, ½ sucre, sel",
+   "acteur": "etudiante1",
+   "action": "chauffe le lait",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on porte le lait à frémissement avec la vanille, la moitié du sucre et le sel."
+    }
+   ],
+   "fouet": false
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 2,
+   "titre": "Blanchir les jaunes, ajouter les poudres",
+   "acteur": "etudiante2",
+   "action": "blanchit les jaunes",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on blanchit les jaunes avec le reste du sucre, puis on ajoute la farine et la maïzena tamisées, sans faire mousser."
+    }
+   ],
+   "couleur": "#f5a623",
+   "couleur_fin": "#f9dc8a"
+  },
+  {
+   "type": "verser",
+   "etape": 3,
+   "titre": "Verser ⅓ du lait chaud, reverser",
+   "acteur": "etudiante1",
+   "action": "verse le lait",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on verse un tiers du lait chaud sur le mélange en fouettant, puis on reverse le tout dans la casserole."
+    }
+   ],
+   "couleur": "#fff3cf"
+  },
+  {
+   "type": "casserole",
+   "etape": 4,
+   "titre": "Cuire en fouettant, bouillir 1 à 2 min",
+   "acteur": "etudiante2",
+   "action": "fouette sans arrêt",
+   "min": 8,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : cuisson sur feu moyen en fouettant sans arrêt. On laisse bouillir 1 à 2 minutes après les premiers bouillons."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Chef, ça épaissit d'un coup !"
+    },
+    {
+     "qui": "chef",
+     "texte": "C'est normal, l'amidon cuit. Continue de fouetter !"
+    }
+   ],
+   "couleur": "#fbeea8",
+   "couleur_fin": "#f5d86a"
+  },
+  {
+   "type": "repos_froid",
+   "etape": 5,
+   "titre": "Débarrasser, filmer au contact",
+   "acteur": "etudiante1",
+   "action": "filme au contact",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on débarrasse aussitôt dans un plat froid et on filme au contact."
+    }
+   ],
+   "duree": "Vite !"
+  },
+  {
+   "type": "bain_glace",
+   "etape": 6,
+   "titre": "Refroidir rapidement",
+   "acteur": "etudiante2",
+   "action": "refroidit la crème",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on refroidit rapidement : plat posé sur de la glace, puis réfrigérateur."
+    }
+   ],
+   "temperature": "0–4°C",
+   "couleur": "#f5d86a"
+  },
+  {
+   "type": "bol_fouet",
+   "etape": 7,
+   "titre": "Lisser au fouet avant usage",
+   "acteur": "etudiante1",
+   "action": "lisse la crème",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 7 : avant usage, on lisse au fouet."
+    }
+   ],
+   "couleur": "#f5d86a",
+   "couleur_fin": "#f8e49a"
+  },
+  {
+   "type": "conseils",
+   "titre": "Points critiques et conservation",
+   "image": "images/photo.jpg",
+   "points": [
+    [
+     "⚠️",
+     "Une crème qui n'a pas bouilli reste goût farine et se liquéfie. Laissée tiède, c'est un risque sanitaire."
+    ],
+    [
+     "📦",
+     "Conservation : 24 h entre 0 et 4 °C, jamais à température ambiante."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Le point critique à retenir : Une crème qui n'a pas bouilli reste goût farine et se liquéfie. Laissée tiède, c'est un risque sanitaire. Conservation : 24 h entre 0 et 4 °C, jamais à température ambiante. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}
