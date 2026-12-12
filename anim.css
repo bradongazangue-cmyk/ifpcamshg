@@ -1,0 +1,117 @@
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.15) translate(-2%,-1%)}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
+svg .pop{transform-box:fill-box;transform-origin:center}
+svg .whisk{animation:whisk .5s ease-in-out infinite alternate}
+@keyframes whisk{from{transform:translate(-70px,0) rotate(-12deg)}to{transform:translate(70px,0) rotate(12deg)}}
+svg .whisk,svg .spatula{transform-box:view-box;transform-origin:400px 250px}
+svg .spatula{animation:spat 1.4s ease-in-out infinite}
+@keyframes spat{0%{transform:translate(-90px,0) rotate(-15deg)}50%{transform:translate(90px,10px) rotate(15deg)}100%{transform:translate(-90px,0) rotate(-15deg)}}
+svg .pate{animation:pate 8s linear both}
+@keyframes pate{from{fill:var(--c1)}to{fill:var(--c2)}}
+svg .drop{animation:drop 1s cubic-bezier(.5,0,1,1) both}
+@keyframes drop{0%{transform:translateY(0);opacity:1}80%{transform:translateY(320px);opacity:1}100%{transform:translateY(320px) scaleY(.4);opacity:0}}
+svg .drop{transform-box:fill-box;transform-origin:center bottom}
+svg .bottle{animation:bottle 2s ease-in-out both;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes bottle{0%{opacity:0;transform:translateY(-60px)}30%{opacity:1;transform:translateY(0)}60%,80%{transform:rotate(-60deg)}100%{transform:rotate(0);opacity:1}}
+svg .sieve{animation:sieve .35s ease-in-out infinite alternate}
+@keyframes sieve{from{transform:translateX(-25px)}to{transform:translateX(25px)}}
+svg .flour{animation:flour 1.3s linear infinite}
+@keyframes flour{from{transform:translateY(0);opacity:1}to{transform:translateY(150px);opacity:0}}
+svg .ball{animation:ball 7s ease-out both;transform-box:fill-box;transform-origin:center}
+@keyframes ball{0%,40%{transform:scale(0)}100%{transform:scale(9)}}
+svg .slideL{animation:slideL 1s ease-out both}
+@keyframes slideL{from{opacity:0;transform:translateX(-120px)}to{opacity:1;transform:none}}
+svg .film{animation:film 1.2s .4s ease-out both}
+@keyframes film{from{opacity:0}to{opacity:1}}
+svg .hand{animation:hand 2s 2s linear infinite}
+@keyframes hand{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+svg .flatten{animation:flat 3s ease-out both;transform-box:fill-box;transform-origin:center}
+@keyframes flat{from{transform:scale(.55,.9)}to{transform:scale(1,1)}}
+svg .roll{animation:roll 1s ease-in-out 3 alternate both;transform-box:view-box}
+@keyframes roll{0%{transform:translateY(-40px)}100%{transform:translateY(150px)}}
+svg .roll{animation:roll 3s ease-in-out both}
+@keyframes roll{0%{transform:translateY(-40px);opacity:1}25%{transform:translateY(150px)}50%{transform:translateY(-40px)}75%{transform:translateY(150px)}95%{opacity:1}100%{transform:translateY(60px);opacity:0}}
+svg .cut{animation:fadein .3s both}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+svg .cutter{animation:cutter 3.6s linear both}
+@keyframes cutter{0%{opacity:0;transform:translate(230px,250px)}5%{opacity:1}
+ 12.5%{transform:translate(230px,250px)}25%{transform:translate(345px,250px)}37.5%{transform:translate(460px,250px)}50%{transform:translate(575px,250px)}
+ 62.5%{transform:translate(230px,360px)}75%{transform:translate(345px,360px)}87.5%{transform:translate(460px,360px)}97%{opacity:1;transform:translate(575px,360px)}100%{opacity:0;transform:translate(575px,360px)}}
+svg .glaze{fill:#e9a43b;animation:glaze .8s both}
+@keyframes glaze{from{opacity:0}to{opacity:.55}}
+svg .brush{animation:brush 3.2s ease-in-out both}
+@keyframes brush{0%{opacity:0;transform:translate(150px,290px)}8%{opacity:1}100%{opacity:1;transform:translate(650px,290px)}}
+svg .brush{animation-name:brush}
+svg .rayure{stroke:#9b5d1d;stroke-width:4;stroke-linecap:round;stroke-dasharray:90;animation:ray .35s both}
+@keyframes ray{from{stroke-dashoffset:90}to{stroke-dashoffset:0}}
+svg .fork{animation:fork 2.8s ease-in-out both}
+@keyframes fork{0%{opacity:0;transform:translate(170px,300px)}10%{opacity:1}90%{opacity:1;transform:translate(640px,300px)}100%{opacity:0;transform:translate(640px,300px)}}
+svg .glow{animation:glow 1.6s ease-in-out infinite alternate}
+@keyframes glow{from{fill:#5a2a10}to{fill:#c2551c}}
+svg .bake{animation:bake 8s linear both}
+@keyframes bake{from{fill:#f2d9a0}to{fill:#c7782a}}
+svg .mercury{animation:merc 3s .8s ease-out both}
+@keyframes merc{from{height:0;y:390px}to{height:200px;y:190px}}
+@keyframes crumb{from{transform:translateY(0)}to{transform:translateY(-14px)}}
+svg .hands{animation:hands .5s ease-in-out infinite alternate}
+@keyframes hands{from{transform:translate(-10px,0)}to{transform:translate(10px,8px)}}
+svg .lay{animation:fadein 1.2s both}
+svg .fork2{animation:fork2 3s ease-in-out both}
+@keyframes fork2{0%{opacity:0;transform:translate(330px,300px)}10%{opacity:1}35%{transform:translate(375px,300px)}60%{transform:translate(420px,340px)}90%{opacity:1;transform:translate(465px,340px)}100%{opacity:0;transform:translate(465px,340px)}}
+svg .fill{animation:fillin .5s both;transform-box:fill-box;transform-origin:center}
+@keyframes fillin{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}
+svg .bag{animation:bag calc(var(--n) * .55s + .8s) linear both}
+@keyframes bag{0%{opacity:0;transform:translate(190px,240px)}6%{opacity:1;transform:translate(190px,240px)}
+ 50%{transform:translate(610px,240px)}52%{transform:translate(190px,370px)}96%{opacity:1;transform:translate(610px,370px)}100%{opacity:0;transform:translate(610px,370px)}}
+svg .flame{animation:flame .4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom}
+@keyframes flame{from{transform:scaleY(.7)}to{transform:scaleY(1.15)}}
+svg .steam{animation:steam 1.6s linear infinite;opacity:0}
+@keyframes steam{0%{opacity:0;transform:translateY(20px)}40%{opacity:.8}100%{opacity:0;transform:translateY(-50px)}}
+svg .merc2{animation:merc2 3s .8s ease-out both}
+@keyframes merc2{from{height:0}to{height:var(--h);transform:translateY(calc(var(--h) * -1))}}
+svg .tilt{animation:tilt 1.4s ease-out both;transform-box:view-box;transform-origin:420px 140px}
+@keyframes tilt{from{transform:rotate(0)}to{transform:rotate(25deg)}}
+svg .stream{stroke-dasharray:240;animation:stream 1.2s 1s ease-out both}
+@keyframes stream{from{stroke-dashoffset:240;opacity:1}to{stroke-dashoffset:0;opacity:1}}
+svg .rise{animation:rise 3s 1.4s ease-out both}
+@keyframes rise{from{height:0}to{height:var(--h);transform:translateY(calc(var(--h) * -1))}}
+svg .fry{animation:fry 5s both;transform-box:fill-box;transform-origin:center}
+@keyframes fry{0%{opacity:0;fill:#f3e0b5;transform:scale(.5)}10%{opacity:1;transform:scale(1)}100%{opacity:1;fill:#c47a22;transform:scale(1.2)}}
+svg .bubble{animation:bubble 1.2s linear infinite}
+@keyframes bubble{from{transform:translateY(0);opacity:1}to{transform:translateY(-120px);opacity:0}}
+svg .coat{animation:coat .6s both}
+@keyframes coat{from{opacity:0}to{opacity:.85}}
+svg .lid{animation:lid 5s ease-in-out both;transform-box:view-box;transform-origin:590px 210px}
+@keyframes lid{0%{transform:rotate(-50deg)}15%,85%{transform:rotate(0)}100%{transform:rotate(-50deg)}}
+svg .bake2{animation:bake2 5s both}
+@keyframes bake2{from{fill:#f4d58a}to{fill:#d08a35}}
+svg .spread{animation:spread 1.5s ease-out both;transform-box:fill-box;transform-origin:center}
+@keyframes spread{from{transform:scale(.2)}to{transform:scale(1)}}
+svg .crepe{animation:flip 1s 3.5s ease-in-out both;transform-box:view-box;transform-origin:360px 300px}
+@keyframes flip{0%{transform:translateY(0) scaleY(1)}50%{transform:translateY(-140px) scaleY(-.2)}100%{transform:translateY(0) scaleY(1)}}
+svg .crepe circle:first-child{animation:spread 1.5s ease-out both,brown 6s 1s both}
+@keyframes brown{from{fill:#f4d58a}to{fill:#e0ad57}}
+svg .lace{animation:fadein 1s both}
+svg .knead{animation:knead .8s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+@keyframes knead{from{transform:scale(1,1) rotate(-6deg)}to{transform:scale(1.1,.9) rotate(6deg)}}
+svg .hook{animation:hook .8s linear infinite;transform-box:view-box;transform-origin:380px 250px}
+@keyframes hook{from{transform:rotate(-20deg)}to{transform:rotate(20deg)}}
+svg .grow{animation:grow 6s ease-out both;transform-box:fill-box;transform-origin:50% 100%}
+@keyframes grow{from{transform:scale(1,1)}to{transform:scale(1.08,2.1)}}
+svg .cloth{animation:cloth 6s ease-out both}
+@keyframes cloth{from{transform:translateY(0)}to{transform:translateY(-62px)}}
+svg .fold2{animation:fold2 1s 1s ease-in-out both;transform-box:view-box;transform-origin:307px 300px}
+@keyframes fold2{from{transform:rotateY(0)}to{transform:translateX(186px) scaleX(1)}}
+svg .fold3{animation:fold3 1s 2s ease-in-out both}
+@keyframes fold3{from{transform:translateY(0)}to{transform:translate(-186px,-12px)}}
+svg .tri{animation:tri 2s ease-in both;transform-box:fill-box;transform-origin:50% 0}
+@keyframes tri{from{transform:scaleY(1)}to{transform:scaleY(.15);opacity:.3}}
+svg .swirl{animation:fadein .3s both}
+svg .drop2{animation:drop2 .8s cubic-bezier(.5,0,1,1) both}
+@keyframes drop2{from{transform:translateY(0)}to{transform:translateY(330px)}}
+svg .fork3{animation:fork3 3s ease-in-out both}
+@keyframes fork3{0%{opacity:0;transform:translate(330px,320px)}10%{opacity:1;transform:translate(330px,320px)}50%{transform:translate(470px,300px)}90%{opacity:1;transform:translate(340px,310px)}100%{opacity:1;transform:translate(400px,320px)}}
+svg .knife{animation:knife 3s 1.4s linear both}
+@keyframes knife{0%{opacity:0;transform:translate(220px,300px)}5%{opacity:1}100%{opacity:1;transform:translate(580px,300px)}}
+svg .shine{animation:shine .6s both}
+@keyframes shine{0%{opacity:0}50%{opacity:.6}100%{opacity:.15}}

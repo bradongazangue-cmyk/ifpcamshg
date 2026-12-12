@@ -91,24 +91,26 @@ body{background:radial-gradient(circle at 30% 20%,#fff8ec 0,#f6e7cf 55%,#ecd5b0 
 .fr{display:flex;flex-direction:column;gap:22px}.big2{font-size:110px;font-weight:700;line-height:1;color:#ffd27a}
 .sch{font-family:Pacifico;font-size:48px}.fline{font-size:44px;font-weight:600}.fline b{color:#ffd27a;font-size:60px;letter-spacing:2px}
 .fr>*{animation:pop .7s cubic-bezier(.2,1.6,.4,1) both}.fr>*:nth-child(2){animation-delay:.3s}.fr>*:nth-child(3){animation-delay:.6s}.fr>*:nth-child(4){animation-delay:1s}.fr>*:nth-child(5){animation-delay:1.4s}
-/* ===== Format vertical 9:16 (réseaux sociaux) ===== */
+/* ===== Format vertical 9:16 TikTok (zones de l'interface laissées libres : haut 140 px, droite 170 px, bas 300 px) ===== */
 html.v,html.v body{width:1080px;height:1920px}
-.v .top{height:120px;padding:0 30px 0 200px;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px}
-.v .brand{font-size:30px}.v .rtitle{font-size:26px}
-.v .logo{left:20px;top:14px;width:165px;height:165px}
-.v .stage{left:40px;top:200px;width:1000px;height:667px}
-.v .dots{left:40px;width:1000px;top:885px}
-.v .banner{left:40px;top:915px;width:1000px;height:120px}
-.v .cap{font-size:38px}
-.v .sub{left:40px;width:1000px;top:1055px;font-size:34px}
-.v .chef{left:-10px;height:820px;bottom:0}
-.v .chef-tag{left:20px;bottom:30px}
-.v .stu{right:10px;width:360px}.v .stu .ph{width:250px;height:250px}
-.v #stu1{top:1180px}.v #stu2{top:1555px}
-.v .titlecard{flex-direction:column}.v .titlecard .tr{order:-1;flex:none;height:860px}
-.v .titlecard .tl{width:auto;padding:60px 60px;gap:30px}.v .big{font-size:120px}
-.v .fincard{flex-direction:column;justify-content:center;padding:0 70px;gap:60px;text-align:center}
-.v .fr{align-items:center}.v .finlogo{width:600px;height:600px}.v .big2{font-size:120px}.v .fline{font-size:44px}
+.v .top{top:60px;height:130px;background:none;color:#2d2a26;padding:0 30px 0 200px;flex-direction:column;align-items:flex-start;justify-content:center;gap:0}
+.v .brand{font-size:30px}.v .brand span{color:#e8553d}.v .rtitle{font-size:40px;color:#b5541c;font-weight:700;line-height:1.1}
+.v .logo{left:30px;top:52px;width:150px;height:150px}
+.v .stage{left:40px;top:220px;width:1000px;height:700px}
+.v .dots{left:40px;width:1000px;top:935px}
+.v .chef{left:10px;top:975px;bottom:auto;height:470px}
+.v .chef-tag{left:20px;top:1395px;bottom:auto;font-size:19px;padding:6px 16px}
+.v .stu{right:auto;width:240px}.v .stu .ph{width:200px;height:200px;border-width:7px}
+.v .stu .tag{font-size:21px;padding:6px 16px}.v .stu .act{font-size:19px}
+.v #stu1{top:985px;left:330px}.v #stu2{top:985px;left:600px}
+.v .banner{left:40px;top:1450px;width:870px;height:110px;padding:0 22px;gap:18px}
+.v .num{min-width:70px;height:70px;font-size:34px}.v .cap{font-size:34px}
+.v .sub{left:40px;width:870px;top:1575px;font-size:36px;line-height:1.3}
+.v .titlecard{flex-direction:column}.v .titlecard .tr{order:-1;flex:none;height:820px}
+.v .titlecard .tl{width:auto;padding:50px 60px 0;gap:28px}.v .big{font-size:120px}
+.v .fincard{flex-direction:column;justify-content:flex-start;padding:220px 70px 0;gap:50px;text-align:center}
+.v .fr{align-items:center}.v .finlogo{width:520px;height:520px}.v .big2{font-size:110px}.v .fline{font-size:42px}
+.v .titlecard ~ .logo,.v .logo{z-index:20}
 /* ===== animations bibliothèque étendue ===== */
 .crumb{animation:crumb .6s ease-in-out infinite alternate}@keyframes crumb{from{transform:translateY(0)}to{transform:translateY(-14px)}}
 .hands{animation:hands .5s ease-in-out infinite alternate}@keyframes hands{from{transform:translate(-10px,0)}to{transform:translate(10px,8px)}}

@@ -17,3 +17,9 @@ Installation : `bash install.sh` (après la voix off de la branche `voixoff`).
 - `--vertical` : format 9:16 pour les réseaux sociaux (1080×1920). `batch.sh vertical|paysage` rend tout, 3 vidéos en parallèle.
 - Une carte de fin (formation complète, 698 836 905, Douala Ndogbong, 50 m après Baba Hôtel) est ajoutée automatiquement ; le logo est affiché en permanence.
 - Le texte prononcé est déduit du sous-titre (`parle()` : nombres et unités en toutes lettres) ; un champ `dit` le remplace si besoin.
+
+## Version pro TikTok (`pro.py`)
+`pro.py pro/NN-.../recette.json -o video.mp4` : 1080×1920, accroche, ingrédients en illustrations 3D (Fluent Emoji, MIT, à placer dans `emoji/`),
+ingrédients qui tombent dans le bol avec leur quantité, astuces du Chef, sous-titres TikTok, musique générée (`musique.py`) et bruitages.
+Voix : Piper français natif via les modèles sherpa-onnx sur GitHub (`tom` = Chef, `siwis` = étudiantes), dans `/opt/voix/`.
+Vérification : `qa.py fichier.wav` (Whisper small local).
