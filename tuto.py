@@ -1,0 +1,193 @@
+#!/usr/bin/env python3
+"""tuto : fabrique une vidéo tutorielle de pâtisserie à partir d'une fiche recette JSON.
+100 % local et gratuit : voix Kokoro (voixoff), animations HTML/SVG rendues par Chromium, montage ffmpeg.
+
+Usage : tuto recette.json -o sortie.mp4 [--fps 25] [--apercu]   (--apercu = quelques images PNG seulement)
+"""
+import argparse, json, os, shutil, subprocess, sys, tempfile, html
+import numpy as np, soundfile as sf
+
+H = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, H)
+import illus
+
+E = html.escape
+SR = 24000
+VOIX = {"chef": ("im_nicola", 1.0), "etudiante1": ("ff_siwis", 1.0), "etudiante2": ("ff_siwis", 1.08)}
+NOMS = {"chef": "Le Chef", "etudiante1": "Étudiante", "etudiante2": "Étudiante"}
+CHROME = os.environ.get("TUTO_CHROME", "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome")
+
+
+def tts(lines, tmp):
+    from kokoro_onnx import Kokoro
+    K = Kokoro("/opt/voixoff/models/kokoro-v1.0.onnx", "/opt/voixoff/models/voices-v1.0.bin")
+    out = []
+    for i, (who, text) in enumerate(lines):
+        v, sp = VOIX.get(who, VOIX["chef"])
+        a, sr = K.create(text.get("dit", text["texte"]) if isinstance(text, dict) else text, voice=v, speed=sp, lang="fr-fr")
+        assert sr == SR
+        out.append(a.astype(np.float32))
+    return out
+
+
+def build(recette, base):
+    """Calcule le minutage, la piste voix et le HTML."""
+    scenes = recette["scenes"]
+    all_lines = [(l["qui"], l) for s in scenes for l in s["voix"]]
+    audios = tts(all_lines, None)
+    t, k, track, timeline = 0.0, 0, [], []
+    for s in scenes:
+        s["start"] = t
+        t += s.get("avant", 0.6)
+        s["lines"] = []
+        for l in s["voix"]:
+            a = audios[k]; k += 1
+            d = len(a) / SR
+            s["lines"].append({"qui": l["qui"], "texte": l["texte"], "t0": t, "t1": t + d})
+            track.append((t, a))
+            t += d + l.get("pause", 0.35)
+        t = max(t + s.get("apres", 0.7), s["start"] + s.get("min", 0))
+        s["end"] = t
+    total = t + 0.5
+    pcm = np.zeros(int(total * SR) + SR, np.float32)
+    for t0, a in track:
+        i = int(t0 * SR); pcm[i:i + len(a)] += a
+    return scenes, total, pcm
+
+
+def page(recette, scenes, total):
+    r = recette
+    steps = [s for s in scenes if s.get("etape")]
+    nsteps = len(steps)
+    stage = []
+    for i, s in enumerate(scenes):
+        if s["type"] == "titre":
+            continue
+        fn = illus.LIB[s["type"]]
+        stage.append(f'<div class="scene" id="sc{i}">{fn(s)}</div>')
+    title = scenes[0]
+    chips = "".join(f'<div class="chip">{E(c)}</div>' for c in r["infos"])
+    data = [{"start": s["start"], "end": s["end"], "type": s["type"], "etape": s.get("etape"), "titre": s.get("titre", ""),
+             "acteur": s.get("acteur"), "action": s.get("action", ""), "lines": s["lines"]} for s in scenes]
+    return f"""<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="style.css"></head><body>
+<div class="pattern"></div>
+<div class="top"><div class="brand">IFPCAM-SHG <span>·</span> L'École des Maîtres</div><div class="rtitle">{E(r['livre'])} · Recette n°{r['numero']} — {E(r['nom'])}</div></div>
+<img class="chef" id="chef" src="people/chef.png"/>
+<div class="tag chef-tag">Le Chef <b>· formateur</b></div>
+<div class="stu" id="stu1"><img class="ph" src="people/etudiante1_portrait.jpg"/><div class="tag lab" style="position:static">Étudiante</div><span class="act" id="act1"></span></div>
+<div class="stu" id="stu2"><img class="ph" src="people/etudiante2_portrait.jpg"/><div class="tag lab" style="position:static">Étudiante</div><span class="act" id="act2"></span></div>
+<div class="stage">{''.join(stage)}</div>
+<div class="banner"><div class="num" id="num">★</div><div class="cap" id="cap"></div></div>
+<div class="sub" id="sub"></div>
+<div class="dots">{''.join(f'<div class="dot" id="d{j + 1}"></div>' for j in range(nsteps))}</div>
+<div class="titlecard" id="title"><div class="tl"><div class="kicker">{E(r['livre'])} · Recette n°{r['numero']}</div>
+<div class="big">{E(r['nom'])}</div><div class="chips">{chips}</div>
+<div class="byline"><img src="people/chef_portrait.jpg"/><div>Avec le Chef et ses étudiantes<br/><b style="color:#ffd27a">IFPCAM-SHG · Douala</b></div></div></div>
+<div class="tr"><img src="{E(title['image'])}" class="kenburns" id="titleimg"/></div></div>
+<script>
+const S={json.dumps(data, ensure_ascii=False)}, N={nsteps};
+const anims=new Map();
+document.querySelectorAll('.scene').forEach(el=>anims.set(el.id, el.getAnimations({{subtree:true}})));
+const tAnims=document.getElementById('title').getAnimations({{subtree:true}});
+function ease(x){{return x<0?0:x>1?1:x*x*(3-2*x)}}
+window.seek=function(t){{
+  let cur=0; S.forEach((s,i)=>{{ if(t>=s.start) cur=i; }});
+  const s=S[cur];
+  // titre
+  const tc=document.getElementById('title');
+  if(s.type==='titre'){{ tc.style.opacity=1-ease((t-(s.end-0.5))/0.5); tAnims.forEach(a=>{{a.currentTime=(t-s.start)*1000}}); }} else tc.style.opacity=0;
+  // scènes
+  S.forEach((x,i)=>{{ const el=document.getElementById('sc'+i); if(!el) return;
+    const vis=(i===cur)?ease((t-x.start)/0.45):0; el.style.opacity=vis;
+    if(i===cur) anims.get(el.id).forEach(a=>{{a.currentTime=Math.max(0,(t-x.start))*1000}}); }});
+  // bandeau
+  document.getElementById('num').textContent = s.etape? s.etape : '★';
+  document.getElementById('cap').textContent = s.titre;
+  for(let j=1;j<=N;j++){{ const d=document.getElementById('d'+j); d.className='dot'+(s.etape===j?' on':(s.etape>j||(!s.etape&&cur>0&&S[cur].type==='conseils')?' done':'')); }}
+  // sous-titres + qui parle
+  let speaking=null, txt='';
+  s.lines.forEach(l=>{{ if(t>=l.t0-0.1 && t<=l.t1+0.3){{ speaking=l.qui; txt=l.texte; }} }});
+  if(!txt){{ const prev=s.lines.filter(l=>l.t1<t); if(prev.length && t-prev[prev.length-1].t1<0.6) txt=prev[prev.length-1].texte; }}
+  const sub=document.getElementById('sub');
+  sub.innerHTML = txt? '<span class="who">'+(speaking==='chef'||!speaking?'Le Chef':'Étudiante')+' : </span>'+txt : '';
+  // chef : respiration + léger balancement quand il parle
+  const chef=document.getElementById('chef');
+  const talk = speaking==='chef'? Math.sin(t*9)*0.006+Math.sin(t*3.1)*0.8 : 0;
+  chef.style.transform=`scale(${{1+Math.sin(t*1.7)*0.006}}) rotate(${{talk}}deg)`;
+  // étudiantes : mise en avant quand elles agissent ou parlent
+  ['etudiante1','etudiante2'].forEach((w,k)=>{{
+    const el=document.getElementById('stu'+(k+1)), act=document.getElementById('act'+(k+1));
+    const on = s.acteur===w || speaking===w;
+    const pulse = speaking===w? 1+Math.abs(Math.sin(t*8))*0.03 : 1;
+    el.style.transform=`scale(${{(on?1.08:0.9)*pulse}})`; el.style.opacity=on?1:0.55;
+    act.textContent = s.acteur===w && s.action ? s.action : ''; act.style.display = act.textContent?'block':'none';
+  }});
+  // compteurs
+  const lt=t-s.start;
+  document.querySelectorAll('#sc'+cur+' [data-count]').forEach(e=>{{
+    const n=+e.dataset.count, st=+e.dataset.countStart, du=+e.dataset.countDur;
+    e.textContent=Math.round(n*Math.min(1,Math.max(0,(lt-st)/du)))+(e.dataset.suffix||'');
+  }});
+}};
+</script></body></html>"""
+
+
+def render(html_path, out_mp4, wav, total, fps, apercu):
+    from playwright.sync_api import sync_playwright
+    n = int(total * fps)
+    with sync_playwright() as p:
+        b = p.chromium.launch(executable_path=CHROME, args=["--allow-file-access-from-files"])
+        pg = b.new_page(viewport={"width": 1920, "height": 1080})
+        pg.goto("file://" + html_path); pg.wait_for_timeout(800)
+        if apercu:
+            for k, t in enumerate(apercu):
+                pg.evaluate(f"seek({t})"); pg.screenshot(path=f"{out_mp4}_{k:02d}.png")
+            b.close(); return
+        ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg", "-i", "-",
+                               "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+                               "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out_mp4], stdin=subprocess.PIPE)
+        for i in range(n):
+            pg.evaluate(f"seek({i / fps})")
+            ff.stdin.write(pg.screenshot(type="jpeg", quality=90))
+            if i % (fps * 10) == 0: print(f"  {i / fps:.0f}/{total:.0f} s", flush=True)
+        ff.stdin.close(); ff.wait(); b.close()
+
+
+def master_audio(pcm, path, music=None):
+    raw = os.path.join(os.path.dirname(path), "raw.wav"); sf.write(raw, pcm, SR)
+    af = ("highpass=f=80,equalizer=f=3000:t=q:w=1.5:g=2,acompressor=threshold=0.1:ratio=3:attack=8:release=120:makeup=2,"
+          "aecho=0.9:0.6:28|47:0.08|0.05,alimiter=limit=0.9")
+    if music:
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-stream_loop", "-1", "-i", music, "-filter_complex",
+               f"[0:a]{af},aresample=48000[v];[1:a]volume=0.10,aresample=48000[m];[v][m]amix=inputs=2:duration=first:normalize=0[a]",
+               "-map", "[a]", path]
+    else:
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", af + ",aresample=48000", path]
+    subprocess.run(cmd, check=True)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("recette"); ap.add_argument("-o", "--out", default="tuto.mp4")
+    ap.add_argument("--fps", type=int, default=25); ap.add_argument("--apercu", help="temps séparés par des virgules")
+    ap.add_argument("--musique")
+    a = ap.parse_args()
+    rec = json.load(open(a.recette, encoding="utf-8"))
+    base = os.path.dirname(os.path.abspath(a.recette))
+    work = tempfile.mkdtemp(prefix="tuto_")
+    for d in ("fonts",): shutil.copytree(os.path.join(H, d), os.path.join(work, d))
+    shutil.copy(os.path.join(H, "style.css"), work)
+    for d in ("people", "images"):
+        if os.path.isdir(os.path.join(base, d)): shutil.copytree(os.path.join(base, d), os.path.join(work, d))
+    scenes, total, pcm = build(rec, base)
+    wav = os.path.join(work, "voix.wav"); master_audio(pcm, wav, a.musique)
+    hp = os.path.join(work, "index.html"); open(hp, "w", encoding="utf-8").write(page(rec, scenes, total))
+    print(f"Durée : {total:.1f} s, {len(scenes)} scènes")
+    out = os.path.abspath(a.out)
+    render(hp, out, wav, total, a.fps, [float(x) for x in a.apercu.split(",")] if a.apercu else None)
+    json.dump([{k: s[k] for k in ("type", "start", "end")} for s in scenes], open(out + ".minutage.json", "w"), indent=1)
+    print(out)
+
+
+if __name__ == "__main__":
+    main()

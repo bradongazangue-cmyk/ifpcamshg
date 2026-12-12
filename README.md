@@ -1,0 +1,13 @@
+# tuto — vidéos tutorielles de pâtisserie, en local et sans crédits
+
+`tuto recette.json -o recette.mp4` fabrique une vidéo 1080p : carte titre, mise en place, chaque étape animée
+(bol et fouet, ajout, tamisage, repos au froid, étalage/détaillage, dorure, four…), le Chef qui présente,
+les étudiantes mises en avant quand elles agissent ou parlent, sous-titres, points critiques.
+
+- Voix : Kokoro en local (Chef = `im_nicola`, étudiantes = `ff_siwis`). Champ `dit` = texte prononcé (chiffres en lettres), `texte` = sous-titre.
+- Images : à côté de `recette.json`, dossier `people/` (`chef.png` détouré, `etudiante1_portrait.jpg`, `etudiante2_portrait.jpg`) et `images/`.
+  Les photos ne sont pas dans ce dépôt public.
+- Aperçu rapide : `tuto recette.json -o test --apercu 3,20,40` (PNG aux secondes données).
+- Types de scènes : voir `illus.py` (`titre`, `ingredients`, `bol_fouet`, `ajout`, `tamiser`, `repos_froid`, `etaler`, `dorer`, `four`, `photo`, `conseils`).
+
+Installation : `bash install.sh` (après la voix off de la branche `voixoff`).
