@@ -1,0 +1,220 @@
+{
+ "livre": "Tome 3",
+ "numero": 11,
+ "nom": "Cake au yaourt",
+ "infos": [
+  "1 moule à cake de 26 cm",
+  "Préparation 15 min",
+  "Cuisson 40–45 min"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "image": "images/photo.jpg",
+   "kicker": "RECETTE PRO · TOME 3",
+   "sous": "1 moule à cake de 26 cm · Cuisson 40–45 min",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Aujourd'hui à l'IFPCAM-SHG : le cake au yaourt. La vraie méthode de pâtissier, étape par étape !"
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "acteur": "etudiante1",
+   "action": "pèse tout",
+   "items": [
+    {
+     "e": "oeuf",
+     "q": "3 (150 g)",
+     "n": "Œufs"
+    },
+    {
+     "e": "sucre",
+     "q": "100 g",
+     "n": "Sucre"
+    },
+    {
+     "e": "beurre",
+     "q": "100 g",
+     "n": "Matière grasse fondue"
+    },
+    {
+     "e": "lait",
+     "q": "60 g",
+     "n": "Yaourt nature"
+    },
+    {
+     "e": "farine",
+     "q": "200 g",
+     "n": "Farine"
+    },
+    {
+     "e": "levure",
+     "q": "10 g",
+     "n": "Levure chimique"
+    }
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Je suis le Chef Bradong, avec Ant, et Shelsea. Pour 1 moule à cake de 26 cm, il nous faut : œufs, sucre, matière grasse fondue, yaourt nature, farine, levure chimique."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, tout est pesé au gramme près !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Parfait ! Une balance précise, c'est la base de la pâtisserie."
+    }
+   ]
+  },
+  {
+   "etape": 1,
+   "titre": "Fouetter œufs et sucre",
+   "acteur": "etudiante1",
+   "action": "fouette les œufs",
+   "min": 6,
+   "items": [
+    {
+     "e": "oeuf",
+     "q": "3 (150 g)",
+     "n": "œufs"
+    },
+    {
+     "e": "sucre",
+     "q": "100 g",
+     "n": "sucre"
+    }
+   ],
+   "couleur": "#f5b942",
+   "couleur_fin": "#fbe7a8",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on fouette les œufs et le sucre."
+    }
+   ]
+  },
+  {
+   "etape": 2,
+   "titre": "Yaourt, puis matière grasse fondue",
+   "acteur": "etudiante2",
+   "action": "ajoute le yaourt",
+   "min": 6,
+   "items": [
+    {
+     "e": "lait",
+     "q": "60 g",
+     "n": "yaourt nature"
+    }
+   ],
+   "couleur_ajout": "#ffffff",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on ajoute le yaourt, puis la matière grasse fondue."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Regardez bien la texture !"
+    }
+   ]
+  },
+  {
+   "etape": 3,
+   "titre": "Farine + levure tamisées",
+   "acteur": "etudiante1",
+   "action": "incorpore la farine",
+   "min": 6,
+   "items": [
+    {
+     "e": "farine",
+     "q": "200 g",
+     "n": "farine"
+    },
+    {
+     "e": "levure",
+     "q": "10 g",
+     "n": "levure chimique"
+    }
+   ],
+   "outil": "maryse",
+   "type": "tamis",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on incorpore la farine et la levure tamisées."
+    }
+   ]
+  },
+  {
+   "etape": 4,
+   "titre": "Cuire à 170 °C, 40 à 45 min",
+   "acteur": "etudiante2",
+   "action": "verse et enfourne",
+   "min": 6,
+   "moule": "cake",
+   "type": "verser",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on verse dans le moule et on cuit à 170 °C, 40 à 45 minutes."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Et la version marbrée, Chef ?"
+    },
+    {
+     "qui": "chef",
+     "texte": "Un tiers de la pâte avec 15 g de cacao et 15 g de lait, puis on alterne les deux pâtes dans le moule."
+    }
+   ]
+  },
+  {
+   "type": "resultat",
+   "image": "images/photo.jpg",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "etudiante2",
+     "texte": "Je peux goûter, Chef ?"
+    },
+    {
+     "qui": "chef",
+     "texte": "Bien sûr ! Vous l'avez mérité."
+    }
+   ],
+   "titre": "Le résultat de nos étudiants",
+   "stamp": "RÉALISÉ À L'IFPCAM-SHG ✨"
+  },
+  {
+   "type": "conseils",
+   "points": [
+    [
+     "warning",
+     "Ne pas trop mélanger après la farine pour garder une mie légère."
+    ],
+    [
+     "package",
+     "Conservation : 5 jours filmé."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "À retenir : ne pas trop mélanger après la farine pour garder une mie légère. Conservation : 5 jours filmé. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "livre": "Tome 3",
+ "numero": 6,
+ "nom": "Tartelettes crème pâtissière et fruits",
+ "infos": [
+  "12 tartelettes de 8 cm",
+  "Assemblage 20 min"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "image": "images/photo.jpg",
+   "kicker": "RECETTE PRO · TOME 3",
+   "sous": "12 tartelettes de 8 cm · Assemblage 20 min",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Tartelettes crème pâtissière et fruits, version pro ! Restez jusqu'au bout : je vous montre tout, étape par étape."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "acteur": "etudiante1",
+   "action": "pèse tout",
+   "items": [
+    {
+     "e": "pie",
+     "q": "12",
+     "n": "Fonds cuits"
+    },
+    {
+     "e": "custard",
+     "q": "500 g",
+     "n": "Crème pâtissière"
+    },
+    {
+     "e": "strawberry",
+     "q": "400 g",
+     "n": "Fruits frais"
+    },
+    {
+     "e": "honey_pot",
+     "q": "100 g",
+     "n": "Nappage ou confiture d'abricot"
+    }
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Je suis le Chef Bradong, avec Ant, et Shelsea. Pour 12 tartelettes de 8 cm, il nous faut : fonds cuits, crème pâtissière, fruits frais, nappage ou confiture d'abricot."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Oui Chef, les fonds, la crème et les fruits sont prêts !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Parfait ! Une balance précise, c'est la base de la pâtisserie."
+    }
+   ]
+  },
+  {
+   "etape": 1,
+   "titre": "Lisser la crème pâtissière froide",
+   "acteur": "etudiante1",
+   "action": "lisse la crème",
+   "min": 6,
+   "items": [],
+   "couleur": "#f7e08a",
+   "couleur_fin": "#fbeaa8",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on lisse la crème pâtissière froide au fouet."
+    }
+   ]
+  },
+  {
+   "etape": 2,
+   "titre": "Pocher la crème jusqu'à 2 mm du bord",
+   "acteur": "etudiante2",
+   "action": "poche la crème",
+   "min": 7,
+   "astuce": "tenez la poche bien verticale et serrez régulièrement.",
+   "forme": "fond",
+   "type": "pocher",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on poche la crème dans les fonds jusqu'à 2 mm du bord."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "C'est parti, Chef !"
+    }
+   ]
+  },
+  {
+   "etape": 3,
+   "titre": "Disposer les fruits taillés",
+   "acteur": "etudiante1",
+   "action": "dispose les fruits",
+   "min": 8,
+   "type": "tartelettes",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on dispose les fruits taillés régulièrement : dés, éventails ou lamelles."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "La mangue en rose, ça rend très bien, Chef !"
+    }
+   ]
+  },
+  {
+   "etape": 4,
+   "titre": "Napper au pinceau",
+   "acteur": "etudiante2",
+   "action": "nappe les fruits",
+   "min": 6,
+   "badge": "Napper",
+   "type": "dorer",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on nappe au pinceau pour faire briller et protéger les fruits."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Comme ça, Chef ?"
+    }
+   ]
+  },
+  {
+   "type": "resultat",
+   "image": "images/photo.jpg",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "etudiante2",
+     "texte": "Waouh, Chef ! C'est magnifique !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Et voilà le travail ! Bravo les filles."
+    }
+   ],
+   "titre": "Le résultat de nos étudiants",
+   "stamp": "RÉALISÉ À L'IFPCAM-SHG ✨"
+  },
+  {
+   "type": "conseils",
+   "points": [
+    [
+     "warning",
+     "Garnir au dernier moment pour que le fond reste croustillant. Un voile de chocolat blanc fondu au pinceau l'imperméabilise."
+    ],
+    [
+     "package",
+     "Conservation : 24 h au réfrigérateur."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "À retenir : garnir au dernier moment pour que le fond reste croustillant. Un voile de chocolat blanc fondu au pinceau l'imperméabilise. Conservation : 24 h au réfrigérateur. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "livre": "Tome 3",
+ "numero": 4,
+ "nom": "Biscuits merveille",
+ "infos": [
+  "40 biscuits",
+  "Préparation 20 min",
+  "Cuisson 12–14 min"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "image": "images/photo.jpg",
+   "kicker": "RECETTE PRO · TOME 3",
+   "sous": "40 biscuits · Cuisson 12–14 min",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Voici le secret pour réussir les biscuits merveille à chaque fois. Suivez-moi !"
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "acteur": "etudiante1",
+   "action": "pèse tout",
+   "items": [
+    {
+     "e": "beurre",
+     "q": "250 g",
+     "n": "Beurre pommade"
+    },
+    {
+     "e": "sucre_glace",
+     "q": "60 g",
+     "n": "Sucre glace"
+    },
+    {
+     "e": "farine",
+     "q": "225 g",
+     "n": "Farine"
+    },
+    {
+     "e": "maizena",
+     "q": "75 g",
+     "n": "Maïzena"
+    },
+    {
+     "e": "sel",
+     "q": "1 pincée",
+     "n": "Sel"
+    },
+    {
+     "e": "arome",
+     "q": "5 g",
+     "n": "Vanille"
+    }
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Je suis le Chef Bradong, avec Ant, et Shelsea. Pour 40 biscuits, il nous faut : beurre pommade, sucre glace, farine, maïzena, sel, vanille."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, tout est pesé au gramme près !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Parfait ! Une balance précise, c'est la base de la pâtisserie."
+    }
+   ]
+  },
+  {
+   "etape": 1,
+   "titre": "Fouetter beurre, sucre glace, sel, vanille",
+   "acteur": "etudiante1",
+   "action": "fouette le beurre",
+   "min": 6,
+   "items": [
+    {
+     "e": "beurre",
+     "q": "250 g",
+     "n": "beurre pommade"
+    },
+    {
+     "e": "sucre_glace",
+     "q": "60 g",
+     "n": "sucre glace"
+    },
+    {
+     "e": "sel",
+     "q": "1 pincée",
+     "n": "sel"
+    },
+    {
+     "e": "arome",
+     "q": "5 g",
+     "n": "vanille"
+    }
+   ],
+   "couleur": "#f2c94c",
+   "couleur_fin": "#fff6dc",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on fouette le beurre pommade avec le sucre glace, le sel et la vanille pendant 3 minutes, jusqu'à une texture mousseuse."
+    }
+   ]
+  },
+  {
+   "etape": 2,
+   "titre": "Tamiser farine et maïzena, incorporer",
+   "acteur": "etudiante2",
+   "action": "incorpore à la maryse",
+   "min": 6,
+   "items": [
+    {
+     "e": "farine",
+     "q": "225 g",
+     "n": "farine"
+    },
+    {
+     "e": "maizena",
+     "q": "75 g",
+     "n": "maïzena"
+    }
+   ],
+   "outil": "maryse",
+   "type": "tamis",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on tamise la farine et la maïzena, et on incorpore à la maryse sans trop mélanger."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Comme ça, Chef ?"
+    }
+   ]
+  },
+  {
+   "etape": 3,
+   "titre": "Pocher des rosaces de 4 cm",
+   "acteur": "etudiante1",
+   "action": "poche les rosaces",
+   "min": 7,
+   "astuce": "tenez la poche bien verticale et serrez régulièrement.",
+   "forme": "rosace",
+   "type": "pocher",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on garnit une poche avec une douille cannelée numéro 8 ou 10, et on poche des rosaces, bâtonnets ou coquilles de 4 cm."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, elles gardent bien leur relief !"
+    }
+   ]
+  },
+  {
+   "etape": 4,
+   "titre": "15 min au froid",
+   "acteur": "etudiante2",
+   "action": "met au froid",
+   "min": 6,
+   "astuce": "le froid raffermit le beurre : la pâte se travaille sans coller.",
+   "duree": "15 min",
+   "type": "froid",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on réserve 15 minutes au froid pour garder le relief."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Je m'en occupe, Chef !"
+    }
+   ]
+  },
+  {
+   "etape": 5,
+   "titre": "Cuire à 165 °C, 12 à 14 min",
+   "acteur": "etudiante1",
+   "action": "enfourne",
+   "min": 8,
+   "astuce": "chaque four est différent : surveillez la coloration les dernières minutes.",
+   "temperature": 165,
+   "minutes": 14,
+   "type": "four",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : cuisson à 165 °C, 12 à 14 minutes : les bords doivent à peine blondir."
+    }
+   ]
+  },
+  {
+   "type": "resultat",
+   "image": "images/photo.jpg",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "etudiante2",
+     "texte": "Chef, on dirait celles d'une boutique !"
+    },
+    {
+     "qui": "chef",
+     "texte": "C'est ça, la méthode IFPCAM-SHG !"
+    }
+   ],
+   "titre": "Le résultat de nos étudiants",
+   "stamp": "RÉALISÉ À L'IFPCAM-SHG ✨"
+  },
+  {
+   "type": "conseils",
+   "points": [
+    [
+     "warning",
+     "Un beurre trop mou fait couler les rosaces, trop dur il rend le pochage impossible. Visez 20 °C."
+    ],
+    [
+     "package",
+     "Conservation : 2 semaines en boîte hermétique."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "À retenir : un beurre trop mou fait couler les rosaces, trop dur il rend le pochage impossible. Visez 20 °C. Conservation : 2 semaines en boîte hermétique. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

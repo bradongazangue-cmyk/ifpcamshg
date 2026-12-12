@@ -1,0 +1,268 @@
+{
+ "livre": "Tome 3",
+ "numero": 21,
+ "nom": "Glace italienne",
+ "infos": [
+  "3,5 L de mix, 45 à 50 cornets",
+  "Préparation 20 min",
+  "Maturation 4 h"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "image": "images/photo.jpg",
+   "kicker": "RECETTE PRO · TOME 3",
+   "sous": "3,5 L de mix, 45 à 50 cornets · Maturation 4 h",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Glace italienne, version pro ! Restez jusqu'au bout : je vous montre tout, étape par étape."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "acteur": "etudiante1",
+   "action": "pèse tout",
+   "items": [
+    {
+     "e": "eau",
+     "q": "2 L",
+     "n": "Eau potable"
+    },
+    {
+     "e": "lait_poudre",
+     "q": "250 g",
+     "n": "Lait en poudre"
+    },
+    {
+     "e": "sucre",
+     "q": "500 g",
+     "n": "Sucre"
+    },
+    {
+     "e": "stabil",
+     "q": "dosage fabricant",
+     "n": "Stabilisateur"
+    },
+    {
+     "e": "custard",
+     "q": "500 g",
+     "n": "Chantilly"
+    },
+    {
+     "e": "arome",
+     "q": "au choix",
+     "n": "Arôme + colorant"
+    }
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Je suis le Chef Bradong, avec Ant, et Shelsea. Pour 3,5 L de mix, 45 à 50 cornets, il nous faut : eau potable, lait en poudre, sucre, stabilisateur, chantilly, arôme + colorant."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, tout est pesé au gramme près !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Parfait ! Une balance précise, c'est la base de la pâtisserie."
+    }
+   ]
+  },
+  {
+   "etape": 1,
+   "titre": "Mélanger à sec sucre, lait en poudre, stabilisateur",
+   "acteur": "etudiante1",
+   "action": "mélange à sec",
+   "min": 6,
+   "items": [
+    {
+     "e": "lait_poudre",
+     "q": "250 g",
+     "n": "lait en poudre"
+    },
+    {
+     "e": "sucre",
+     "q": "500 g",
+     "n": "sucre"
+    }
+   ],
+   "outil": "maryse",
+   "type": "tamis",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on mélange à sec le sucre, le lait en poudre et le stabilisateur. Ce mélange à sec évite les grumeaux."
+    }
+   ]
+  },
+  {
+   "etape": 2,
+   "titre": "Eau à 40–45 °C, poudres en pluie",
+   "acteur": "etudiante2",
+   "action": "mixe les poudres",
+   "min": 6,
+   "temperature": "45°C",
+   "type": "casserole",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on chauffe l'eau entre 40 et 45 °C, et on verse les poudres en pluie en mixant au mixeur plongeant."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Facile quand on connaît la technique !"
+    }
+   ]
+  },
+  {
+   "etape": 3,
+   "titre": "Pasteuriser à 85 °C, 1 min",
+   "acteur": "etudiante1",
+   "action": "pasteurise",
+   "min": 6,
+   "temperature": "85°C",
+   "type": "casserole",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on porte à 85 °C pendant une minute : c'est la pasteurisation."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "C'est obligatoire, Chef ?"
+    },
+    {
+     "qui": "chef",
+     "texte": "Oui, c'est l'hygiène qui protège nos clients !"
+    }
+   ]
+  },
+  {
+   "etape": 4,
+   "titre": "Refroidir sous 10 °C",
+   "acteur": "etudiante2",
+   "action": "refroidit le mix",
+   "min": 6,
+   "temperature": "< 10°C",
+   "couleur": "#fff3e0",
+   "type": "bain_glace",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on refroidit rapidement sous 10 °C dans un bain d'eau glacée."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Regardez bien la texture !"
+    }
+   ]
+  },
+  {
+   "etape": 5,
+   "titre": "Arôme, colorant, chantilly : mixer 1 min",
+   "acteur": "etudiante1",
+   "action": "ajoute la chantilly",
+   "min": 6,
+   "items": [
+    {
+     "e": "custard",
+     "q": "500 g",
+     "n": "chantilly"
+    },
+    {
+     "e": "arome",
+     "q": "au choix",
+     "n": "arôme + colorant"
+    }
+   ],
+   "couleur": "#fff3e0",
+   "couleur_fin": "#f7c6d9",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on ajoute l'arôme et le colorant, puis la chantilly, et on mixe une minute."
+    }
+   ]
+  },
+  {
+   "etape": 6,
+   "titre": "Maturer 4 h entre 0 et 4 °C",
+   "acteur": "etudiante2",
+   "action": "met à maturer",
+   "min": 6,
+   "astuce": "le froid raffermit le beurre : la pâte se travaille sans coller.",
+   "duree": "4 h",
+   "type": "froid",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on laisse maturer 4 heures au réfrigérateur : le stabilisateur s'hydrate et la glace sera plus onctueuse."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Je m'en occupe, Chef !"
+    }
+   ]
+  },
+  {
+   "etape": 7,
+   "titre": "Turbiner dans la machine",
+   "acteur": "etudiante1",
+   "action": "sert les cornets",
+   "min": 7,
+   "type": "glace",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 7 : on verse dans la cuve de la machine et on turbine selon le mode d'emploi."
+    }
+   ]
+  },
+  {
+   "type": "resultat",
+   "image": "images/photo.jpg",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "etudiante2",
+     "texte": "Waouh, Chef ! C'est magnifique !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Et voilà le travail ! Bravo les filles."
+    }
+   ],
+   "titre": "Le résultat attendu",
+   "stamp": "RÉSULTAT PRO ✨",
+   "credit": "Photo : Willis Lam, CC BY-SA 2.0"
+  },
+  {
+   "type": "conseils",
+   "points": [
+    [
+     "warning",
+     "Un mix non pasteurisé ou laissé tiède est un risque sanitaire majeur. Le stabilisateur se dose selon la fiche du fabricant."
+    ],
+    [
+     "package",
+     "Conservation : mix maturé 48 h au froid ; nettoyage complet de la machine chaque jour."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "À retenir : un mix non pasteurisé ou laissé tiède est un risque sanitaire majeur. Le stabilisateur se dose selon la fiche du fabricant. Conservation : mix maturé 48 h au froid ; nettoyage complet de la machine chaque jour. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

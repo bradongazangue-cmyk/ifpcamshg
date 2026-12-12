@@ -1,0 +1,263 @@
+{
+ "livre": "Tome 3",
+ "numero": 15,
+ "nom": "Beignets « boules de neige »",
+ "infos": [
+  "25 boules de 18 g",
+  "Préparation 15 min",
+  "Friture 3–4 min"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "image": "images/photo.jpg",
+   "kicker": "RECETTE PRO · TOME 3",
+   "sous": "25 boules de 18 g · Friture 3–4 min",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Beignets « boules de neige », version pro ! Restez jusqu'au bout : je vous montre tout, étape par étape."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "acteur": "etudiante1",
+   "action": "pèse tout",
+   "items": [
+    {
+     "e": "farine",
+     "q": "200 g",
+     "n": "Farine"
+    },
+    {
+     "e": "oeuf",
+     "q": "3 (150 g)",
+     "n": "Œufs"
+    },
+    {
+     "e": "sucre",
+     "q": "80 g",
+     "n": "Sucre"
+    },
+    {
+     "e": "beurre",
+     "q": "80 g",
+     "n": "Beurre pommade"
+    },
+    {
+     "e": "levure",
+     "q": "10 g",
+     "n": "Levure chimique"
+    },
+    {
+     "e": "arome",
+     "q": "5 g",
+     "n": "Arôme"
+    },
+    {
+     "e": "sucre_glace",
+     "q": "100 g",
+     "n": "Sucre glace"
+    }
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Je suis le Chef Bradong, avec Ant, et Shelsea. Pour 25 boules de 18 g, il nous faut : farine, œufs, sucre, beurre pommade, levure chimique, arôme, sucre glace."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, tout est pesé au gramme près !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Parfait ! Une balance précise, c'est la base de la pâtisserie."
+    }
+   ]
+  },
+  {
+   "etape": 1,
+   "titre": "Crémer beurre et sucre",
+   "acteur": "etudiante1",
+   "action": "crème le beurre",
+   "min": 6,
+   "items": [
+    {
+     "e": "sucre",
+     "q": "80 g",
+     "n": "sucre"
+    },
+    {
+     "e": "beurre",
+     "q": "80 g",
+     "n": "beurre pommade"
+    }
+   ],
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on crème le beurre et le sucre."
+    }
+   ]
+  },
+  {
+   "etape": 2,
+   "titre": "Œufs un par un, puis l'arôme",
+   "acteur": "etudiante2",
+   "action": "ajoute les œufs",
+   "min": 6,
+   "items": [
+    {
+     "e": "oeuf",
+     "q": "3 (150 g)",
+     "n": "œufs"
+    },
+    {
+     "e": "arome",
+     "q": "5 g",
+     "n": "arôme"
+    }
+   ],
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on ajoute les œufs un par un, puis l'arôme."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Regardez bien la texture !"
+    }
+   ]
+  },
+  {
+   "etape": 3,
+   "titre": "Farine + levure : pâte souple",
+   "acteur": "etudiante1",
+   "action": "incorpore la farine",
+   "min": 6,
+   "items": [
+    {
+     "e": "farine",
+     "q": "200 g",
+     "n": "farine"
+    },
+    {
+     "e": "levure",
+     "q": "10 g",
+     "n": "levure chimique"
+    }
+   ],
+   "outil": "maryse",
+   "type": "tamis",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on incorpore la farine et la levure tamisées. La pâte doit être souple mais pas collante."
+    }
+   ]
+  },
+  {
+   "etape": 4,
+   "titre": "Petites boules de 18 g",
+   "acteur": "etudiante2",
+   "action": "façonne les boules",
+   "min": 7,
+   "poids": "18 g",
+   "taille": 28,
+   "type": "bouler",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on façonne de petites boules de 18 g entre les mains légèrement huilées."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Facile quand on connaît la technique !"
+    }
+   ]
+  },
+  {
+   "etape": 5,
+   "titre": "Frire à 165 °C, 3 à 4 min",
+   "acteur": "etudiante1",
+   "action": "surveille la friture",
+   "min": 7,
+   "astuce": "vérifiez la température de l'huile au thermomètre : trop chaude, l'intérieur reste cru.",
+   "temperature": 165,
+   "taille": 26,
+   "type": "friture",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on frit à 165 °C, 3 à 4 minutes."
+    }
+   ]
+  },
+  {
+   "etape": 6,
+   "titre": "Rouler dans le sucre glace",
+   "acteur": "etudiante2",
+   "action": "roule dans le sucre glace",
+   "min": 7,
+   "sucre": true,
+   "couleur": "#c47a22",
+   "taille": 28,
+   "type": "bouler",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on égoutte, puis on roule généreusement dans le sucre glace une fois tièdes. Trois boules par coupe de glace !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Regardez bien la texture !"
+    }
+   ]
+  },
+  {
+   "type": "resultat",
+   "image": "images/photo.jpg",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "etudiante2",
+     "texte": "Waouh, Chef ! C'est magnifique !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Et voilà le travail ! Bravo les filles."
+    }
+   ],
+   "titre": "Le résultat attendu",
+   "stamp": "RÉSULTAT PRO ✨",
+   "credit": "Photo : Afrolems, CC BY-SA 4.0"
+  },
+  {
+   "type": "conseils",
+   "points": [
+    [
+     "warning",
+     "Des boules trop grosses restent crues au centre : pesez les premières pour calibrer la main."
+    ],
+    [
+     "package",
+     "Conservation : le jour même."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "À retenir : des boules trop grosses restent crues au centre : pesez les premières pour calibrer la main. Conservation : le jour même. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

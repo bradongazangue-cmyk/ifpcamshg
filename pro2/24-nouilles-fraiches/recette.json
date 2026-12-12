@@ -1,0 +1,227 @@
+{
+ "livre": "Tome 3",
+ "numero": 24,
+ "nom": "Pâte à nouilles fraîches",
+ "infos": [
+  "400 g, 4 portions",
+  "Préparation 20 min",
+  "Repos 30 min",
+  "Cuisson 2–3 min"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "image": "images/photo.jpg",
+   "kicker": "RECETTE PRO · TOME 3",
+   "sous": "400 g, 4 portions · Cuisson 2–3 min",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Pâte à nouilles fraîches, version pro ! Restez jusqu'au bout : je vous montre tout, étape par étape."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "acteur": "etudiante1",
+   "action": "pèse tout",
+   "items": [
+    {
+     "e": "farine",
+     "q": "250 g",
+     "n": "Farine"
+    },
+    {
+     "e": "oeuf",
+     "q": "2 (100 g)",
+     "n": "Œufs entiers"
+    },
+    {
+     "e": "jaune",
+     "q": "1 (20 g)",
+     "n": "Jaune d'œuf"
+    },
+    {
+     "e": "sel",
+     "q": "1 pincée",
+     "n": "Sel"
+    }
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Je suis le Chef Bradong, avec Ant, et Shelsea. Pour 400 g, 4 portions, il nous faut : farine, œufs entiers, jaune d'œuf, sel."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, tout est pesé au gramme près !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Parfait ! Une balance précise, c'est la base de la pâtisserie."
+    }
+   ]
+  },
+  {
+   "etape": 1,
+   "titre": "Fontaine : œufs, jaune, sel au centre",
+   "acteur": "etudiante1",
+   "action": "fait la fontaine",
+   "min": 6,
+   "type": "fontaine",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on dispose la farine en fontaine, et on ajoute les œufs, le jaune et le sel au centre."
+    }
+   ]
+  },
+  {
+   "etape": 2,
+   "titre": "Battre à la fourchette",
+   "acteur": "etudiante2",
+   "action": "bat les œufs",
+   "min": 6,
+   "type": "fontaine",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on bat les œufs à la fourchette en ramenant peu à peu la farine."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Comme ça, Chef ?"
+    }
+   ]
+  },
+  {
+   "etape": 3,
+   "titre": "Pétrir 8 à 10 min",
+   "acteur": "etudiante1",
+   "action": "pétrit la pâte",
+   "min": 6,
+   "vitesse": "8 à 10 min",
+   "couleur": "#f2d48a",
+   "type": "petrir",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on pétrit 8 à 10 minutes, jusqu'à une pâte lisse, ferme et élastique."
+    }
+   ]
+  },
+  {
+   "etape": 4,
+   "titre": "Filmer, 30 min à température ambiante",
+   "acteur": "etudiante2",
+   "action": "filme la pâte",
+   "min": 6,
+   "astuce": "le froid raffermit le beurre : la pâte se travaille sans coller.",
+   "duree": "30 min",
+   "type": "froid",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on filme et on laisse reposer 30 minutes à température ambiante."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Je m'en occupe, Chef !"
+    }
+   ]
+  },
+  {
+   "etape": 5,
+   "titre": "Étaler très finement : 1 mm",
+   "acteur": "etudiante1",
+   "action": "étale la pâte",
+   "min": 6,
+   "astuce": "farinez légèrement le plan de travail, jamais trop.",
+   "detailler": false,
+   "epaisseur": "1 mm",
+   "type": "etaler",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on étale très finement, 1 mm, au rouleau ou au laminoir, en farinant légèrement."
+    }
+   ]
+  },
+  {
+   "etape": 6,
+   "titre": "Rouler, lanières de 3 à 5 mm",
+   "acteur": "etudiante2",
+   "action": "taille les lanières",
+   "min": 7,
+   "type": "decouper",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on roule la feuille sur elle-même, on découpe des lanières de 3 à 5 mm, et on déroule en nids."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Comme ça, Chef ?"
+    }
+   ]
+  },
+  {
+   "etape": 7,
+   "titre": "Eau bouillante salée, 2 à 3 min",
+   "acteur": "etudiante1",
+   "action": "cuit les nouilles",
+   "min": 6,
+   "nouilles": true,
+   "fouet": false,
+   "couleur": "#dff0fb",
+   "type": "casserole",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 7 : on cuit 2 à 3 minutes dans une grande quantité d'eau bouillante salée, 10 g de sel par litre."
+    }
+   ]
+  },
+  {
+   "type": "resultat",
+   "image": "images/photo.jpg",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "etudiante2",
+     "texte": "Waouh, Chef ! C'est magnifique !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Et voilà le travail ! Bravo les filles."
+    }
+   ],
+   "titre": "Le résultat de nos étudiants",
+   "stamp": "RÉALISÉ À L'IFPCAM-SHG ✨"
+  },
+  {
+   "type": "conseils",
+   "points": [
+    [
+     "warning",
+     "Une pâte qui colle manque de farine ; une pâte qui se fend manque d'œuf. Corrigez par petites touches."
+    ],
+    [
+     "package",
+     "Conservation : 24 h au réfrigérateur, ou séchées 24 h puis 1 mois au sec."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "À retenir : une pâte qui colle manque de farine ; une pâte qui se fend manque d'œuf. Corrigez par petites touches. Conservation : 24 h au réfrigérateur, ou séchées 24 h puis 1 mois au sec. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Bon appétit, et à bientôt !"
+    }
+   ]
+  }
+ ]
+}

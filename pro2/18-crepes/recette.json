@@ -1,0 +1,255 @@
+{
+ "livre": "Tome 3",
+ "numero": 18,
+ "nom": "Crêpes",
+ "infos": [
+  "15 crêpes de 24 cm",
+  "Préparation 10 min",
+  "Repos 1 h",
+  "Cuisson 1 min par face"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "image": "images/photo.jpg",
+   "kicker": "RECETTE PRO · TOME 3",
+   "sous": "15 crêpes de 24 cm · Cuisson 1 min par face",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Crêpes, version pro ! Restez jusqu'au bout : je vous montre tout, étape par étape."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "acteur": "etudiante1",
+   "action": "pèse tout",
+   "items": [
+    {
+     "e": "farine",
+     "q": "250 g",
+     "n": "Farine"
+    },
+    {
+     "e": "lait",
+     "q": "600 g",
+     "n": "Lait ou eau"
+    },
+    {
+     "e": "oeuf",
+     "q": "3 (150 g)",
+     "n": "Œufs"
+    },
+    {
+     "e": "huile",
+     "q": "20 à 40 g",
+     "n": "Huile"
+    },
+    {
+     "e": "sel",
+     "q": "1 pincée",
+     "n": "Sel"
+    },
+    {
+     "e": "sucre",
+     "q": "30 g + 5 g",
+     "n": "Sucre + arôme"
+    }
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Je suis le Chef Bradong, avec Ant, et Shelsea. Pour 15 crêpes de 24 cm, il nous faut : farine, lait ou eau, œufs, huile, sel, sucre + arôme."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, tout est pesé au gramme près !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Parfait ! Une balance précise, c'est la base de la pâtisserie."
+    }
+   ]
+  },
+  {
+   "etape": 1,
+   "titre": "Tamiser farine + sel, creuser un puits",
+   "acteur": "etudiante1",
+   "action": "tamise",
+   "min": 6,
+   "items": [
+    {
+     "e": "farine",
+     "q": "250 g",
+     "n": "farine"
+    },
+    {
+     "e": "sel",
+     "q": "1 pincée",
+     "n": "sel"
+    },
+    {
+     "e": "sucre",
+     "q": "30 g + 5 g",
+     "n": "sucre + arôme"
+    }
+   ],
+   "outil": "maryse",
+   "type": "tamis",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on tamise la farine avec le sel, et le sucre pour des crêpes sucrées, puis on creuse un puits."
+    }
+   ]
+  },
+  {
+   "etape": 2,
+   "titre": "Œufs + ⅓ du liquide, fouetter",
+   "acteur": "etudiante2",
+   "action": "fouette du centre",
+   "min": 6,
+   "items": [
+    {
+     "e": "oeuf",
+     "q": "3 (150 g)",
+     "n": "œufs"
+    }
+   ],
+   "couleur": "#f3e0b0",
+   "couleur_fin": "#f7e4a8",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on ajoute les œufs et un tiers du liquide, et on fouette du centre vers l'extérieur jusqu'à une pâte lisse et épaisse."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "C'est parti, Chef !"
+    }
+   ]
+  },
+  {
+   "etape": 3,
+   "titre": "Reste du liquide, puis l'huile",
+   "acteur": "etudiante1",
+   "action": "verse le lait",
+   "min": 6,
+   "items": [
+    {
+     "e": "huile",
+     "q": "20 à 40 g",
+     "n": "huile"
+    }
+   ],
+   "couleur_ajout": "#ffffff",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on verse le reste du liquide progressivement, puis l'huile."
+    }
+   ]
+  },
+  {
+   "etape": 4,
+   "titre": "Filtrer si grumeaux, repos 1 h",
+   "acteur": "etudiante2",
+   "action": "filtre la pâte",
+   "min": 6,
+   "astuce": "couvrez la pâte et gardez-la au tiède, à l'abri des courants d'air.",
+   "duree": "1 h",
+   "type": "pousse",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on filtre au chinois s'il reste des grumeaux, et on laisse reposer une heure."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Elle a bien gonflé, Chef !"
+    }
+   ]
+  },
+  {
+   "etape": 5,
+   "titre": "Poêle chaude graissée, une louche",
+   "acteur": "etudiante1",
+   "action": "verse une louche",
+   "min": 7,
+   "type": "poele",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on graisse légèrement une poêle chaude, on verse une louche et on répartit en tournant la poêle."
+    }
+   ]
+  },
+  {
+   "etape": 6,
+   "titre": "1 min, retourner, 30 s à 1 min",
+   "acteur": "etudiante2",
+   "action": "retourne la crêpe",
+   "min": 7,
+   "type": "poele",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on cuit une minute, on retourne, et on cuit encore 30 secondes à une minute."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Chef, la retourner en l'air, c'est permis ?"
+    },
+    {
+     "qui": "chef",
+     "texte": "Si tu es sûre de toi, oui !"
+    }
+   ]
+  },
+  {
+   "type": "resultat",
+   "image": "images/photo.jpg",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "etudiante2",
+     "texte": "Waouh, Chef ! C'est magnifique !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Et voilà le travail ! Bravo les filles."
+    }
+   ],
+   "titre": "Le résultat attendu",
+   "stamp": "RÉSULTAT PRO ✨",
+   "credit": "Photo : Minette Lontsie, CC BY-SA 4.0"
+  },
+  {
+   "type": "conseils",
+   "points": [
+    [
+     "warning",
+     "À l'eau, la crêpe est plus fine et croustillante ; au lait, plus souple et dorée. C'est un choix de coût de revient."
+    ],
+    [
+     "package",
+     "Conservation : 48 h filmées au réfrigérateur."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "À retenir : à l'eau, la crêpe est plus fine et croustillante ; au lait, plus souple et dorée. C'est un choix de coût de revient. Conservation : 48 h filmées au réfrigérateur. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

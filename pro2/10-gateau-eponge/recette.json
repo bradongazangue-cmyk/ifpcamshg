@@ -1,0 +1,223 @@
+{
+ "livre": "Tome 3",
+ "numero": 10,
+ "nom": "Gâteau éponge",
+ "infos": [
+  "1 moule de 22 cm",
+  "Préparation 15 min",
+  "Cuisson 25–30 min"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "image": "images/photo.jpg",
+   "kicker": "RECETTE PRO · TOME 3",
+   "sous": "1 moule de 22 cm · Cuisson 25–30 min",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Voici le secret pour réussir le gâteau éponge à chaque fois. Suivez-moi !"
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "acteur": "etudiante1",
+   "action": "pèse tout",
+   "items": [
+    {
+     "e": "oeuf",
+     "q": "3 (150 g)",
+     "n": "Œufs"
+    },
+    {
+     "e": "sucre",
+     "q": "100 g",
+     "n": "Sucre"
+    },
+    {
+     "e": "farine",
+     "q": "175 g",
+     "n": "Farine"
+    },
+    {
+     "e": "levure",
+     "q": "10 g",
+     "n": "Levure chimique"
+    },
+    {
+     "e": "lait",
+     "q": "60 g",
+     "n": "Lait ou eau tiède"
+    }
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Je suis le Chef Bradong, avec Ant, et Shelsea. Pour 1 moule de 22 cm, il nous faut : œufs, sucre, farine, levure chimique, lait ou eau tiède."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, tout est pesé au gramme près !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Parfait ! Une balance précise, c'est la base de la pâtisserie."
+    }
+   ]
+  },
+  {
+   "etape": 1,
+   "titre": "Fouetter 5 min : triple volume, ruban",
+   "acteur": "etudiante1",
+   "action": "fouette au batteur",
+   "min": 7,
+   "items": [
+    {
+     "e": "oeuf",
+     "q": "3 (150 g)",
+     "n": "œufs"
+    },
+    {
+     "e": "sucre",
+     "q": "100 g",
+     "n": "sucre"
+    }
+   ],
+   "couleur": "#f5b942",
+   "couleur_fin": "#fff3cf",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on fouette les œufs et le sucre 5 minutes au batteur, jusqu'à ce que le mélange triple de volume et forme un ruban."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, ça fait bien le ruban !"
+    }
+   ]
+  },
+  {
+   "etape": 2,
+   "titre": "Liquide tiède en filet",
+   "acteur": "etudiante2",
+   "action": "verse le lait",
+   "min": 6,
+   "items": [],
+   "couleur_ajout": "#ffffff",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on ajoute le liquide tiède en filet."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "C'est parti, Chef !"
+    }
+   ]
+  },
+  {
+   "etape": 3,
+   "titre": "Farine + levure, en soulevant la masse",
+   "acteur": "etudiante1",
+   "action": "incorpore délicatement",
+   "min": 6,
+   "items": [
+    {
+     "e": "farine",
+     "q": "175 g",
+     "n": "farine"
+    },
+    {
+     "e": "levure",
+     "q": "10 g",
+     "n": "levure chimique"
+    }
+   ],
+   "outil": "maryse",
+   "type": "tamis",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on incorpore délicatement la farine tamisée avec la levure, à la maryse, en soulevant la masse."
+    }
+   ]
+  },
+  {
+   "etape": 4,
+   "titre": "Cuire aussitôt à 170 °C, 25–30 min",
+   "acteur": "etudiante2",
+   "action": "verse et enfourne",
+   "min": 6,
+   "type": "verser",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on cuit aussitôt à 170 °C, 25 à 30 minutes."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Comme ça, Chef ?"
+    }
+   ]
+  },
+  {
+   "etape": 5,
+   "titre": "Démouler sur grille",
+   "acteur": "etudiante1",
+   "action": "démoule",
+   "min": 6,
+   "image": "images/photo.jpg",
+   "type": "photo",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on démoule sur grille. C'est la base de nos gâteaux d'anniversaire, à imbiber de sirop."
+    }
+   ]
+  },
+  {
+   "type": "resultat",
+   "image": "images/photo.jpg",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "etudiante2",
+     "texte": "Chef, on dirait celles d'une boutique !"
+    },
+    {
+     "qui": "chef",
+     "texte": "C'est ça, la méthode IFPCAM-SHG !"
+    }
+   ],
+   "titre": "Le résultat de nos étudiants",
+   "stamp": "RÉALISÉ À L'IFPCAM-SHG ✨"
+  },
+  {
+   "type": "conseils",
+   "points": [
+    [
+     "warning",
+     "Incorporer la farine délicatement : si on casse la mousse, le gâteau ne monte pas."
+    ],
+    [
+     "package",
+     "Conservation : 2 jours filmé, 1 mois au congélateur."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "À retenir : incorporer la farine délicatement : si on casse la mousse, le gâteau ne monte pas. Conservation : 2 jours filmé, 1 mois au congélateur. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

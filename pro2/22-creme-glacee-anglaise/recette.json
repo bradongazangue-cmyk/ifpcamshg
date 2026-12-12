@@ -1,0 +1,246 @@
+{
+ "livre": "Tome 3",
+ "numero": 22,
+ "nom": "Crème glacée à l'anglaise",
+ "infos": [
+  "600 g, 10 boules",
+  "Préparation 20 min",
+  "Maturation 4 h",
+  "Turbinage 20–30 min"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "image": "images/photo.jpg",
+   "kicker": "RECETTE PRO · TOME 3",
+   "sous": "600 g, 10 boules · Turbinage 20–30 min",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Voici le secret pour réussir la crème glacée à l'anglaise à chaque fois. Suivez-moi !"
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "acteur": "etudiante1",
+   "action": "pèse tout",
+   "items": [
+    {
+     "e": "jaune",
+     "q": "2 (40 g)",
+     "n": "Jaunes d'œufs"
+    },
+    {
+     "e": "lait",
+     "q": "200 g",
+     "n": "Lait"
+    },
+    {
+     "e": "custard",
+     "q": "200 g",
+     "n": "Crème liquide 35 %"
+    },
+    {
+     "e": "sucre",
+     "q": "50 à 100 g",
+     "n": "Sucre"
+    },
+    {
+     "e": "arome",
+     "q": "1 gousse",
+     "n": "Vanille"
+    }
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Je suis le Chef Bradong, avec Ant, et Shelsea. Pour 600 g, 10 boules, il nous faut : jaunes d'œufs, lait, crème liquide 35 %, sucre, vanille."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, tout est pesé au gramme près !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Parfait ! Une balance précise, c'est la base de la pâtisserie."
+    }
+   ]
+  },
+  {
+   "etape": 1,
+   "titre": "Chauffer lait, crème et vanille",
+   "acteur": "etudiante1",
+   "action": "chauffe le lait",
+   "min": 6,
+   "fouet": false,
+   "type": "casserole",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on chauffe le lait et la crème avec la vanille."
+    }
+   ]
+  },
+  {
+   "etape": 2,
+   "titre": "Blanchir les jaunes avec le sucre",
+   "acteur": "etudiante2",
+   "action": "blanchit les jaunes",
+   "min": 6,
+   "items": [
+    {
+     "e": "jaune",
+     "q": "2 (40 g)",
+     "n": "jaunes d'œufs"
+    },
+    {
+     "e": "sucre",
+     "q": "50 à 100 g",
+     "n": "sucre"
+    }
+   ],
+   "couleur": "#f5a623",
+   "couleur_fin": "#f9dc8a",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on blanchit les jaunes avec le sucre."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "C'est parti, Chef !"
+    }
+   ]
+  },
+  {
+   "etape": 3,
+   "titre": "Un peu de liquide chaud, reverser",
+   "acteur": "etudiante1",
+   "action": "verse le lait chaud",
+   "min": 6,
+   "couleur": "#fff3cf",
+   "type": "verser",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on verse un peu de liquide chaud sur les jaunes, on mélange et on reverse dans la casserole."
+    }
+   ]
+  },
+  {
+   "etape": 4,
+   "titre": "Cuire à la nappe, 83–85 °C",
+   "acteur": "etudiante2",
+   "action": "cuit à la nappe",
+   "min": 8,
+   "temperature": "85°C",
+   "couleur": "#fbeea8",
+   "type": "casserole",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on cuit à la nappe, sans bouillir, entre 83 et 85 °C, en remuant à la spatule. La crème nappe la spatule et le doigt y laisse une trace nette."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Comme ça, Chef ?"
+    }
+   ]
+  },
+  {
+   "etape": 5,
+   "titre": "Filtrer, refroidir au bain glacé",
+   "acteur": "etudiante1",
+   "action": "refroidit la crème",
+   "min": 6,
+   "temperature": "< 10°C",
+   "couleur": "#fbeea8",
+   "type": "bain_glace",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on filtre et on refroidit aussitôt dans un bain glacé."
+    }
+   ]
+  },
+  {
+   "etape": 6,
+   "titre": "Maturer 4 h",
+   "acteur": "etudiante2",
+   "action": "met à maturer",
+   "min": 6,
+   "astuce": "le froid raffermit le beurre : la pâte se travaille sans coller.",
+   "duree": "4 h",
+   "type": "froid",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on laisse maturer 4 heures au réfrigérateur."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Je m'en occupe, Chef !"
+    }
+   ]
+  },
+  {
+   "etape": 7,
+   "titre": "Turbiner 20–30 min, stocker à –18 °C",
+   "acteur": "etudiante1",
+   "action": "turbine la glace",
+   "min": 7,
+   "couleur": "#fbeea8",
+   "type": "glace",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 7 : on turbine en sorbetière 20 à 30 minutes, puis on stocke à moins 18 °C."
+    }
+   ]
+  },
+  {
+   "type": "resultat",
+   "image": "images/photo.jpg",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "etudiante2",
+     "texte": "Chef, on dirait celles d'une boutique !"
+    },
+    {
+     "qui": "chef",
+     "texte": "C'est ça, la méthode IFPCAM-SHG !"
+    }
+   ],
+   "titre": "Le résultat attendu",
+   "stamp": "RÉSULTAT PRO ✨",
+   "credit": "Photo : Mitchellhobbs, CC BY-SA 4.0"
+  },
+  {
+   "type": "conseils",
+   "points": [
+    [
+     "warning",
+     "Au-delà de 85 °C, les jaunes coagulent et la crème tourne : gardez le thermomètre dans la casserole."
+    ],
+    [
+     "package",
+     "Conservation : 1 semaine à moins 18 °C."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "À retenir : au-delà de 85 °C, les jaunes coagulent et la crème tourne : gardez le thermomètre dans la casserole. Conservation : 1 semaine à moins 18 °C. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

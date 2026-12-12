@@ -1,0 +1,271 @@
+{
+ "livre": "Tome 3",
+ "numero": 12,
+ "nom": "Madeleines en barquettes",
+ "infos": [
+  "30 barquettes",
+  "Préparation 15 min",
+  "Repos 2 h",
+  "Cuisson 10–12 min"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "image": "images/photo.jpg",
+   "kicker": "RECETTE PRO · TOME 3",
+   "sous": "30 barquettes · Cuisson 10–12 min",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Madeleines en barquettes, version pro ! Restez jusqu'au bout : je vous montre tout, étape par étape."
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "acteur": "etudiante1",
+   "action": "pèse tout",
+   "items": [
+    {
+     "e": "oeuf",
+     "q": "4 (200 g)",
+     "n": "Œufs"
+    },
+    {
+     "e": "sucre",
+     "q": "90 g",
+     "n": "Sucre"
+    },
+    {
+     "e": "lait",
+     "q": "60 g",
+     "n": "Lait"
+    },
+    {
+     "e": "beurre",
+     "q": "90 g",
+     "n": "Beurre fondu"
+    },
+    {
+     "e": "farine",
+     "q": "200 g",
+     "n": "Farine"
+    },
+    {
+     "e": "levure",
+     "q": "10 à 12 g",
+     "n": "Levure chimique"
+    },
+    {
+     "e": "arome",
+     "q": "au choix",
+     "n": "Zeste ou vanille"
+    }
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Je suis le Chef Bradong, avec Ant, et Shelsea. Pour 30 barquettes, il nous faut : œufs, sucre, lait, beurre fondu, farine, levure chimique, zeste ou vanille."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, tout est pesé au gramme près !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Parfait ! Une balance précise, c'est la base de la pâtisserie."
+    }
+   ]
+  },
+  {
+   "etape": 1,
+   "titre": "Fouetter œufs et sucre",
+   "acteur": "etudiante1",
+   "action": "fouette les œufs",
+   "min": 6,
+   "items": [
+    {
+     "e": "oeuf",
+     "q": "4 (200 g)",
+     "n": "œufs"
+    },
+    {
+     "e": "sucre",
+     "q": "90 g",
+     "n": "sucre"
+    }
+   ],
+   "couleur": "#f5b942",
+   "couleur_fin": "#fbe7a8",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on fouette les œufs et le sucre jusqu'à léger blanchiment."
+    }
+   ]
+  },
+  {
+   "etape": 2,
+   "titre": "Lait, puis farine + levure",
+   "acteur": "etudiante2",
+   "action": "ajoute la farine",
+   "min": 6,
+   "items": [
+    {
+     "e": "lait",
+     "q": "60 g",
+     "n": "lait"
+    },
+    {
+     "e": "farine",
+     "q": "200 g",
+     "n": "farine"
+    },
+    {
+     "e": "levure",
+     "q": "10 à 12 g",
+     "n": "levure chimique"
+    }
+   ],
+   "outil": "maryse",
+   "type": "tamis",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on ajoute le lait, puis la farine et la levure tamisées."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Comme ça, Chef ?"
+    }
+   ]
+  },
+  {
+   "etape": 3,
+   "titre": "Beurre fondu tiède + arôme",
+   "acteur": "etudiante1",
+   "action": "ajoute le beurre",
+   "min": 6,
+   "items": [
+    {
+     "e": "beurre",
+     "q": "90 g",
+     "n": "beurre fondu"
+    },
+    {
+     "e": "arome",
+     "q": "au choix",
+     "n": "zeste ou vanille"
+    }
+   ],
+   "couleur_ajout": "#f7d35c",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on incorpore le beurre fondu tiède et l'arôme."
+    }
+   ]
+  },
+  {
+   "etape": 4,
+   "titre": "Filmer, 2 h au réfrigérateur",
+   "acteur": "etudiante2",
+   "action": "filme la pâte",
+   "min": 6,
+   "astuce": "le froid raffermit le beurre : la pâte se travaille sans coller.",
+   "duree": "2 h",
+   "type": "froid",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on filme et on réserve au moins 2 heures au réfrigérateur."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Je m'en occupe, Chef !"
+    }
+   ]
+  },
+  {
+   "etape": 5,
+   "titre": "Remplir les moules aux ⅔",
+   "acteur": "etudiante1",
+   "action": "remplit les moules",
+   "min": 7,
+   "astuce": "tenez la poche bien verticale et serrez régulièrement.",
+   "forme": "barquette",
+   "type": "pocher",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on remplit les moules beurrés aux deux tiers, à la poche."
+    }
+   ]
+  },
+  {
+   "etape": 6,
+   "titre": "220 °C 4 min, puis 180 °C 6–8 min",
+   "acteur": "etudiante2",
+   "action": "enfourne",
+   "min": 8,
+   "astuce": "chaque four est différent : surveillez la coloration les dernières minutes.",
+   "temperature": 220,
+   "minutes": 12,
+   "type": "four",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on enfourne à 210 ou 220 °C pendant 4 minutes, puis on baisse à 180 °C pour 6 à 8 minutes."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, la bosse apparaît !"
+    }
+   ]
+  },
+  {
+   "type": "resultat",
+   "image": "images/photo.jpg",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "etudiante2",
+     "texte": "Waouh, Chef ! C'est magnifique !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Et voilà le travail ! Bravo les filles."
+    }
+   ],
+   "titre": "Le résultat attendu",
+   "stamp": "RÉSULTAT PRO ✨",
+   "credit": "Photo : Bernard Leprêtre, CC BY-SA 2.5"
+  },
+  {
+   "type": "conseils",
+   "points": [
+    [
+     "warning",
+     "La bosse vient du choc thermique entre une pâte très froide et un four très chaud. Ne sautez pas le repos."
+    ],
+    [
+     "package",
+     "Conservation : 4 jours en boîte hermétique."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "À retenir : la bosse vient du choc thermique entre une pâte très froide et un four très chaud. Ne sautez pas le repos. Conservation : 4 jours en boîte hermétique. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

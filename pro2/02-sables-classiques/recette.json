@@ -1,0 +1,277 @@
+{
+ "livre": "Tome 3",
+ "numero": 2,
+ "nom": "Sablés classiques",
+ "infos": [
+  "25 sablés",
+  "Préparation 15 min",
+  "Repos 30 min",
+  "Cuisson 12–15 min"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "image": "images/photo.jpg",
+   "kicker": "RECETTE PRO · TOME 3",
+   "sous": "25 sablés · Cuisson 12–15 min",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Aujourd'hui à l'IFPCAM-SHG : les sablés classiques. La vraie méthode de pâtissier, étape par étape !"
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "acteur": "etudiante1",
+   "action": "pèse tout",
+   "items": [
+    {
+     "e": "farine",
+     "q": "250 g",
+     "n": "Farine"
+    },
+    {
+     "e": "beurre",
+     "q": "100 g",
+     "n": "Beurre froid en dés"
+    },
+    {
+     "e": "sucre",
+     "q": "70 g",
+     "n": "Sucre"
+    },
+    {
+     "e": "jaune",
+     "q": "2 (40 g)",
+     "n": "Jaunes d'œufs"
+    },
+    {
+     "e": "levure",
+     "q": "10 g",
+     "n": "Levure chimique"
+    },
+    {
+     "e": "sel",
+     "q": "1 pincée",
+     "n": "Sel"
+    },
+    {
+     "e": "arome",
+     "q": "5 g",
+     "n": "Arôme au choix"
+    },
+    {
+     "e": "lait",
+     "q": "20–30 g",
+     "n": "Lait, si besoin"
+    }
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Je suis le Chef Bradong, avec Ant, et Shelsea. Pour 25 sablés, il nous faut : farine, beurre froid en dés, sucre, jaunes d'œufs, levure chimique, sel, arôme au choix, lait."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, tout est pesé au gramme près !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Parfait ! Une balance précise, c'est la base de la pâtisserie."
+    }
+   ]
+  },
+  {
+   "etape": 1,
+   "titre": "Tamiser farine, levure et sel",
+   "acteur": "etudiante1",
+   "action": "tamise",
+   "min": 6,
+   "items": [
+    {
+     "e": "farine",
+     "q": "250 g",
+     "n": "farine"
+    },
+    {
+     "e": "beurre",
+     "q": "100 g",
+     "n": "beurre froid en dés"
+    },
+    {
+     "e": "levure",
+     "q": "10 g",
+     "n": "levure chimique"
+    },
+    {
+     "e": "sel",
+     "q": "1 pincée",
+     "n": "sel"
+    }
+   ],
+   "outil": "maryse",
+   "type": "tamis",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on tamise la farine, la levure et le sel, puis on ajoute le beurre froid en dés."
+    }
+   ]
+  },
+  {
+   "etape": 2,
+   "titre": "Sabler du bout des doigts",
+   "acteur": "etudiante2",
+   "action": "sable la pâte",
+   "min": 6,
+   "type": "sabler",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on sable du bout des doigts jusqu'à obtenir une texture de sable fin."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Chef, c'est comme du sable fin maintenant !"
+    }
+   ]
+  },
+  {
+   "etape": 3,
+   "titre": "Sucre, puis jaunes battus avec l'arôme",
+   "acteur": "etudiante1",
+   "action": "ajoute les jaunes",
+   "min": 6,
+   "items": [
+    {
+     "e": "sucre",
+     "q": "70 g",
+     "n": "sucre"
+    },
+    {
+     "e": "jaune",
+     "q": "2 (40 g)",
+     "n": "jaunes d'œufs"
+    },
+    {
+     "e": "arome",
+     "q": "5 g",
+     "n": "arôme au choix"
+    },
+    {
+     "e": "lait",
+     "q": "20–30 g",
+     "n": "lait, si besoin"
+    }
+   ],
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on ajoute le sucre, puis les jaunes battus avec l'arôme. On rassemble sans pétrir, avec un peu de lait si la pâte s'effrite."
+    }
+   ]
+  },
+  {
+   "etape": 4,
+   "titre": "Filmer, 30 min au froid",
+   "acteur": "etudiante2",
+   "action": "filme la pâte",
+   "min": 6,
+   "astuce": "le froid raffermit le beurre : la pâte se travaille sans coller.",
+   "duree": "30 min",
+   "type": "froid",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on filme et on réserve 30 minutes au froid."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Je m'en occupe, Chef !"
+    }
+   ]
+  },
+  {
+   "etape": 5,
+   "titre": "Étaler à 5 mm, détailler, piquer",
+   "acteur": "etudiante1",
+   "action": "étale et détaille",
+   "min": 8,
+   "astuce": "farinez légèrement le plan de travail, jamais trop.",
+   "epaisseur": "5 mm",
+   "diametre": "",
+   "type": "etaler",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on étale à 5 mm, on détaille, on pique et on dispose sur la plaque."
+    }
+   ]
+  },
+  {
+   "etape": 6,
+   "titre": "Cuire à 175 °C, 12 à 15 min",
+   "acteur": "etudiante2",
+   "action": "enfourne",
+   "min": 8,
+   "astuce": "chaque four est différent : surveillez la coloration les dernières minutes.",
+   "temperature": 175,
+   "minutes": 15,
+   "type": "four",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : cuisson à 175 °C, 12 à 15 minutes."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Ça sent déjà bon !"
+    }
+   ]
+  },
+  {
+   "type": "resultat",
+   "image": "images/photo.jpg",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "etudiante2",
+     "texte": "Je peux goûter, Chef ?"
+    },
+    {
+     "qui": "chef",
+     "texte": "Bien sûr ! Vous l'avez mérité."
+    }
+   ],
+   "titre": "Le résultat attendu",
+   "stamp": "RÉSULTAT PRO ✨",
+   "credit": "Photo : Elumineau, CC BY-SA 4.0"
+  },
+  {
+   "type": "conseils",
+   "points": [
+    [
+     "warning",
+     "Cette pâte contient peu de beurre : elle est sèche par nature. Ajoutez le lait cuillère par cuillère."
+    ],
+    [
+     "package",
+     "Conservation : 2 semaines en boîte hermétique."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "À retenir : cette pâte contient peu de beurre : elle est sèche par nature. Ajoutez le lait cuillère par cuillère. Conservation : 2 semaines en boîte hermétique. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

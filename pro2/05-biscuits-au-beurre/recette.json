@@ -1,0 +1,258 @@
+{
+ "livre": "Tome 3",
+ "numero": 5,
+ "nom": "Biscuits au beurre",
+ "infos": [
+  "60 biscuits ou 30 fonds",
+  "Préparation 20 min",
+  "Repos 1 h",
+  "Cuisson 12–15 min"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "image": "images/photo.jpg",
+   "kicker": "RECETTE PRO · TOME 3",
+   "sous": "60 biscuits ou 30 fonds · Cuisson 12–15 min",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Aujourd'hui à l'IFPCAM-SHG : les biscuits au beurre. La vraie méthode de pâtissier, étape par étape !"
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "acteur": "etudiante1",
+   "action": "pèse tout",
+   "items": [
+    {
+     "e": "farine",
+     "q": "450 g",
+     "n": "Farine"
+    },
+    {
+     "e": "beurre",
+     "q": "250 g",
+     "n": "Beurre pommade"
+    },
+    {
+     "e": "sucre",
+     "q": "100 g",
+     "n": "Sucre"
+    },
+    {
+     "e": "lait_poudre",
+     "q": "50 g",
+     "n": "Lait en poudre"
+    },
+    {
+     "e": "oeuf",
+     "q": "3 (150 g)",
+     "n": "Œufs entiers"
+    },
+    {
+     "e": "sel",
+     "q": "2 g",
+     "n": "Sel"
+    }
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Je suis le Chef Bradong, avec Ant, et Shelsea. Pour 60 biscuits ou 30 fonds, il nous faut : farine, beurre pommade, sucre, lait en poudre, œufs entiers, sel."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, tout est pesé au gramme près !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Parfait ! Une balance précise, c'est la base de la pâtisserie."
+    }
+   ]
+  },
+  {
+   "etape": 1,
+   "titre": "Crémer beurre, sucre et sel",
+   "acteur": "etudiante1",
+   "action": "crème le beurre",
+   "min": 6,
+   "items": [
+    {
+     "e": "beurre",
+     "q": "250 g",
+     "n": "beurre pommade"
+    },
+    {
+     "e": "sucre",
+     "q": "100 g",
+     "n": "sucre"
+    },
+    {
+     "e": "sel",
+     "q": "2 g",
+     "n": "sel"
+    }
+   ],
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on crème le beurre, le sucre et le sel."
+    }
+   ]
+  },
+  {
+   "etape": 2,
+   "titre": "Ajouter les œufs un par un",
+   "acteur": "etudiante2",
+   "action": "ajoute les œufs",
+   "min": 6,
+   "items": [
+    {
+     "e": "oeuf",
+     "q": "3 (150 g)",
+     "n": "œufs entiers"
+    }
+   ],
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on ajoute les œufs un par un, en mélangeant entre chaque ajout."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Facile quand on connaît la technique !"
+    }
+   ]
+  },
+  {
+   "etape": 3,
+   "titre": "Farine + lait en poudre, en boule",
+   "acteur": "etudiante1",
+   "action": "rassemble en boule",
+   "min": 6,
+   "items": [
+    {
+     "e": "farine",
+     "q": "450 g",
+     "n": "farine"
+    },
+    {
+     "e": "lait_poudre",
+     "q": "50 g",
+     "n": "lait en poudre"
+    }
+   ],
+   "outil": "maryse",
+   "type": "tamis",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on incorpore la farine tamisée avec le lait en poudre, et on rassemble en boule."
+    }
+   ]
+  },
+  {
+   "etape": 4,
+   "titre": "Filmer, 1 h au froid",
+   "acteur": "etudiante2",
+   "action": "filme la pâte",
+   "min": 6,
+   "astuce": "le froid raffermit le beurre : la pâte se travaille sans coller.",
+   "duree": "1 h",
+   "type": "froid",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on filme et on réserve une heure au froid."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Je m'en occupe, Chef !"
+    }
+   ]
+  },
+  {
+   "etape": 5,
+   "titre": "Étaler à 4 mm, détailler ou foncer",
+   "acteur": "etudiante1",
+   "action": "étale et détaille",
+   "min": 8,
+   "astuce": "farinez légèrement le plan de travail, jamais trop.",
+   "epaisseur": "4 mm",
+   "diametre": "",
+   "type": "etaler",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on étale à 4 mm, puis on détaille en biscuits ou on fonce des moules à tartelettes."
+    }
+   ]
+  },
+  {
+   "etape": 6,
+   "titre": "Cuire à 170 °C : 12 ou 15 min",
+   "acteur": "etudiante2",
+   "action": "enfourne",
+   "min": 8,
+   "astuce": "chaque four est différent : surveillez la coloration les dernières minutes.",
+   "temperature": 170,
+   "minutes": 12,
+   "type": "four",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : cuisson à 170 °C : 12 minutes pour les biscuits, 15 minutes à blanc pour les fonds."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Ça sent déjà bon !"
+    }
+   ]
+  },
+  {
+   "type": "resultat",
+   "image": "images/photo.jpg",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "etudiante2",
+     "texte": "Je peux goûter, Chef ?"
+    },
+    {
+     "qui": "chef",
+     "texte": "Bien sûr ! Vous l'avez mérité."
+    }
+   ],
+   "titre": "Le résultat de nos étudiants",
+   "stamp": "RÉALISÉ À L'IFPCAM-SHG ✨"
+  },
+  {
+   "type": "conseils",
+   "points": [
+    [
+     "warning",
+     "Ne pas trop travailler la pâte après la farine : elle deviendrait dure."
+    ],
+    [
+     "package",
+     "Conservation : 2 semaines pour les biscuits, 3 jours pour les fonds."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "À retenir : ne pas trop travailler la pâte après la farine : elle deviendrait dure. Conservation : 2 semaines pour les biscuits, 3 jours pour les fonds. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

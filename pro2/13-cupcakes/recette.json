@@ -1,0 +1,280 @@
+{
+ "livre": "Tome 3",
+ "numero": 13,
+ "nom": "Cupcakes « debout »",
+ "infos": [
+  "18 cupcakes",
+  "Préparation 15 min",
+  "Cuisson 18–20 min"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "image": "images/photo.jpg",
+   "kicker": "RECETTE PRO · TOME 3",
+   "sous": "18 cupcakes · Cuisson 18–20 min",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Voici le secret pour réussir les cupcakes qui tiennent debout à chaque fois. Suivez-moi !"
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "acteur": "etudiante1",
+   "action": "pèse tout",
+   "items": [
+    {
+     "e": "oeuf",
+     "q": "3 (150 g)",
+     "n": "Œufs"
+    },
+    {
+     "e": "sucre",
+     "q": "80 g",
+     "n": "Sucre"
+    },
+    {
+     "e": "huile",
+     "q": "80 g",
+     "n": "Huile"
+    },
+    {
+     "e": "eau",
+     "q": "50 g",
+     "n": "Eau"
+    },
+    {
+     "e": "lait_poudre",
+     "q": "10 g",
+     "n": "Lait en poudre"
+    },
+    {
+     "e": "farine",
+     "q": "250 g",
+     "n": "Farine"
+    },
+    {
+     "e": "levure",
+     "q": "12 g",
+     "n": "Levure chimique"
+    },
+    {
+     "e": "arome",
+     "q": "5 g",
+     "n": "Arôme"
+    }
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Je suis le Chef Bradong, avec Ant, et Shelsea. Pour 18 cupcakes, il nous faut : œufs, sucre, huile, eau, lait en poudre, farine, levure chimique, arôme."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, tout est pesé au gramme près !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Parfait ! Une balance précise, c'est la base de la pâtisserie."
+    }
+   ]
+  },
+  {
+   "etape": 1,
+   "titre": "Fouetter œufs et sucre",
+   "acteur": "etudiante1",
+   "action": "fouette les œufs",
+   "min": 6,
+   "items": [
+    {
+     "e": "oeuf",
+     "q": "3 (150 g)",
+     "n": "œufs"
+    },
+    {
+     "e": "sucre",
+     "q": "80 g",
+     "n": "sucre"
+    }
+   ],
+   "couleur": "#f5b942",
+   "couleur_fin": "#fbe7a8",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on fouette les œufs et le sucre."
+    }
+   ]
+  },
+  {
+   "etape": 2,
+   "titre": "Huile, eau et arôme",
+   "acteur": "etudiante2",
+   "action": "ajoute les liquides",
+   "min": 6,
+   "items": [
+    {
+     "e": "huile",
+     "q": "80 g",
+     "n": "huile"
+    },
+    {
+     "e": "eau",
+     "q": "50 g",
+     "n": "eau"
+    },
+    {
+     "e": "arome",
+     "q": "5 g",
+     "n": "arôme"
+    }
+   ],
+   "couleur_ajout": "#f7d35c",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on ajoute l'huile, l'eau et l'arôme."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Facile quand on connaît la technique !"
+    }
+   ]
+  },
+  {
+   "etape": 3,
+   "titre": "Farine, lait en poudre, levure",
+   "acteur": "etudiante1",
+   "action": "incorpore les poudres",
+   "min": 6,
+   "items": [
+    {
+     "e": "lait_poudre",
+     "q": "10 g",
+     "n": "lait en poudre"
+    },
+    {
+     "e": "farine",
+     "q": "250 g",
+     "n": "farine"
+    },
+    {
+     "e": "levure",
+     "q": "12 g",
+     "n": "levure chimique"
+    }
+   ],
+   "outil": "maryse",
+   "type": "tamis",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on incorpore la farine, le lait en poudre et la levure tamisés, sans trop mélanger."
+    }
+   ]
+  },
+  {
+   "etape": 4,
+   "titre": "Remplir les caissettes aux ⅔",
+   "acteur": "etudiante2",
+   "action": "remplit les caissettes",
+   "min": 7,
+   "astuce": "tenez la poche bien verticale et serrez régulièrement.",
+   "forme": "caissette",
+   "type": "pocher",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on remplit les caissettes aux deux tiers, à la poche."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Regardez bien la texture !"
+    }
+   ]
+  },
+  {
+   "etape": 5,
+   "titre": "Cuire à 180 °C, 18 à 20 min",
+   "acteur": "etudiante1",
+   "action": "enfourne",
+   "min": 8,
+   "astuce": "chaque four est différent : surveillez la coloration les dernières minutes.",
+   "temperature": 180,
+   "minutes": 20,
+   "type": "four",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : cuisson à 180 °C, 18 à 20 minutes."
+    }
+   ]
+  },
+  {
+   "etape": 6,
+   "titre": "Refroidir sur grille, puis décorer",
+   "acteur": "etudiante2",
+   "action": "décore",
+   "min": 7,
+   "forme": "rosace",
+   "couleur": "#ffffff",
+   "type": "pocher",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on laisse refroidir complètement sur grille avant de décorer : rosace de chantilly stabilisée ou de crème au beurre, douille cannelée."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Facile quand on connaît la technique !"
+    }
+   ]
+  },
+  {
+   "type": "resultat",
+   "image": "images/photo.jpg",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "etudiante2",
+     "texte": "Chef, on dirait celles d'une boutique !"
+    },
+    {
+     "qui": "chef",
+     "texte": "C'est ça, la méthode IFPCAM-SHG !"
+    }
+   ],
+   "titre": "Le résultat attendu",
+   "stamp": "RÉSULTAT PRO ✨",
+   "credit": "Photo : Jessica Fiess-Hill, CC BY 2.0"
+  },
+  {
+   "type": "conseils",
+   "points": [
+    [
+     "warning",
+     "Pour un dessus bombé, la pâte doit être épaisse et le four bien chaud dès l'enfournement."
+    ],
+    [
+     "package",
+     "Conservation : 3 jours sans décor, 24 h au froid une fois décorés."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "À retenir : pour un dessus bombé, la pâte doit être épaisse et le four bien chaud dès l'enfournement. Conservation : 3 jours sans décor, 24 h au froid une fois décorés. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}

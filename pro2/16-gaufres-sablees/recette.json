@@ -1,0 +1,276 @@
+{
+ "livre": "Tome 3",
+ "numero": 16,
+ "nom": "Gaufres sablées",
+ "infos": [
+  "12 gaufres",
+  "Préparation 15 min",
+  "Repos 30 min",
+  "Cuisson 4–5 min"
+ ],
+ "scenes": [
+  {
+   "type": "hook",
+   "image": "images/photo.jpg",
+   "kicker": "RECETTE PRO · TOME 3",
+   "sous": "12 gaufres · Cuisson 4–5 min",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Voici le secret pour réussir les gaufres sablées à chaque fois. Suivez-moi !"
+    }
+   ]
+  },
+  {
+   "type": "ingredients",
+   "acteur": "etudiante1",
+   "action": "pèse tout",
+   "items": [
+    {
+     "e": "farine",
+     "q": "250 g",
+     "n": "Farine"
+    },
+    {
+     "e": "levure",
+     "q": "7 g",
+     "n": "Levure chimique"
+    },
+    {
+     "e": "sucre_glace",
+     "q": "40 g",
+     "n": "Sucre glace"
+    },
+    {
+     "e": "farine",
+     "q": "20 g",
+     "n": "Sucre semoule"
+    },
+    {
+     "e": "lait_poudre",
+     "q": "35 g",
+     "n": "Lait en poudre"
+    },
+    {
+     "e": "oeuf",
+     "q": "2 (100 g)",
+     "n": "Œufs"
+    },
+    {
+     "e": "lait",
+     "q": "500 g",
+     "n": "Lait"
+    },
+    {
+     "e": "beurre",
+     "q": "125 g",
+     "n": "Beurre fondu"
+    }
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Je suis le Chef Bradong, avec Ant, et Shelsea. Pour 12 gaufres, il nous faut : farine, levure chimique, sucre glace, sucre semoule, lait en poudre, œufs, lait, beurre fondu."
+    },
+    {
+     "qui": "etudiante1",
+     "texte": "Chef, tout est pesé au gramme près !"
+    },
+    {
+     "qui": "chef",
+     "texte": "Parfait ! Une balance précise, c'est la base de la pâtisserie."
+    }
+   ]
+  },
+  {
+   "etape": 1,
+   "titre": "Tamiser les poudres + les deux sucres",
+   "acteur": "etudiante1",
+   "action": "tamise",
+   "min": 6,
+   "items": [
+    {
+     "e": "farine",
+     "q": "250 g",
+     "n": "farine"
+    },
+    {
+     "e": "levure",
+     "q": "7 g",
+     "n": "levure chimique"
+    },
+    {
+     "e": "lait_poudre",
+     "q": "35 g",
+     "n": "lait en poudre"
+    },
+    {
+     "e": "lait",
+     "q": "500 g",
+     "n": "lait"
+    }
+   ],
+   "outil": "maryse",
+   "type": "tamis",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 1 : on tamise la farine, la levure, le lait en poudre et le sel, puis on ajoute les deux sucres."
+    }
+   ]
+  },
+  {
+   "etape": 2,
+   "titre": "Puits : œufs + ½ lait, fouetter",
+   "acteur": "etudiante2",
+   "action": "fouette du centre",
+   "min": 6,
+   "items": [
+    {
+     "e": "oeuf",
+     "q": "2 (100 g)",
+     "n": "œufs"
+    },
+    {
+     "e": "lait",
+     "q": "500 g",
+     "n": "lait"
+    }
+   ],
+   "couleur": "#f3e0b0",
+   "couleur_fin": "#f7e4a8",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 2 : on creuse un puits, on ajoute les œufs et la moitié du lait, et on fouette du centre vers l'extérieur jusqu'à une pâte lisse et épaisse."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Comme ça, Chef ?"
+    }
+   ]
+  },
+  {
+   "etape": 3,
+   "titre": "Reste du lait, puis beurre fondu",
+   "acteur": "etudiante1",
+   "action": "détend la pâte",
+   "min": 6,
+   "items": [
+    {
+     "e": "lait",
+     "q": "500 g",
+     "n": "lait"
+    },
+    {
+     "e": "beurre",
+     "q": "125 g",
+     "n": "beurre fondu"
+    }
+   ],
+   "couleur_ajout": "#ffffff",
+   "type": "bol",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 3 : on détend avec le reste du lait, puis on ajoute le beurre fondu tiède."
+    }
+   ]
+  },
+  {
+   "etape": 4,
+   "titre": "Repos 30 min",
+   "acteur": "etudiante2",
+   "action": "couvre la pâte",
+   "min": 6,
+   "astuce": "couvrez la pâte et gardez-la au tiède, à l'abri des courants d'air.",
+   "duree": "30 min",
+   "type": "pousse",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 4 : on laisse reposer 30 minutes."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Elle a bien gonflé, Chef !"
+    }
+   ]
+  },
+  {
+   "etape": 5,
+   "titre": "Gaufrier chaud et graissé, 4–5 min",
+   "acteur": "etudiante1",
+   "action": "cuit les gaufres",
+   "min": 7,
+   "type": "gaufrier",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 5 : on cuit dans le gaufrier bien chaud et graissé, 4 à 5 minutes, jusqu'à une coloration dorée."
+    }
+   ]
+  },
+  {
+   "etape": 6,
+   "titre": "Sur grille, jamais empilées",
+   "acteur": "etudiante2",
+   "action": "dresse les gaufres",
+   "min": 6,
+   "image": "images/photo.jpg",
+   "type": "photo",
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "Étape 6 : on pose les gaufres sur grille, jamais empilées, pour garder le croustillant. Service : sucre glace, chocolat fondu, confiture ou chantilly."
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "Comme ça, Chef ?"
+    }
+   ]
+  },
+  {
+   "type": "resultat",
+   "image": "images/photo.jpg",
+   "min": 6,
+   "voix": [
+    {
+     "qui": "etudiante2",
+     "texte": "Chef, on dirait celles d'une boutique !"
+    },
+    {
+     "qui": "chef",
+     "texte": "C'est ça, la méthode IFPCAM-SHG !"
+    }
+   ],
+   "titre": "Le résultat de nos étudiants",
+   "stamp": "RÉALISÉ À L'IFPCAM-SHG ✨"
+  },
+  {
+   "type": "conseils",
+   "points": [
+    [
+     "warning",
+     "Une pâte sans grumeaux et un vrai temps de repos : c'est le secret des pâtes liquides."
+    ],
+    [
+     "package",
+     "Conservation : à servir minute, sur grille."
+    ]
+   ],
+   "voix": [
+    {
+     "qui": "chef",
+     "texte": "À retenir : une pâte sans grumeaux et un vrai temps de repos : c'est le secret des pâtes liquides. Conservation : à servir minute, sur grille. À vous de jouer !"
+    },
+    {
+     "qui": "etudiante2",
+     "texte": "À bientôt pour la prochaine recette !"
+    }
+   ]
+  }
+ ]
+}
